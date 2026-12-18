@@ -1,0 +1,943 @@
+; The CMD file.
+
+; 1. Command definition
+; ---------------------
+; Note: The commands are CASE-SENSITIVE, and so are the command names.
+; The eight directions are:
+;   B, DB, D, DF, F, UF, U, UB     (all CAPS)
+;   corresponding to back, down-back, down, downforward, etc.
+; The six buttons are:
+;   a, b, c, x, y, z               (all lower case)
+;   In default key config, abc are are the bottom, and xyz are on the
+;   top row. For 2 button characters, we recommend you use a and b.
+;   For 6 button characters, use abc for kicks and xyz for punches.
+
+; - time (optional)
+;   Time allowed to do the command, given in game-ticks. Defaults to 15
+;   if omitted
+
+
+;-|AI Command |--------------------------------------------------------
+[Command]
+name = "AI_1"
+command = U,D,F,F,B,B
+time = 1
+[Command]
+name = "AI_2"
+command = U,D,F,F,B,F
+time = 1
+[Command]
+name = "AI_3"
+command = U,D,F,F,B,D
+time = 1
+[Command]
+name = "AI_4"
+command = U,D,F,F,B,U
+time = 1
+[Command]
+name = "AI_5"
+command = U,D,F,F,U,B
+time = 1
+[Command]
+name = "AI_6"
+command = U,D,F,F,D,B
+time = 1
+[Command]
+name = "AI_7"
+command = U,D,F,F,F,B
+time = 1
+[Command]
+name = "AI_8"
+command = U,D,U,F,B,B
+time = 1
+[Command]
+name = "AI_9"
+command = U,D,D,F,B,B
+time = 1
+[Command]
+name = "AI_10"
+command = D,D,F,F,B,B
+time = 1
+[Command]
+name = "AI_11"
+command = U,U,F,F,B,B
+time = 1
+[Command]
+name = "AI_12"
+command = U,B,F,F,B,B
+time = 1
+[Command]
+name = "AI_13"
+command = U,B,F,F,U,U,B
+time = 1
+[Command]
+name = "AI_14"
+command = U,B,F,F,F,B,U
+time = 1
+[Command]
+name = "AI_15"
+command = U,B,F,U,F,U,D
+time = 1
+[Command]
+name = "AI_16"
+command = U,U,U,U,U
+time = 1
+[Command]
+name = "AI_17"
+command = D,D,D,D,D
+time = 1
+[Command]
+name = "AI_18"
+command = B,B,B,B,B
+time = 1
+[Command]
+name = "AI_19"
+command = F,F,F,F,F
+time = 1
+[Command]
+name = "AI_20"
+command = D,D,F,F
+time = 1
+
+;====================================================================
+;-| Hyper      |----------------------------------------
+[command]
+name = "eden"
+command =~D, F, D, B, z
+time = 30
+
+[command]
+name = "enemy_zero"
+command =~D, B, D, B, a+b
+time = 30
+
+[Command]
+name = "heatdriver"
+command = ~D, DF, F, D, DF, F, x
+time = 24
+
+[Command]
+name = "heatdriver2"
+command = ~D, DF, F, D, DF, F, y
+time = 24
+
+[Command]
+name = "heatdriverSDM"
+command = ~D, DF, F, D, DF, F, a+x
+time = 24
+
+[Command]
+name = "EZheatdriver"
+command = ~D, DF, F, D, DF, x
+time = 18
+
+[Command]
+name = "chaindriver"
+command = ~D, F, D, B, x
+time = 24
+
+[Command]
+name = "chaindriver"
+command = ~D, F, D, B, y
+time = 24
+
+[Command]
+name = "chaindriverSDM"
+command = ~D, F, D, B, x+y
+time = 24
+
+[command]
+name = "ak_k"
+command = ~D,F,D,F,a
+time = 24
+
+[command]
+name = "ak_k"
+command = ~D,F,D,F,b
+time = 24
+
+[command]
+name = "kck"
+command = D,B,D,F,a+b
+time = 30
+
+[Command]
+name = "kuri"
+command = ~D, B, D, F, x+y
+time = 30
+
+[Command]
+name = "modechange"
+command = ~D, D, D, y+b
+time = 25
+
+;-| Special    |----------------------------------------
+;Shadow Moon x
+[Command]
+name = "Shadow_Moon_x"
+command = ~D, DB, B, x
+time = 16
+
+;Shadow Moon y
+[Command]
+name = "Shadow_Moon_y"
+command = ~D, DB, B, y
+time = 16
+
+; Crow Bite A
+[Command]
+name = "Crow_Bite_A"
+command = ~F, D, DF, x
+time = 12
+
+; Crow Bite AA
+[Command]
+name = "Crow_Bite_AA"
+command = ~F, D, DF, x
+time = 12
+
+; Crow Bite CC
+[Command]
+name = "Crow_Bite_C"
+command = ~F, D, DF, y
+time = 12
+
+; Crow Bite C
+[Command]
+name = "Crow_Bite_CC"
+command = ~F, D, DF, y
+time = 12
+
+; Minute_spike_B
+[Command]
+name = "Minute_spike_B"
+command = ~D, DB, B, a
+time = 12
+
+; Minute_spike_D
+[Command]
+name = "Minute_spike_D"
+command = ~D, DB, B, b
+time = 12
+
+[Command]
+name = "Blackout_B"
+command = ~D, DF, F, a
+time = 12
+
+[Command]
+name = "Blackout_D"
+command = ~D, DF, F, b
+time = 12
+
+; Eine trigger
+[Command]
+name = "Eine_Trigger_A"
+command = ~D,DF,F,x
+time = 12
+
+; Eine trigger
+[Command]
+name = "Eine_Trigger_C"
+command = ~D,DF,F,y
+time = 12
+
+;-| Double Tap |-----------------------------------------------------------
+
+[Command]
+name = "FF"
+command = F, F
+time = 10
+
+[Command]
+name = "BB"
+command = B, B
+time = 10
+
+;-| 2/3 Button Combination |-----------------------------------------------
+
+[Command]
+name = "recovery"
+command = a+x
+time = 1
+
+[Command]
+name = "dodge"
+command = a+x
+time = 1
+
+[Command]
+name = "CD"
+command = b+y
+time = 1
+
+[Command]
+name = "abc"
+command = a+b+c
+time = 1
+
+;-| Single Tap |---------------------------------------------------------
+[Command]
+name = "justfwd"
+command = F
+time = 1
+
+[Command]
+name = "justback"
+command = B
+time = 1
+
+[Command]
+name = "justup"
+command = U
+time = 1
+
+[Command]
+name = "justdown"
+command = D
+time = 1
+
+;------------------------------------------------------
+[Command]
+name = "CD"
+command = c
+time = 1
+
+[Command]
+name = "c"
+command = c
+time = 1
+
+[Command]
+name = "recovery"
+command = z
+time = 1
+
+[Command]
+name = "dodge"
+command = z
+time = 1
+
+[Command]
+name = "z"
+command = z
+time = 1
+
+[Command]
+name = "s"
+command = s
+time = 1
+
+;------------------------------------------------------
+[Command]
+name = "A"
+command = a
+time = 1
+
+[Command]
+name = "B"
+command = b
+time = 1
+
+[Command]
+name = "C"
+command = x
+time = 1
+
+[Command]
+name = "D"
+command = y
+time = 1
+
+; - [Hold button] - 
+;-------------------------------------------------
+[Command]
+name = "hold_A"
+command = /$x
+time = 1
+
+[Command]
+name = "hold_B"
+command = /$a
+time = 1
+
+[Command]
+name = "hold_C"
+command = /$y
+time = 1
+
+[Command]
+name = "hold_D"
+command = /$b
+time = 1
+
+;-| Hold Dir |--------------------------------------------------------------
+[Command]
+name = "holdfwd";Required (do not remove)
+command = /$F
+time = 1
+
+[Command]
+name = "holdback";Required (do not remove)
+command = /$B
+time = 1
+
+[Command]
+name = "holdup" ;Required (do not remove)
+command = /$U
+time = 1
+
+[Command]
+name = "holddown";Required (do not remove)
+command = /$D
+time = 1
+
+;longjump
+[Command]
+name = "longjump"
+command = D, $U
+time = 18
+
+
+;--------------------------------ooooooooooooooo
+;ブルーコスモス　弱
+[command]
+name = "combo_x"
+command = ~D,DF,F,x
+time = 12
+
+;ブルーコスモス　強
+[command]
+name = "combo_y"
+command = ~D,DF,F,y
+time = 12
+
+;蹴り　横
+[command]
+name = "combo_a"
+command = ~D,DF,F,a
+time = 12
+
+;蹴り　上
+[command]
+name = "combo_b"
+command = ~D,DF,F,b
+time = 12
+
+; nalow spike
+[command]
+name = "nalow"
+command = ~D, DB, B, a
+time = 12
+
+[command]
+name = "nalow"
+command = ~D, DB, B, b
+time = 12
+
+---------------------------------------------------------------------------
+
+[Command]
+name = "CPU1"
+command = D, D, U, U, D, U
+time = 1
+
+[Command]
+name = "CPU2"
+command = D, D, U, U, D, U, D, D, U, D
+time = 1
+
+;[Command]
+;name = "CPU3"
+;command = D, D, U, U, D, U, U, U, D
+;time = 1
+[Statedef -1]
+
+[State -1, tag]
+type = ChangeState
+value = 4712
+triggerall = command = "c" && command = "z"
+triggerall = (Var(14) = 2) && (partner, life > 0) && (partner, stateno = 4714)
+trigger1 = (StateType != A) && (Ctrl = 1)
+
+[State -1, assist]
+type = ChangeState
+value = 4716
+triggerall = command = "a" && command = "x"
+triggerall = (Var(14) = 2) && (partner, life > 0) && (partner, stateno = 4714)
+trigger1 = (StateType != A) && (Ctrl = 1)
+
+[State -1, dualhypers]
+type = ChangeState
+value = 4718
+triggerall = command = "holddown" && command = "b" && command = "y"
+triggerall = (Var(14) = 2) && (partner, life > 0) && (power >= 2000)
+trigger1 = (StateType != A) && (Ctrl = 1)
+
+;TaggingAI By Sludge
+[State -1, Activate AI]
+type = VarSet
+trigger1 = command = "CPU1"
+trigger2 = command = "CPU2"
+;trigger3 = command = "CPU3"
+v = 15 ;Tag AI Activation Variable
+value = 1 
+
+[State -1, TagINCheck1] ;energy depleted by a third, tag in partner? (Only if partner has more life) (20%) chance
+type = ChangeState
+value = 4712
+triggerall = (partner, stateno = 4714) && (var(15) = 1) && (statetype != A) && (movetype != H) && (statetype != L) && (P2life != 0)
+trigger1 =  (life < 700) && (partner, life > 750) && (ctrl = 1) && (random <= 700) ;Taking some damage
+trigger2 =  (life < 400) && (partner, life > 450)  && (ctrl = 1) && (random <= 500) ;In the middle
+trigger3 =  (life < 150) && (partner, life > 400)  && (ctrl = 1) && (random <= 300) ;Life is really low
+persistent = 0
+
+[State -1, PerformAssist] ;call in partner for an assist? (10%) chance
+type = ChangeState
+value = 4716
+triggerall = (var(15) = 1) && (statetype != A) && (movetype != H) && (statetype != L) && (P2life != 0) && (partner, life > 0) && (partner, stateno = 4714)
+trigger1 =  (ctrl = 1) && (partner, life > 100) && (random >= 990)
+persistent = 0
+
+[State -1, PerformDualHyper] ;call in partner for a dual hyper? (10%) chance
+type = ChangeState
+value = 4718
+triggerall = (var(15) = 1) && (statetype != A) && (movetype != H) && (statetype != L) && (P2life != 0) && (partner, life > 0) && (power >= 2000) && (partner, stateno = 4714)
+trigger1 =  (ctrl = 1) && (random >= 990)
+persistent = 0
+
+
+
+;AI
+;[State -1]
+;type = VarSet
+;triggerall = var(59) != 1
+;trigger1 = command = "AI_1"
+;trigger2 = command = "AI_2"
+;trigger3 = command = "AI_3"
+;trigger4 = command = "AI_4"
+;trigger5 = command = "AI_5"
+;trigger6 = command = "AI_6"
+;trigger7 = command = "AI_7"
+;trigger8 = command = "AI_8"
+;trigger9 = command = "AI_9"
+;trigger10 = command = "AI_10"
+;trigger11 = command = "AI_11"
+;trigger12 = command = "AI_12"
+;trigger13 = command = "AI_13"
+;trigger14 = command = "AI_14"
+;trigger15 = command = "AI_15"
+;trigger16 = command = "AI_16"
+;trigger17 = command = "AI_17"
+;trigger18 = command = "AI_18"
+;trigger19 = command = "AI_19"
+;trigger20 = command = "AI_20"
+;var(59) = 1
+
+
+
+;ドライブディバイダー
+[State -1]
+type = ChangeState
+value = 6998
+triggerall = command = "kck"
+triggerall = statetype != A
+triggerall = power >= 3000
+triggerall = Life <= 300
+trigger1 = ctrl = 1
+
+;チェーンドライブ ”コード：エデン”
+[State -1]
+type = ChangeState
+value = 9000
+triggerall = var(26) = 1
+triggerall = command = "eden"
+triggerall = statetype != A
+triggerall = power >= 3000
+triggerall = Life <= 300
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+; クリムゾンスターロード
+[state -1]
+type = changestate
+value = 13501
+triggerall = var(26) = 1
+triggerall = command = "kuri"
+triggerall = statetype != A
+triggerall = power >= 2000
+triggerall = Life <= 800
+trigger1 = ctrl = 1
+trigger2 = stateno = 301
+
+; エネミーゼロ
+[state -1]
+type = changestate
+value = 9009
+triggerall = var(26) = 1
+triggerall = command = "enemy_zero"
+triggerall = statetype != A
+triggerall = power >= 2000
+triggerall = Life <= 800
+trigger1 = ctrl = 1
+
+; ナロウスパイク
+[state -1]
+type = changestate
+value = 13505
+triggerall = var(26) = 1
+triggerall = command = "nalow"
+triggerall = command = "Minute_spike_D" || command = "Minute_spike_B"
+trigger1 = stateno = 1301
+trigger2 = stateno = 1306
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;モードチェンジ
+[state -1]
+type = changestate
+value = 3940
+triggerall = command = "modechange"
+triggerall = statetype != A
+triggerall = power >= 1000
+;triggerall = Life <= 800
+trigger1 = ctrl = 1
+trigger1 = var(26) = 0
+
+[state -1]
+type = changestate
+value = 3941
+triggerall = command = "modechange"
+triggerall = statetype != A
+trigger1 = ctrl = 1
+trigger1 = var(26) = 1
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+;===============================================
+;Hyper
+;===============================================
+; SDM heatdrive removed. 
+; heatdriver A
+[State -1]
+type = ChangeState
+value = 3000 - (var(59) = 1)*1300 ; =1700
+triggerall = var(26) = 1
+triggerall = !var(7) && !var(6)
+triggerall = !Var(50) ;  AI memory and focus
+triggerall = command = "heatdriver"
+triggerall = statetype != A
+triggerall = power >= 1000
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301 
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+
+; heatdriver A CounterMode version
+[State -1]
+type = ChangeState
+value = 3400 - (var(59) = 1)*1700 ; =1700
+triggerall = var(26) = 1
+triggerall = !var(7)
+triggerall = var(6) != 0
+triggerall = !Var(50) ;  AI memory and focus
+triggerall = command = "heatdriver"
+triggerall = statetype != A
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301 
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+trigger7 = stateno = 1500
+trigger8 = stateno = 300
+trigger8 = time = [1,40]
+
+
+;--------------------------
+; heatdriver C , KOF00 version
+[State -1]
+type = ChangeState
+;value = 3005 ; KOF99
+value = 3100 - (var(59) = 1 && p2statetype = L)*3060 ; = 40
+triggerall = var(26) = 1
+triggerall = !var(7)
+triggerall = !Var(50) ; AI memory and focus
+triggerall = command = "heatdriver2"
+triggerall = statetype != A
+triggerall = power >= 1000
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430] 
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+;--------------------
+; 3250 SDM chaindriver
+[State -1]
+type = ChangeState
+value = 3250
+triggerall = var(26) = 1
+triggerall = !var(6) && !var(7)
+triggerall = !Var(59); hide AI
+triggerall = command = "chaindriverSDM"
+triggerall = statetype != A
+triggerall = power >= 3000
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+; 3200 chain driver
+[State -1]
+type = ChangeState
+value = 3200
+triggerall = !var(6) && !var(7)
+triggerall = !Var(59); hide AI
+triggerall = command = "chaindriver"
+triggerall = statetype != A
+triggerall = power >= 1000
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+; 3199 chain driver countermode version
+[State -1]
+type = ChangeState
+value = 3199
+triggerall = !var(7)
+triggerall = var(6) != 0
+triggerall = !Var(59); hide AI
+triggerall = command = "chaindriver"
+triggerall = statetype != A
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+trigger7 = stateno = 1500
+trigger8 = stateno = 300
+trigger8 = time = [1,40]
+
+[State -1]
+type = ChangeState
+value = 684
+triggerall = var(26) = 0
+triggerall = !var(6) && !var(7)
+triggerall = !Var(59); hide AI
+triggerall = command = "ak_k"
+triggerall = statetype != A
+triggerall = power >= 1000
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+
+;=======================================
+; TEMP vars
+;=======================================
+[State -1]
+type = varset
+triggerall = command = "holdfwd" && command = "B"
+triggerall = time = [2,13]
+trigger1 = stateno = 1000 || stateno = 1006
+trigger2 = stateno = 1504
+trigger3 = stateno = 1521
+var(2) = 1
+
+[State -1]
+type = varset
+triggerall = command = "holdfwd" && command = "A"
+triggerall = time = [2,13]
+trigger1 = stateno = 1000 || stateno = 1006
+trigger2 = stateno = 1504
+trigger3 = stateno = 1521
+var(2) = 2
+
+[State -1]
+type = varset
+triggerall = command = "holdback" && command = "A"
+triggerall = time = [2,13]
+trigger1 = stateno = 1000 || stateno = 1006
+var(2) = 3
+
+[State -1]
+type = varset
+triggerall = command = "holdback" && command = "B"
+triggerall = time = [2,13]
+trigger1 = stateno = 1000 || stateno = 1006
+var(2) = 4
+
+;CM start temp
+;[State -1]
+;type = Changestate
+;trigger1 = command = "A" && command = "B" && command = "C"
+;trigger1 = statetype = S
+;trigger1 = ctrl = 1
+;trigger1 = var(6) = 0 && var(7) = 0
+;trigger1 = power >= 3000
+;value = 6100
+
+;AM start temp
+;[State -1]
+;type = Changestate
+;trigger1 = command = "B" && command = "C" && command = "D"
+;trigger1 = statetype = S
+;trigger1 = ctrl = 1
+;trigger1 = var(6) = 0 && var(7) = 0
+;trigger1 = power >= 3000
+;value = 6200
+
+;========================================
+; martial moves
+;========================================
+; Uppercut
+[State -1]
+type = ChangeState
+value = 1500
+triggerall = var(26) = 0
+triggerall = command = "Crow_Bite_A"
+triggerall = statetype != A
+triggerall = !var(59) ; hide AI
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+trigger7 = stateno = 220 
+trigger7 = (movecontact = 1) || time = [5,11]
+trigger8 = stateno = 510
+trigger8 = time = [7,14]
+trigger9 = stateno = 515
+trigger9 = time = [15,35]
+trigger10 = stateno = 530
+trigger10 = time = [10,18]
+trigger11 = stateno = 540
+trigger11 = time = [10,20]
+
+;炎有り;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Uppercut
+[State -1]
+type = ChangeState
+value = 1510
+triggerall = var(26) = 1
+triggerall = command = "Crow_Bite_AA"
+triggerall = statetype != A
+triggerall = !var(59) ; hide AI
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+trigger7 = stateno = 220 
+trigger7 = (movecontact = 1) || time = [5,11]
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+; Uppercut_C
+[State -1]
+type = ChangeState
+value = 1503
+triggerall = var(26) = 0
+triggerall = !Var(59); hide AI
+triggerall = command = "Crow_Bite_C"
+triggerall = statetype != A
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]
+trigger3 = movecontact = 1
+trigger4 = stateno = 301
+trigger4 = movecontact = 1 && time = [15,17]
+trigger4 = time = [15,21]
+trigger5 = stateno = 356
+trigger6 = stateno = 240 || stateno = 321 || stateno = 420 || stateno = 430
+trigger6 = time = [7,14]
+trigger7 = stateno = 220 
+trigger7 = (movecontact = 1) || time = [5,11]
+trigger8 = stateno = 510
+trigger8 = time = [7,14]
+trigger9 = stateno = 515
+trigger9 = time = [15,35]
+trigger10 = stateno = 530
+trigger10 = time = [10,18]
+trigger11 = stateno = 540
+trigger11 = time = [10,20]
+
+;炎有り;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+; Uppercut_C
+[State -1]
+type = ChangeState
+value = 1520
+triggerall = var(26) = 1
+triggerall = !Var(59); hide AI
+triggerall = command = "Crow_Bite_CC"
+triggerall = statetype != A
+trigger1 = ctrl = 1
+trigger2 = stateno = [250,280]
+trigger2 = (movecontact = 1 && time <= 10) || time = [5,11]
+trigger3 = stateno = [400,430]

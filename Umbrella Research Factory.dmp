@@ -1,0 +1,1282 @@
+;-| Single Button |---------------------------------------------------------
+
+[Command]
+name = "a1"
+command = a
+time = 1
+
+[Command]
+name = "d"
+command = b
+time = 1
+
+[Command]
+name = "c1"
+command = c
+time = 1
+
+[Command]
+name = "x"
+command = x
+time = 1
+
+[Command]
+name = "y"
+command = y
+time = 1
+
+[Command]
+name = "z"
+command = z
+time = 1
+
+[Command]
+name = "s"
+command = s
+time = 1
+
+;-| Hold Dir |--------------------------------------------------------------
+[Command]
+name = "holdfwd";Required (do not remove)
+command = /$F
+time = 1
+
+[Command]
+name = "holdback";Required (do not remove)
+command = /$B
+time = 1
+
+[Command]
+name = "holdup";Required (do not remove)
+command = /$U
+time = 1
+
+[Command]
+name = "holddown";Required (do not remove)
+command = /$D
+time = 1
+
+;-| Hold Button |----------------------------------------------------------
+
+[Command]
+name = "holda"
+command = /a
+time = 1
+
+[Command]
+name = "holdb"
+command = /b
+time = 1
+
+[Command]
+name = "holdc"
+command = /c
+time = 1
+
+[Command]
+name = "holdx"
+command = /x
+time = 1
+
+[Command]
+name = "holdy"
+command = /y
+time = 1
+
+[Command]
+name = "holdz"
+command = /z
+time = 1
+
+[Command]
+name = "holds"
+command = /s
+time = 1
+
+;-| CPU |--------------------------------------------------------------
+
+[Command]
+name = "a2"
+command = a
+time = 1
+
+[Command]
+name = "b2"
+command = b
+time = 1
+
+[Command]
+name = "c2"
+command = c
+time = 1
+
+[Command]
+name = "x2"
+command = x
+time = 1
+
+[Command]
+name = "y2"
+command = y
+time = 1
+
+[Command]
+name = "z2"
+command = z
+time = 1
+
+[Command]
+name = "s2"
+command = s
+time = 1
+
+[Command]
+name = "holdfwd2"
+command = /$F
+time = 1
+
+[Command]
+name = "holdback2"
+command = /$B
+time = 1
+
+[Command]
+name = "holdup2"
+command = /$U
+time = 1
+
+[Command]
+name = "holddown2"
+command = /$D
+time = 1
+
+[Command]
+name = "holda2"
+command = /a
+time = 1
+
+[Command]
+name = "holdb2"
+command = /b
+time = 1
+
+[Command]
+name = "holdc2"
+command = /c
+time = 1
+
+[Command]
+name = "holdx2"
+command = /x
+time = 1
+
+[Command]
+name = "holdy2"
+command = /y
+time = 1
+
+[Command]
+name = "holdz2"
+command = /z
+time = 1
+
+[Command]
+name = "holds2"
+command = /s
+time = 1
+
+;-| Other Stuff |------------------------------------------------------
+
+[Command]
+name = "taunt"
+command = s
+time = 1
+
+[Command]
+name = "striker"
+command = a+y
+time = 1
+
+;-| Super Motions |--------------------------------------------------------
+
+; Illusion Dance
+[Command]
+name = "Crazy Puncher A"
+command = ~D, B, DB, F, x
+time = 40
+
+[Command]
+name = "Crazy Puncher C"
+command = ~D, B, DB, F, y
+time = 40
+
+; Champion Puncher
+[Command]
+name = "Champion Puncher"
+command = ~D, F, D, F, x
+time = 40
+
+[Command]
+name = "Champion Puncher"
+command = ~D, F, D, F, y
+time = 40
+
+;-| Special Motions |------------------------------------------------------
+;Puncher Vision
+[Command]
+name = "Puncher Vision(fwd) B"
+command = ~D, F, a
+time = 20
+
+[Command]
+name = "Puncher Vision(fwd) D"
+command = ~D, F, b
+time = 20
+
+[Command]
+name = "Puncher Vision(back) B"
+command = ~D, B, a
+time = 20
+
+[Command]
+name = "Puncher Vision(back) D"
+command = ~D, B, b
+time = 20
+
+;Puncher Weaving
+[Command]
+name = "Puncher Weaving A"
+command = ~D, B, x
+time = 20
+
+[Command]
+name = "Puncher Weaving C"
+command = ~D, B, y
+time = 20
+
+;Parrying Puncher
+[Command]
+name = "Parrying Puncher A"
+command = ~F, D, DF, x
+time = 15
+
+[Command]
+name = "Parrying Puncher C"
+command = ~F, D, DF, y
+time = 15
+
+;Dash Puncher
+[Command]
+name = "Dash Puncher A"
+command = ~30$B, F, x
+
+[Command]
+name = "Dash Puncher C"
+command = ~30$B, F, y
+
+;Machine Gun Puncher
+[Command]
+name = "Machine Gun Puncher"
+command = ~B, DB, F, x
+time = 20
+
+[Command]
+name = "Machine Gun Puncher"
+command = ~B, DB, F, y
+time = 20
+
+;-| Double Tap |-----------------------------------------------------------
+[Command]
+name = "FF";Required (do not remove)
+command = F, F
+time = 10
+
+[Command]
+name = "BB";Required (do not remove)
+command = B, B
+time = 10
+
+;-| 2/3 Button Combination |-----------------------------------------------
+[Command]
+name = "recovery";Required (do not remove)
+command = x+a
+time = 1
+
+[Command]
+name = "ab"
+command = x+a
+time = 1
+
+[Command]
+name = "cd"
+command = y+b
+time = 1
+
+;-| Dir + Button |---------------------------------------------------------
+[Command]
+name = "fwd_a"
+command = /F,x
+time = 1
+
+[Command]
+name = "fwd_b"
+command = /F,a
+time = 1
+
+[Command]
+name = "fwd_c"
+command = /F,y
+time = 1
+
+[Command]
+name = "fwd_d"
+command = /F,b
+time = 1
+
+[Command]
+name = "back_a"
+command = /B,x
+time = 1
+
+[Command]
+name = "back_b"
+command = /B,a
+time = 1
+
+[Command]
+name = "back_c"
+command = /B,y
+time = 1
+
+[Command]
+name = "back_d"
+command = /B,b
+time = 1
+
+[Command]
+name = "down_a"
+command = /$D,x
+time = 1
+
+[Command]
+name = "down_b"
+command = /$D,a
+time = 1
+
+[Command]
+name = "down_c"
+command = /$D,y
+time = 1
+
+[Command]
+name = "down_d"
+command = /$D,b
+time = 1
+
+[Command]
+name = "df_b"
+command = /$DF,a
+time = 1
+
+[Command]
+name = "fwd_ab"
+command = /F, x+a
+time = 1
+
+[Command]
+name = "back_ab"
+command = /B, x+a
+time = 1
+
+[Command]
+name = "back_ab"
+command = /DB, x+a
+time = 1
+
+[Command]
+name = "longjump"
+command = ~D, $U
+time = 8
+
+[Command]
+name = "longjump"
+command = ~DF, $U
+time = 8
+
+[Command]
+name = "longjump"
+command = ~DB, $U
+time = 8
+
+;-| Single Button |---------------------------------------------------------
+
+[Command]
+name = "a"
+command = x
+time = 1
+
+[Command]
+name = "b"
+command = a
+time = 1
+
+[Command]
+name = "c"
+command = y
+time = 1
+
+;-| Tap Button |-----------------------------------------------------------
+[Command]
+name = "tap_a"
+command = x, x, x
+time = 10
+
+[Command]
+name = "tap_c"
+command = y, y, y
+time = 10
+
+;-| Hold Button |-----------------------------------------------------------
+[Command]
+name = "hold_a"
+command = /x
+time = 1
+
+[Command]
+name = "hold_b"
+command = /a
+time = 1
+
+[Command]
+name = "hold_c"
+command = /y
+time = 1
+
+;===========================================================================
+[Statedef -1]
+
+[State -1, AI Helper Check]
+type = ChangeState
+trigger1 = IsHelper(9741)
+value = 9741
+
+[State -1, AI Helper Check 2]
+type = ChangeState
+trigger1 = IsHelper(9742)
+value = 9742
+
+;=========================
+; COMBO VAR
+;=========================
+
+;========================================
+[State -1, Combo1]
+type = Varset
+trigger1 = 1
+var(39) = 0
+
+[State -1, Combo2]
+type = Varset
+trigger1  = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger2  = stateno = 205 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger3  = stateno = 210 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger4  = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger5  = stateno = 220 && animelemtime(3) > 1
+trigger6  = stateno = 221 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger7  = stateno = 226 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger8  = stateno = 230 && animelemtime(4) > 1 && animelemtime(8) < 0
+trigger9  = stateno = 400 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger10  = stateno = 410 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger11  = stateno = 420 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger12  = stateno = 430 && animelemtime(5) > 1 && animelemtime(7) < 0
+trigger13  = stateno = 260 && animelemtime(11) > 0 && animelemtime(13) < 0
+trigger14  = stateno = 250 && animelemtime(11) > 0 && animelemtime(13) < 0
+trigger15  = stateno = 240 && animelemtime(4) > 1 && animelemtime(9) < 0
+ignorehitpause = 1
+var(39) = var(39) | 1
+
+;===========================================================================
+;SUPER ATTACKS (Chou Hissatsu Waza)
+;===========================================================================
+;Champion Puncher
+[State -1]
+type = ChangeState
+value = 3000 + ((var(10) > 0) * 500)
+;triggerall = var(9) != 1
+triggerall = power >= 1000 && command = "Champion Puncher"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Crazy Puncher A
+[State -1]
+type = ChangeState
+value = 3100 + ((var(10) > 0) * 500)
+;triggerall = var(9) != 1
+triggerall = power >= 1000 && command = "Crazy Puncher A"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Crazy Puncher C
+[State -1]
+type = ChangeState
+value = 3105 + ((var(10) > 0) * 495)
+;triggerall = var(9) != 1
+triggerall = power >= 1000 && command = "Crazy Puncher C"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;===========================================================================
+;SPECIAL ATTACKS (Hissatsu Waza)
+;===========================================================================
+;Parrying Puncher
+[State -1]
+type = ChangeState
+value = 1200
+;triggerall = var(9) != 1
+triggerall = command = "Parrying Puncher A"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+[State -1]
+type = ChangeState
+value = 1210
+;triggerall = var(9) != 1
+triggerall = command = "Parrying Puncher C"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Machine Gun Puncher
+[State -1]
+type = ChangeState
+value = 1400
+;triggerall = var(9) != 1
+triggerall = command = "Machine Gun Puncher"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Puncher Vision(fwd)
+[State -1]
+type = ChangeState
+value = 1000
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Vision(fwd) B"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+[State -1]
+type = ChangeState
+value = 1020
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Vision(fwd) D"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Puncher Vision(back)
+[State -1]
+type = ChangeState
+value = 1040
+ignorehitpause = 1
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Vision(back) B"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+[State -1]
+type = ChangeState
+value = 1060
+ignorehitpause = 1
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Vision(back) D"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Puncher Weaving
+[State -1]
+type = ChangeState
+value = 1100
+ignorehitpause = 1
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Weaving A"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+[State -1]
+type = ChangeState
+value = 1105
+ignorehitpause = 1
+;triggerall = var(9) != 1
+triggerall = command = "Puncher Weaving C"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;Dash Puncher
+[State -1]
+type = ChangeState
+value = 1300
+;triggerall = var(9) != 1
+triggerall = command = "Dash Puncher A"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+[State -1]
+type = ChangeState
+value = 1320
+;triggerall = var(9) != 1
+triggerall = command = "Dash Puncher C"
+trigger1 = statetype != A && ctrl
+trigger2 = var(39) = 1
+
+;===========================================================================
+;DASH/BACKHOP
+;===========================================================================
+;RunFwd
+[State -1]
+type = ChangeState
+value = 100
+;triggerall = var(9) != 1
+trigger1 = stateno != [100,101]
+trigger1 = command = "FF"
+trigger1 = statetype = S && ctrl
+
+;RunBack
+[State -1]
+type = ChangeState
+value = 105
+;triggerall = var(9) != 1
+trigger1 = command = "BB"
+trigger1 = statetype = S && ctrl
+
+;===========================================================================
+;NORMAL THROWS (Nage)
+;===========================================================================
+;C THROW (close dir+Strong Punch)
+[State -1]
+type = ChangeState
+value = 800
+;triggerall = var(9) != 1
+trigger1 = statetype = S && ctrl && p2bodydist X < 10 ;Near P2
+trigger1 = (command = "back_c" || command = "fwd_c") && stateno != 100 && (p2statetype = S || p2statetype = C) && p2movetype != H
+
+;D THROW (close dir+Strong Kick)
+[State -1]
+type = ChangeState
+value = 850
+;triggerall = var(9) != 1
+trigger1 = statetype = S && ctrl && p2bodydist X < 10 ;Near P2
+trigger1 = (command = "back_d" || command = "fwd_d") && stateno != 100 && (p2statetype = S || p2statetype = C)  && p2movetype != H
+
+;===========================================================================
+;POW EXPLODE
+;===========================================================================
+[State -1]
+type = ChangeState
+value = 780
+;triggerall = var(9) != 1
+;trigger1 = command = "a" && command = "b" && command = "c"
+trigger1 = command = "b" && command = "c"
+trigger1 = statetype != A && ctrl && var(10) = 0 && power >= 1000
+
+;===========================================================================
+;CD ATTACKS
+;===========================================================================
+; Standing CD
+[State -1]
+type = ChangeState
+value = 240
+;triggerall = var(9) != 1
+trigger1 = command = "cd" && statetype != A && ctrl
+
+; CD Counter
+[State -1]
+type = ChangeState
+value = 245
+;triggerall = var(9) != 1
+trigger1 = command = "cd" && var(10) > 0 && stateno = [150,153]
+
+;Jumping CD
+[State -1]
+type = ChangeState
+value = 640
+;triggerall = var(9) != 1
+triggerall = command = "cd"
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;===========================================================================
+;ROLLS
+;===========================================================================
+; Guard Cancel Roll backward
+[State -1]
+type = ChangeState
+value = 770
+;triggerall = var(9) != 1
+trigger1 = command = "back_ab" && var(10) > 0 && stateno = [150,153]
+
+; Guard Cancel Roll Forward
+[State -1]
+type = ChangeState
+value = 760
+;triggerall = var(9) != 1
+trigger1 = command = "ab" && var(10) > 0 && stateno = [150,153]
+
+;Roll Backward
+[State -1]
+type = ChangeState
+value = 740
+;triggerall = var(9) != 1
+trigger1 = command = "back_ab" && statetype = S && ctrl
+
+;Recovery Roll
+[State -1]
+type = null ;ChangeState
+value = 750
+;triggerall = var(9) != 1
+trigger1 = command = "ab" && movetype = H && ctrl = 0
+trigger1 = canrecover && statetype = A && pos Y >= -12 && vel Y > 0
+
+;Roll Forward
+[State -1]
+type = ChangeState
+value = 700
+;triggerall = var(9) != 1
+trigger1 = command = "ab" && statetype = S && ctrl
+
+;===========================================================================
+;COMMAND NORMAL ATTACKS
+;===========================================================================
+;Trap Kick (chained)
+[State -1]
+type = ChangeState
+value = 260
+;triggerall = var(9) != 1
+triggerall = command = "fwd_a" && movecontact
+trigger1  = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger2  = stateno = 205 && animelemtime(4) > 1
+trigger3  = stateno = 210 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger4  = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger5  = stateno = 220 && animelemtime(3) > 1
+trigger6  = stateno = 221 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger7  = stateno = 226 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger8  = stateno = 400 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger9  = stateno = 410 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger10  = stateno = 420 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger11  = stateno = 430 && animelemtime(5) > 1 && animelemtime(7) < 0
+
+[State -1]
+type = ChangeState
+value = 250
+;triggerall = var(9) != 1
+triggerall = command = "fwd_a"
+trigger1 = statetype != A && ctrl
+trigger2  = stateno = 230 && animelemtime(4) > 1 && animelemtime(8) < 0
+
+;Slide Kick
+[State -1]
+type = ChangeState
+value = 440
+;triggerall = var(9) != 1
+triggerall = command = "df_b"
+trigger1 = statetype != A && ctrl
+trigger2  = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger3  = stateno = 205 && animelemtime(4) > 1
+trigger4  = stateno = 210 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger5  = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger6  = stateno = 220 && animelemtime(3) > 1
+trigger7  = stateno = 221 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger8  = stateno = 226 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger9  = stateno = 230 && animelemtime(4) > 1 && animelemtime(8) < 0
+trigger10  = stateno = 400 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger11  = stateno = 410 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger12  = stateno = 420 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger13  = stateno = 430 && animelemtime(5) > 1 && animelemtime(7) < 0
+
+;Close A
+[State -1]
+type = ChangeState
+value = 205
+;triggerall = var(9) != 1
+triggerall = command = "a"
+triggerall = p2bodydist x < 20
+triggerall = command != "holddown"
+trigger1 = statetype = S && ctrl
+trigger2 = stateno = 400 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger3 = stateno = 410 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger4 = stateno = 205 && animelemtime(4) > 1
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+
+;Close B
+[State -1]
+type = ChangeState
+value = 215
+;triggerall = var(9) != 1
+triggerall = command = "b"
+triggerall = p2bodydist x < 20
+triggerall = command != "holddown"
+trigger1 = statetype = S && ctrl
+trigger2 = stateno = 400 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger3 = stateno = 410 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger4 = stateno = 205 && animelemtime(4) > 1
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+
+;Close C
+[State -1]
+type = ChangeState
+value = 225
+;triggerall = var(9) != 1
+triggerall = command = "c"
+triggerall = p2bodydist x < 20
+triggerall = command != "holddown"
+trigger1 = statetype = S && ctrl
+
+;===========================================================================
+;STANDING NORMAL ATTACKS
+;===========================================================================
+;Standing A
+[State -1]
+type = ChangeState
+value = 200
+;triggerall = var(9) != 1
+triggerall = command = "a"
+triggerall = command != "holddown"
+trigger1 = statetype = S && ctrl
+trigger2 = stateno = 400 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger3 = stateno = 410 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger4 = stateno = 205 && animelemtime(4) > 1
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+
+;Standing B
+[State -1]
+type = ChangeState
+value = 210
+;triggerall = var(9) != 1
+triggerall = command = "b"
+triggerall = command != "holddown"
+trigger1 = statetype = S && ctrl
+trigger2 = stateno = 400 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger3 = stateno = 410 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger4 = stateno = 205 && animelemtime(4) > 1
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+
+;Standing C
+[State -1]
+type = ChangeState
+value = 220
+;triggerall = var(9) != 1
+triggerall = command = "c"
+triggerall = command != "holddown"
+trigger1 = statetype = S
+trigger1 = ctrl
+
+;Standing D
+[State -1]
+type = ChangeState
+value = 230
+;triggerall = var(9) != 1
+triggerall = command = "d"
+triggerall = command != "holddown"
+trigger1 = statetype = S
+trigger1 = ctrl
+
+;===========================================================================
+;CROUCHING NORMAL ATTACKS
+;===========================================================================
+;Crouching A
+[State -1]
+type = ChangeState
+value = 400
+;triggerall = var(9) != 1
+triggerall = command = "a"
+triggerall = command = "holddown"
+trigger1 = statetype = C && ctrl
+trigger2 = stateno = 410 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger3 = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger4 = stateno = 205 && animelemtime(4) > 1
+trigger5 = stateno = 210 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger6 = stateno = 215 && animelemtime(3) > 1 && animelemtime(4) < 0
+
+;Crouching B
+[State -1]
+type = ChangeState
+value = 410
+;triggerall = var(9) != 1
+triggerall = command = "b"
+triggerall = command = "holddown"
+trigger1 = statetype = C && ctrl
+trigger2 = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger3 = stateno = 205 && animelemtime(4) > 1
+trigger4 = stateno = 210 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(4) < 0
+
+;Crouching C
+[State -1]
+type = ChangeState
+value = 420
+;triggerall = var(9) != 1
+triggerall = command = "c"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+
+;Crouching D
+[State -1]
+type = ChangeState
+value = 430
+;triggerall = var(9) != 1
+triggerall = command = "d"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+
+;===========================================================================
+;JUMPING NORMAL ATTACKS
+;===========================================================================
+;Jumping A
+[State -1]
+type = ChangeState
+value = 600
+;triggerall = var(9) != 1
+trigger1 = command = "a"
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;Jumping B
+[State -1]
+type = ChangeState
+value = 610
+;triggerall = var(9) != 1
+trigger1 = command = "b"
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;Jumping C
+[State -1]
+type = ChangeState
+value = 620
+;triggerall = var(9) != 1
+trigger1 = command = "c"
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;Jumping D
+[State -1]
+type = ChangeState
+value = 630
+;triggerall = var(9) != 1
+trigger1 = command = "d"
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;===========================================================================
+;TAUNT
+;===========================================================================
+[State -1]
+type = ChangeState
+value = 300
+;triggerall = var(9) != 1
+triggerall = command = "s"
+trigger1 = statetype = S
+trigger1 = ctrl
+
+
+;=====================================================================================
+;-----[ AI MODIFICATION ]-----
+;=====================================================================================
+;Crazy Puncher
+[State -1, Crazy]
+type = ChangeState
+value = 3105 + ((var(10) > 0) * 495)
+ctrl = 0
+triggerall = var(9) = 1
+triggerall = power >= 1000 && random <= 900
+trigger1 = p2statetype != A
+trigger1 = stateno = 260 && animelemtime(11) > 0 && animelemtime(13) < 0 && movehit
+trigger2 = p2bodydist y >= -40 && (p2bodydist x = [15,50]) && p2statetype = A && p2movetype != H && statetype != A && ctrl
+
+
+;Champion Puncher
+[State -1, Champion]
+type = ChangeState
+value = 3000 + ((var(10) > 0) * 500)
+ctrl = 0
+triggerall = var(9) = 1
+triggerall = power >= 1000 && random <= 400
+trigger1 = p2bodydist x > 25 && p2statetype != A
+trigger1 = stateno = 226 && animelemtime(3) > 1 && animelemtime(5) < 0 && movehit
+trigger2 = (p2bodydist x = [10,40]) && p2movetype = A && p2movetype != H && statetype != A && ctrl
+
+;Vision
+[State -1, Vision]
+type = ChangeState
+value = ifelse(random <= 700, 1040,1060)
+ctrl = 0
+triggerall = var(9) = 1
+trigger1 = p2statetype != A && p2bodydist x = [15,35]
+trigger1 = backedgebodydist > 60 && p2movetype = A && random <= 400 && statetype != A && ctrl
+
+;Vision
+[State -1, Vision]
+type = ChangeState
+value = ifelse(random <= 500, 1040,1000)
+ctrl = 0
+triggerall = var(9) = 1
+trigger1 = stateno = 260 && animelemtime(11) > 0 && animelemtime(13) < 0 && moveguarded
+trigger2 = stateno = 250 && animelemtime(11) > 0 && animelemtime(13) < 0 && (moveguarded || movehit)
+trigger3 = p2statetype = A && p2bodydist x = [35,60]
+trigger3 = random <= 100 && statetype != A && ctrl
+
+;Machine Gun
+[State -1, Gun]
+type = ChangeState
+value = 1400
+ctrl = 0
+triggerall = var(9) = 1
+trigger1 = (p2bodydist x = [0,25]) && p2statetype != A
+trigger1 = stateno = 260 && animelemtime(11) > 0 && animelemtime(13) < 0 && movehit
+
+;Reversal
+[State -1, Reversal]
+type = ChangeState
+value = ifelse(random <= 500,1200,1210)
+ctrl = 0
+triggerall = var(9) = 1
+trigger1 = p2movetype = A && p2statetype != C && p2bodydist x = [20,40]
+trigger1 = random <= 200 && statetype != A && ctrl
+trigger2 = p2statetype = A && p2bodydist x = [15,40]
+trigger2 = random <= 600 && statetype != A && ctrl
+trigger3 = stateno = 260 && animelemtime(11) > 0 && animelemtime(13) < 0 && movehit
+trigger3 = p2bodydist x > 25 && p2statetype != A
+
+[State -1,JHKD/JHPD]
+type = ChangeState
+value = ifelse(random <=900,620,630)
+triggerall = var(9) = 1
+triggerall = random <= 500 && statetype = A
+triggerall = p2bodydist x <= 40
+trigger1 = vel y > 0 && ctrl
+trigger2 = vel y > .45 && stateno = 201 && ctrl
+
+[State -1,JLK]
+type = ChangeState
+value = ifelse(random <=700,600,610)
+triggerall = var(9) = 1
+triggerall = random <= 200 && statetype = A
+triggerall = p2bodydist x <= 40 && p2movetype = A && p2statetype = A
+trigger1 = vel y > 0 && ctrl
+trigger2 = vel y > .45 && stateno = 201 && ctrl
+
+[State -1, RollFWD]
+type = Null ;ChangeState
+value = 700
+triggerall = var(9) = 1
+trigger1 = statetype != A && ctrl
+;trigger1 = p2movetype = A && P2bodydist X >= 50 && random <= 400 && (p2stateno != [120,152])
+;trigger2 = p2movetype = A && (p2bodydist x = [40,70]) && random <= 100
+trigger1 = backedgebodydist <= 70
+
+[State -1,ROLL BACK]
+type = ChangeState
+value = 740
+triggerall = var(9) = 1
+trigger1 = statetype != A && ctrl
+trigger1 = p2bodydist x <= 40 && p2statetype = L && backedgebodydist > 60 && random <= 500
+
+[State -1, JUMP]
+type = ChangeState
+value = 40
+triggerall = var(9) = 1
+triggerall = statetype != A && ctrl && p2movetype != H
+trigger1 = (p2bodydist x = [120,170]) && p2statetype != A && random <= 100
+trigger2 = (p2bodydist x = [10,40])  && p2statetype = C && random <= 200
+
+[State -1,RUN]
+type = ChangeState
+value = 100
+triggerall = var(9) = 1
+trigger1 = (stateno != [100,101]) && statetype = S && ctrl
+trigger1 = p2bodydist x > 20 &&  p2movetype != A && random < 300
+
+[State -1, HPClose]
+type = ChangeState
+value = 225
+triggerall = var(9) = 1
+trigger1 = (p2bodydist x = [0,20]) && p2statetype != A && p2movetype != A
+trigger1 = random <= 900 && p2statetype != L
+trigger1 = statetype = S && ctrl
+
+[State -1,CrLK]
+type = ChangeState
+value = 410
+triggerall = var(9) = 1
+triggerall = (p2bodydist x = [0,23]) && random <= 1000
+triggerall = p2movetype != A  && p2statetype != A
+trigger1 = statetype != A && ctrl
+trigger2 = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger3 = stateno = 205 && animelemtime(4) > 1
+trigger4 = stateno = 210 && animelemtime(3) > 1 && animelemtime(4) < 0
+trigger5 = stateno = 215 && animelemtime(3) > 1 && animelemtime(4) < 0
+
+;HP/HK
+[State -1, HP/HK]
+type = ChangeState
+value = ifelse(random <= 700,220,230)
+triggerall = var(9) = 1
+trigger1 = random <= 400 && (p2bodydist x = [50,65]) && p2statetype = S
+trigger1 = statetype != A && ctrl && (p2stateno = 100 || (p2stateno = [20,21]))
+
+;Trap Kick (chained)
+[State -1]
+type = ChangeState
+value = 260
+triggerall = var(9) = 1
+triggerall = movecontact && p2statetype != A
+trigger1  = stateno = 200 && animelemtime(4) > 1 && animelemtime(6) < 0
+trigger2  = stateno = 205 && animelemtime(4) > 1
+trigger3  = stateno = 210 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger4  = stateno = 215 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger5  = stateno = 221 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger6  = stateno = 226 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger7  = stateno = 400 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger8  = stateno = 410 && animelemtime(2) > 1 && animelemtime(4) < 0
+trigger9  = stateno = 420 && animelemtime(3) > 1 && animelemtime(5) < 0
+trigger10  = stateno = 430 && animelemtime(5) > 1 && animelemtime(7) < 0
+
+[State -1]
+type = ChangeState
+value = 250
+triggerall = var(9) = 1
+triggerall = random <= 600 && p2statetype = C
+trigger1 = statetype != A && ctrl && p2bodydist x <= 40
+trigger2 = stateno = 230 && animelemtime(4) > 1 && animelemtime(8) < 0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  H@à	&éŠ <‰•tH:Åº   ¯	 ' )€/€&€*€ €$ "€` *€± J`ŞMï¦X ,À“X €wS
+Ë µ• ¬F:@à†|c>V#«‘ §;ó±éé ûíôó±Ïap)(C™ ún
+ÎÄ 
+€L%   >w#\*æ3D:À¡_|¬FV#`¬K>âc5Òé T  ğ± È…wîÂµ    İˆ@	  @Ô (cá†¬ €;w   °çnD¡   p© Ò À»P  Øs7"„   "€§AHEÕl	J–€„A@‚l   ğH X¶")Ç¤  ëŸÁQ&A¶I)¸ER )ÿF!Š…À#  ¤H ` °Xøhxø ¨ H@à	æéŠ <‰õtx:ÅA   ! ¡á‚Zì`+H †,€ã ğ€|P4<H|4T$PŠ ğP“uÊ:ÅbÄ  dR° >Œ¶ åÜ MÙ œ@R _ 1 O R _ M U A I D Á T b<”ÀtºN± X€'±  ]§ @ ğ5áğ ğĞP@À@Ö)€@	ÌkëuŠx   ° RÅ“ØZ A@µ$¸VX
+ Æ»* 	  VÃ@B€q ø@¾ (" ¤ ¾ š ª ‚ ’ ˆ ‚¨ Åx(I;¥b± Ob  ÒN€. 
+àkÂ	à	@à  
+ 
+ 	€'€¯S, €˜$Ö×)ëğ  à& è ¤ ¾ š  ‚ ¾ ˆ ª¨ ’x‚i:Åb( Ob5 šN±”  @	€ê!@
+ Ë¹ ³% ªÖ  œ  ŠwRœƒJ…JAJ©,   €E _À À€À@@@@ O0 k§X , %0I¬µSÚ)à  À`¾	1/eÜ¤ ‘Q°— ğÊ¿Qˆ±øH  ÄK à ø hxøh¨H 	 @à æíõvŠÅ<‰  x; º )€¯	&€'  €/€"€*€*€$ ` ÚN± X J`“Xm§¶S,À/  €$À
+sĞzÆ…€]å§ù)ä€ `WU~
+EB+Ø v•Ÿå§€]Wù)E -`ØU~
+ŸBn 
+ v•]å§Ğ"€U…ì*?…O!  »Ê®òShŠ _Ä°«ü?…Ü  ì*»ÊO¡ShA%Ä®ò•ŸBî v]å§Pøƒ®òS(rÀ °«ü*?…V€cì•ŸB v€]å§ù)´êÌaW«ür…V(°ì*?O¡°  »Ê+Ì½  Õ³Bë ¶€mõ¬+<b[=VÏ
+­B. Ø ¶Õ³¬P´€mõ=+¹`[ØVÏ
+³B+ V¶ÕŠ \ °­l«g…Y¡ |ÛêzV(rÀ¶°­g…V 	l«ÛêY¡
+¹— ØVÏ³B ÿ¶ÕY¡à Ûê¶zVÈZÀŒ±­
+E f ØVÏÕ³B.Ğ
+ ¶‡mõ¬VÈ©3¡À¶z­Z"À2°l«g…Y   µ$­0X£„°F	ùöBjI´  ¬QkLÔ  à3  )®X]üaüïA€ ™
+hØŠ¤zl#d#dÈÈzlkl#T H !lEŞ7‚ˆ@3©€İ €yL…÷Ğ_'dq€Å:!‹3€ ,ş	YœA`ñ×Àî €¼TvG ä¥ğ9‹ÀB÷€ÏY ºŸ|Î"@°Ğı¼EâšÔ :R¥ø+ùÃø)?EŠ~uã§HA€Oä™
+ï ¿NÈâ  ‹uBg Xü²8ƒ8Àâ¯€İ@ y©ì ÈK*`w¤K^ò‡ñSÎ  #øë„,°î'às¢Ã–…Œ¿Bè-9‹ %B÷ğYÀºŸ€Ï"@ ı|Î¼°Ğ*`w@^R»#A€ ò—
+Ø‘¿NÈâ  ‹uBg Xü²8ƒÁâ¯ğ¾@ š©…÷ ĞL*¼o\flE5¶*2¤d=¶=¶2Dç#e	…ÁV$íŸ³,t?œE€ ¡û	ø˜`ÍTxßF  h¦Âû7‚ @3ŞÅ(Î @ øë„,ŠT³Bş0~j¥z!üğ9‹ ÀB÷ÏYºŸ€Î"@ Ğı|$±_'dq€Å:!‹3€ ,ş	YœAÈ`ñ×xß  ÍTÂûF h¦Ş7‚Ê6C3jA {ü×	YœPbñTxß€Í¦ÂûF)RbhKøÃømEÒÖ¶22Vd=d=¶" ’)¶ üaüÛA€TÒ™
+ï ¥ÍTxßg è~>‹ 
+X÷ğ9ÁBŸ€ÏYœº‡·H…D´V'às0…î!‹3,ş:ïA€D ™
+Èâ‹¿N>g Xè~9‹ B÷ğ)RÇ øÃø\¦   –³  'À‰ 2:‰3€ ,¶	HœA`±Õ@â ‹­N'€@ ‹ĞÅ	@æs   ˜< L@&O @÷&Ï {“€½ÉÀàğâxq¼8 œ@ 
+ @ È  dN2'÷&Ïßà€€ÉÀä	`òq x ¼8^œ@œ@ 6 @ È  dN2'™`	 €Ì\@æxoò ¼7yŞ›¼/N €'  €°À‹Àä	ò` •0y8ƒÀb«€Ä [$Î @°Øêq\ t€ º8]œ@œ@€4 € È  dN 2'™	 €Ì @æxq8 @€ ¼^œ/ ïM€÷&À{“€Ä [$Î @°ØêqÅV' p ‹ĞÅ	êâäù@æ s9 œ@  @ È  dN2'À{“çà½ÉğŞäq^ x€ ¼8%^œ@$Î À°ØêqÅV' 3€¶:‰@ ,@ ]œ€.N '  yFK9]œ@ Î @Øê$ìÍ°N@â€‹­gZXlu9 œ@€  @ È  dN 2'™	 8„Ìèâtq8 A€ºÕ	Hœäqa±òğŞ½2xo™À [€Ä À,àdN2'‰3ğ,¶:œ@€M^]  ï 2'À‹Å	8ĞĞòğâ %xo¼8Èœ@€ïM^@    B9  h|*(q@Äó© ÄG \¦‚zA 0Ÿ
+JwÀe*¨Ş—© ÅDGêµç*(qhÀ|© Ş  —¦‚zGA€ \™
+êˆ;t)Ï‹=ï˜€ËTP½# .SAõ @{¸L”8‚ `>Pâ€ùTA‰#©‡æSy±ÑâùTPâ#€æSA‰ @ ™O%Atš<Hz^ìGÀ Ì§‚JA€0Ÿ
+(q6Ã|*{Ê€b%  ,˜O”8‚€çl>
+JA2Ÿ*(qÑqÌ|ìy±`šó© Ä@    C9  hÏ*tq@Ä?«ĞÅG Ô¦A ğ³
+]w@m*ğßµ©À3DGêµ¦*tqhÀÏ©Àß  µ¦GA€ Ô›
+üˆ;T)Mfï˜€ÚTà¿# jSş @{¨Mº8‚ àgèâ€ŸU¡‹#©‡~ViÁÑ¢ŸUèâ#€~V¡‹ @ ùY….Ctš<HjZ0GÀ ü¬B]A€ğ³
+tq6ÃÏ*ÌÊ€bš….  ,øYº8‚€çìg
+]Aò³*tqÑqÌÏ¬iÁ`š?«ĞÅö   G E‰M A %¾I $ìÈ	@„   € … |0<H<4|8|T0bS@‚Öœ€8@æi €$ ª€%€! )€"šSìHØ €0pğµ€]@	\sŠâ §@@Š šª œ ¾ b N±c   ¡kH@À  )¶L $xÍ	ˆ  Å	 €„¯9 q€‰ñ  U P C NŞêHàæ™kÆo’‚›gÎU1¿IIpóÌWXå7$ÁÍ3á?ßIpóÌ9äç7&	n  ü¬@j´gZCH‘Òƒ!GÈ€ ô`5Ø*  h¤H ÕÀ ©A«#  >R‚VGœ|¤Á ®H)óşĞ €Ã¦H­A€ ø‘
+Z‚ ğ#´:‡;äM™÷ˆ+uâÀG*hê€TĞÕ=© )0#TĞj°ì™BF ”$¥;óşĞyÒ )O E2ïNvÖšM™÷‡EÒ..„Ì@ Jvƒ!cH‚Ò?@Šì$nb´è°WĞ”yl  
+ÈDç…‹«íK7tCtüGÅÙ¾íK7Dˆ”Û—nÑÉÎ¹hûÒ/İ  ¶AV µÚ3-¡vHßÑ#d` Øwôı• –È@;$`ë`€TÀÖ =©­#N
+zR`@R$–A‚èÀaÓ¤[G @ ôI¶A€ è“
+lDÇÒ†¶”‰:‚ q 'Øu@O*°ëT`	˜*Ğ,5ú~„L!# ûÒ¾£A‚è<iOĞ–¿'Ú!$ˆÎ';km¶D!i—Bf Ú‚}G?Ñ±$aß´C~„Š71KtØ )hË AB  Pe¥hº²ôdAp••º²²$Ipp•ºº²T1p•º²D´_p••º²²´pq•º      º²¤J´p•º²4´p•ÒBW–éI®¥…®,,…\\¥…®®,q \¥……®,í \¥¥…®,%ri\«´Ğ••¥€„«´ĞĞ•¥µ.ˆ«´´Ğ•¥  €«hìÕ"îpJÈ2À °;œ§„J üRÁ¯#€¶¥‚_G @ lJ¿5Øl²3Yë8€­Tğ× [©à¯#C¶RÁÉ‚è¸ 2•ü:‚`+*øuÀVTğëP£­€Ÿá”8%d
+`wØN	Dç‘ŠìL&¢ãÉÎZv;“Ñ„ŒG&ì§Ã)!c¨@»ÃÏpJ² :  dgˆÓ\š d š b  >wá€|J$t  ˆhJ(hÜ…Ã)‘ ø   ô yLáu‚¯‰b€  ğ.› hüÜ…›İ ©    ªzä¯ÀÀw+0    ^ V ^ ^%  ^Ğ$Ğsfâø$    ol¹€FÄ0   TÙ   `S3…	6$§' !€€	,.H@B 
+\y¬.$\€ ¡iHx!œÁ†€„HÈ! 2‚€„¨$ ¡ÂH`B@€„ 	$p¦	$H¸q«     º Zk„ôšFäÔ ;I+7D“æŠ À¢ÂJ`K|„°ŸiXçD   ÀN;Ã]¡Ù©¡€ï2¹ä¿…†ƒD…D„„„U÷Ó†D†V‡}V”
+tı÷àë'ÉFHã ¬ è#Ò£Ñ¶	øsëï’iöyƒÈr.iYN9"ËÍçCdµùü¨¢6ŸD–ÓNƒÈrËiYd9"ˆ,§A‘å4Ó ²œrD–Í}ÈÀ»#Ë¶Ï¢@i`<Ùı‡g$ØäMjŒ“¢IsE É`¥ÁZ#Ä
+Ô4"ÀÀJ¥‹vËvDÍL!ƒŠ{7MCÁOŠÆ…CƒßFÅÄXÌÃ
+õêŸ·f¨Ğ‹çé“Ö+	/,Ú-
+Ø5JA*cÉ$\jàXÒjÈv° x£°Èv\Ê Òj°°X¨y£—€`w—¢ÄÒÒ2²-´¡˜æğs¶á‘ì@-€àáØtÄÄğğĞzA²ñ‡”şCÿKâ=$z¯<Î*£¿8ÒãG3  †Pô¿ 0ÖQS¸‹‰KÚæ•hÃBfÒ¾»½%¿––‘†ïGÙ#›…
+ì©" »€Ãã~43ú%=T`®¸T!¬¤Õí!`! ôF#`İa¡´_‚È^
+ˆ3VKË^Ÿò“+‡Èv\ªO ÒjÈ°°üz£Î*¿8<ãG3£—úRÒ´²,€Şh,ĞäÊ9§¼ÇŒ°P°×/Áî/D‰¯¥edOZ›¡†®œ§>im`%-qE»e`;¢æ…•AE“ÖfÈà*çéÀ\[KX©Áğı(xg³PÀ\©OX©«!ÛqÀB HFÀB4"Lí	
+ÔV¢¶Ö´[#j^XT°Ik3$bŠóô.…¹ii5d;X ¼ÑXd;.• i5XXj]¼ÑjÈv\° Ò£°"ÀòxÃãì©3ú»€%=~4Ê{ÌX{}ìR@”øZZFöVr^X´[°#j3¤TóôIk­ÍP¿œÎÓ'˜+‚ ã+y¬É•»ÃB%¾–‘½(¼Ÿ–e/x4ÜÅÄimóJ˜(H”ñcmÔPÈHFø(pé(H"KQPusSE€+‡ÇÙhfôwVJzüÀ€€Ğÿ‚ÚEGMQğ¿tÉ{"x‚Ş+†¡ ’“BÈCÿ»Ã%¾––‘½´¡X±ğs¶-‘ì@æ0âáá˜¸Z›+6k,’:4P°@áñĞc±€€€PƒP!pbs°Ğ®[}3>(5	©S-!«!ÛqÀB HFÀB`)í0ïĞ@ µA A—bB€´²,,>ŞhÉMãIk3tR‘óôİ20°QóÂ¢ ¢€Q)øÂØãÊ~
+
+bP4.ü6¦ø+&Å4ÅÄ%YóJ4Üj0im55@ÿ*8<Î3£¿RÒãGÁÿÒ!÷ŠaB{OÄ¡y«@½¨Şğ5ÈÅÑ$ú•ÙK%@ZKo4ZÙ@o4XcÉâ`à=l:bxxxhm(&Øüœm$;9xxx¡¢É•‚İa
+ˆ_KËÈ^Ü41J¤µ‚<ÃyúÓc€%!CAVBÖX´[°#j^²T¥@M#`€À`ğÓPqáP`·ƒ¢1±Àà"0Å_•‹ÔH5ˆ¬5B‚I²C€pC4ğy«½¨Şk¬Çb+‚ Ù+˜ı(ÛL³PÁğÿÒ!c DÁ¿ 0 QSô©"ÀĞ€Ããì43ú»[%=~ [TØ Å¡ÀiÇá ­–	8Œ
+ 8A{8‚št‚‚‡‚Š1CD„Ï„ÁÀEIV‚†($	, 
+ 
+
+.
+
+V„©€$a¢“Í
+§Õ	‘¢û'á†#ùŠÙH£q¹¤÷w1MZÛ¼O¶g£™Ñßø)éñj5@ÿñ5)£÷ŠDÁÿÒòˆn ÷Ša(¨Ä§ÑÁî°D‰/¥ed/É•CªhC1«áçl[#ÙÌ`ÄÃÃ1q<´6Vl<<8ÖX2¶ãRÆ VC€…€…Š×jÈv\° Ò£°MŒ6y	O77Ğô`µêRÄyú¤•úí–ìˆšÙWJP`€À``ğÓ¢qáPà·ƒ_1±À1ÅÁ"5‹ÁNB€m±zÃç­;ô¢D“Ô Fˆ%7iD¦µCë¨”ñHFÔPpéÈHø(Q(us"KPõ.ÒM¼ƒ¥ÔÂ4LAAêC;“08(Ø™˜ñ18@@©H8@88@@ˆ0	ùÀà$ĞÁh‚
+—‡‹…„Š„
+›ƒ…òpEcÉønl^àX    ‹+‡0DÜD`$40D0E`$4‹	
+„ˆ
+„ˆ
+ ‹
+ˆ‹•‹¤‡ˆ$	Œ‰™…™™…ˆÀ  @A"  °D à" à `10Ò" À 1@Ò°Vñ‘Ëtñ±‚IàÇJà§A€€€s€€@‚€Å€‡h€X È8h¸xà ğ9p È HØHX`àˆÀ xğ€€ øHØXÈ(  0X Àp°pØˆ èP X¨0 (X-+
+$N0 1 0 . 0 'à(@`A@C@ÀDØ† (tŒ¤L`dxx¤P¤LdTxd„DŸ†	ˆ‹•‹¤‡ˆ$	Œ‰™…«™…ˆ9¥‹‘ˆ’‰Š„ †‰‹…€!ĞA ã$bâñ4`!ppR óó$€!B !P‚ò ó4`€!PRA ó$ò!ğ`!pbR 5%€!pB °À   °"  D  2²*˜~F~$*: BX,F^B6JbT2“CyFIƒEàpz¨b°`z€Ø¨Şáš@@@,@@#'??'&&&)2  Eàa @C@@àA ƒd@àEa@  f@  d@àE B`d@E a@d@ @àA@d@àe@€`c@@à@@ ÜD@! (‚„p@ p%0#0@ Ğ!  ğv   $ ğS€°!P<2€0¼:fà
+š@ w'`@à@@@àÅ@@ @(üÆ¡„TÜ–8„ À‡q  0`70åp@` € À  “0  ` Üã€F.üT(Â€ÍÃ@ÄAÑÄ‰0h80hc ‹€0ƒ…`Ğ‚` °%`' pğ²Q¥À€`A‚ÂÁE‚…ÂË„¸RÃƒ‰ Á±   `   P` `   àÒ` P ä` p$ € C"€€@@€®‚ ƒ@vèP0à0P00	§k
+	à.@`A@@à@@ A A`@` I Á@@A@@à@@ €À@ Ä@`€€B€€@‚‡€‚ÁÃ øÄ( HYX °8`xI 0lR8
+€@ !@ BÀĞ(á $¨ü(c¬0Ø`8Ph`¨h`XÀ`X@ep00°P‘Ø‚²
+$0Å l,’ƒ·$„Ÿ„‘„à%pà0@ p! 0# w Ğ  Ğ$ıP/á7¤B@@`àn Ä¡€  °È …ó8ˆ»‡ƒ.˜„Ğr! °0ğ70â@`1 `& `@$ `& ` "l&HAÃ‰É€·„At(øƒ,-;—‚ƒ
+rğ,,¼^&,•HÆ08`XXX?W`Ø$`$P4T@$ M\pˆH‘ÀÀˆ`-È @t˜<$LT`L      4<Ô8$4 <\¤HÌ0ı!T#’ú xs|Ş*C/ª7ôH¸Û'‘¨·Œ‚€G8£00‘¬‚,Ó¨Ì|™Á^TPkª’‘
+÷!JáGÒ†>`³±|^<¡­ßÉ›„±Ü$ F“ ®²F`
+àp)€$›€   ¬iU #“Ú}Áš>qëĞÙ"›°	w")Á¶õÍ\\\^rãs\a¦lÊq+UwrC,×Ä{2†º‹KÓå>U²ÏOü>_sq³Š+‡Ÿp’iva7›æLH‹q¹´¤	Û±+¸-opMõ‡Û’Ô—ş©¹F¾2Ö=O´ºÄ2!RM’3åZ0Ûğ;l"ûÕÓª^õ3¥Ê—W&òŸpFÔÉe‡†Ÿ@à³¾È_‚§y_‰wìÁ#·©iœ|E<.
+ğYç›ô,ë¯r–°?¡]¢vF¯hÛ!Ò®ïÈ³ì–&lÊ^è5»eeGá	aÃ~–*W`y*ğå/ôX~A6	¬x²E¦ÂKM¶ÂÀ€€ÂÀ€À€ÂÀYÑ@ÃøÓ	µR°­pÈ°á‘°ÈhE¤˜o%æòÇòÄˆÆÁÀÃ  Á€ A…ÆÄÁ „IÁÀ AÂ Â€‚À@Ã€ÂÄÀÀ@€€À€Ã@Ã@Á@g˜†Â,—¢VRdá#AÁÄ5¹2şÒ8˜ùÒ<ƒ½œ^å4x0’‘
+T!JáªGÒ÷ ˜±[   ¸Is‘kÔŸ“6´Ti`°qJØlLø.Ø8%§„M\;›  PñOW  ¤èÚ5´©ğ³QKØ-a£%,6ÊFÙ¨%lfòèì"âËAk°uAAèD¡EA:D§@oÒ7¡
+@'Ô*Ÿ V
+NvDÄ%%%şxF%~Ä"À[™87¶8ş F4
+*(4&
+ L&Z
+€¿àÜˆdvRëA¬½Â¶Â!Á†GÂ¶6<­pèá‘°°…ƒD°„…mC‚„…m…‚,l+lx$a[áP`Ã#aÛ
+‡‡	V84ğHXØÂ¡!ØGÂÂ¶Á†¶h6<°°­pD°á‘SE€¯‡ÇÙhfôw(JzüÔj€ş.]:j¢á.&Hk›WzOÄšqÓÄÜLÜp­‡MG¡Å‡Ÿ³md2{(CÁOŠÆ…CƒßFÅÄ!¼Á§OZ›øV*0W¥²4L¼ƒÔÂA²
+A*0W¾V.5Ù2û)Ö<Ñ’ÂÑg|¾E39GÍ:0L”7|Ş*˜F/ª&ë±¢Ij=§¡À ¡ÀÀàEãÂÁo#Š¿bbTŠó`ŠQq?gÛBÉd<àXcÉbâàh=l:ÙxxxA
+¬z¨‚º@i¹Áî°D‰/ed/ ò­¥[Bÿ¡ô^1É*ï‰w1qZÛ¼XàI
+a)Â Z8à#€pHa˜x XÁ È  PÈXÁPêx0 ° ` `Á)p ™á8  ñˆ@   àXñ °8É‰@H8Ğ  ò `(èp(  Àx!  !ÉğHÈ@¨ PÈ˜x0¨b±HÈˆ!	)A` (ÏdØP‹	Šˆ‚ˆ†‹¦²¦…ª†²ƒ#‰‚!†ƒ†¥‡……‰
+Œ‰¯'‰ ‡„†—Š	‹Œ‰„²0(ãGŒ¨¡ Ò‘1 ñQà¢QæD– ê?<1£ğİa¡§_‚È^
+ˆ¾DKËÎ¨‹|…Ÿ‡‚
+)Ç¥ı ­†l§7*,˜ˆ	B‹dm¥ƒ@š¹é)(@@r"gq&)4Ae
+@wb@[*QS),‹- BbáÁdA¢ÄÉàAı-!Ñ”ß¡à@ 2#â°–òƒ¦ #q†pĞMü
+„xÁh988"ş‘8
+c>
+@‚bPìDÎY.“Ä€ƒÄÁ]ÇCÁÁÁq—àdüåJN„Š%üE‘¼ó"Ï a@MÂa›Ê_r	T°6‰¢†¼I¬M<$o˜Qî§ş/ÂF2^Ø«ø¨j¼Øèx€Ğ¢ !@H˜ @øX¨ ¸(PH¨8Pa€0(HhÈYÏ[D!3æ$*X›¸LŞ ƒq(   ?•Á   ‚¹  Bî“   Ş“¹¢"„?A6ŞµÃV¨—ØóÈñ\		‘/ÎÈ„6ÉL    +âD  €AfA	 æ³%]ß3¡Mä­K±6åxu‰®fœì‹ê   5P áb!¸9`ÂIÓƒsÓA=‚  ‚íÃ  3ğZ¥ğ~B«_#b)_¢¥‡øş±ñ~ÊØ¿-Ñëñû8$‚CBà’8² « ª€‚T‚W' K,–ì5*hœ!ø@T8(ˆTD°è<a&HPÆ³ày¢€2†Ï½ä~„–†Ïa³¢ÍˆÉk“(¼É›D^$À“„¯¶‡m>ƒ7Y@("ƒ“KYi
+\…! 0$!xü“Ñ³Ja; ı	Ìš³KÑ &M*‚£Æ ‚$â¢¢`!âbaài$Å` C„àÀKŠA æ áa`àa @€ b@€Àd‚# `€Â€``€ á@ b@A` a !@`À@ a@€`€…aAa €)ì``1.:aA‚wD… †`ã&ciàaà„c ê „`"„¤8„(\˜(˜”l0@Ì° ,TÀ  O]ÒŒ‰¿`—&>BPv$$
+è"@ŒJ2HĞ6X(p¢".@B4BDl
+202J`‚ .X0HÜ0:.b¼A¤ÂÁBEÃIÀ‚ ‚ÀBÒ…„ÃÇÀ‹MÇFYˆĞÂÄCÃĞ€ˆq°hQğğ8B(Q°a8Yb0aè Q0 X( ‚Ú`"JPP (Hp€HÀ`Hˆ0HhAèHÙ—)€t¸gS#<9
+€àâ`éàâ!CnÀ€`` £¢Jf#k¡a€``àÀ€‚a¡À` ca ¤`¢@Ã<åhÔ`’ & 1Â%Á Õs@!"aãD e PÑa# €ÀRAGĞòÖ
+Ò $,Ğ
+¾&T†Å–_”vóyíğè(ËoZØX‡m‘AÉ_|Z
+îcX£Ñ§^¾¥(dğFiñM:§ØçÑ+’E’£"Ë¸Q pC%4"3 {oP¤ÀYVêÔ‹KÃpÜ¡ìéìÜhF“‰ÃÁy:vS`5;LÉ\‹Wàª´ü7ã«x#€€Øş„æ;ÏĞ¥c •&@Á€Q0 A’1qQQ’q¡0ğ4¥b0sBpàÅ P0€ğ0@0ğ`P @1 @a2A@P0@ @00€@€p0À€1   Ğ0€@ 0`0Ğ0 @0ÀÂ° 0P´v0j€şnìùş M‘ç†·)#O§Ó…D€Æ—ú|?@öBš\9Ü”‚élğë½ÎH$|€Ğ÷F°ûĞŸ¼ïÊQ) `«ÆÇÀà¥fb áà à !á Â`@ƒA¡%ä(\’@,
+*zz*Al;ğÖÃŞJšéĞF
+I6*&AÀ#67ëq&ÀJHÂ‹vËÀvDÍƒŠìé”øFöR@UHZZ!60—Ò´²,€Şh,¤µª<ÅyúÓc€%!àHA5,R#‚ÿ¥³ïÃˆ¨ÈAÈmÔ\`X\q¢$Ñ¡ÓÆ¬²:ÈÁF 5ÁàP¯.åd¤5–‚Èü•˜Ë‡ÃÒ#Ö@"·3¦!4…qJ”‚‹ÑÖ šEHtŸĞòPŠH2"‚”IJâBÅB5qØ„‹! ²Œ´Á­bTŠÉ2	Î_PQZ,6-ù,^‚‚Î£?œºÏ½X¤œŸ’Ã¹¹ˆ<¦ŠjÈ>PH,&nª&˜" >B,$l`®0Š±f¢€4¥÷àŞÅv\ªS ÒjÈ°°ºy£€õXÌ¥ ÄHà Ğß'	@ Á_Í€@îv$€„  HC™ÄÖ$ÍL@Â¬p	@$gû €€„u İœ˜H   ª  
+ƒ‘ A‚og   ÅP	Q   ` ¸b b r j   ` a   À»+¨  è+“ ¸‡Ã6½vğ)¤ Ê b³!eC(@P€ ĞZ Ë†›¡ B€.]6„ë¹Øl   @“ ?¼×ëoÛ+Ú>ïp    ›€Tø%h{¢¤‘@  @Õ@ÎëB @ @ €&  hÀş…Ïf €‡‡ °	 ¨‰@Èˆ €ÀEá]Ô%’%i„’  €’À&p¤ÏoWÄ  À0Ü  ´{Å°  ÀÇó pï l Šh Œ­&„[‚ààƒK@„[‚ú  €@7==,O€/õ   ÜHı”ƒßã    ö‡•*¥BB İ´ş  0`”0 ‘€h5àÆâv ·#ø\   ¨L®›q   ` 1c½+0  €wP ı¶Ô,  @˜I¼°0˜´šHûò‚‚n,€úòx  P@“00‘ph5XzvÜ  yvçt € !  >Ğj",ˆo	[‚n  à¿^Ø â¢Øu#§11¢!%§§1¢   ¨I¼0È´šHµk‚‚n¬€µkx  Ğ`3¸-hN´ÿL(  Ø;'q           j"! >Ğn¬Œ £ç‚Î  îÂT~  èx LS €! 8*€Ï] @­•Ÿ Yâ„†Ø€ôPRòÌpke*'    € Â%È”4}î   Ï mò¹'ôµ²"    Mé. nHÓç   Ÿ
+5iúÜ…  š))Ô øspBå3   ]¸§P›’¦Ï     ¤Fı>wád¿V6@   …#
+t9şÜ  °PÀr @
+ s.ƒ¤ğ  ÀÕ…šüÜ…õ ©N€   €,Tê ü¹—l¡r   .\rèI5àç  ª üÜ…›õ ©   ` E¦ >wá ¤J$AR  `ë†øÜ…’*‘ Ê   °Ü (ál Š$ >w  ¥J:İ (00°´šHËgk‚šàƒ  èÙO¡n  Ÿ»p s+Î  îÂI…T~  øz£ÁA ]¸ €’jÀÏ  q: ø¹WîAR   àá’Bçª?w T>Hè  ç.\pI5à   ºKüÜ… ÷ ©ƒ   2 Ö£€Ÿ»p0$Õ   	 ipğsîìƒ¤  ÀÂ%ÎT~î ¨}ÃQ  €€¥¸* &jÀÏ] Ü’ê  À S¹G£rü   d@Mé! 	ğç.  °Ê Ğ9 ÀÏ]¸º’j   W:Rø¹  ÷ABç  ?wá?Hª   x\rè5àç. êI  `ğ¹‹
+<U"’j@  ñàFå¦   á E¡ª?w Ì?H•    4ğ.Ä 0Ä îÂT~  Ø¤Ğ< ÀÏ]¸“ij   œ€­%@ Èç.œÀŞÊs   »pO¡$Õ€Ÿ  ®29t ğs.E†¤  @ÂU‡ÎT~î ØÊA[  € €¦ Ÿ»p@W%!©   ŸŠBç ?wá@lHª   .\RèI5àç €‹
+u ¹‹
+x·²ò¤ ô ‹rJ©œ     *ÔÀç.ğU‰lHª   l¸àĞ9jÀÏ] ş’:  ¹—CRø  `b¸Cç ?wátlHª#   €S¡.\€ÊÈç   äA¡Ë >wQ€¶JšCR àc ]©œt  .* (‰ÀçVÄlHª•     -=…Î~îÂÈÙT9   ]¸§À’jÀÏ  =˜	 s seä%- H  À^°ÜüÜ…+µ!©   àpOásÕ€Ÿ» ¾6$x  sn*†¤ğ   Ü…Î~îÂàÚT7   ]¸§P•Ï  €Í¤
+Š d €?wá€üTNõ  ( 9;ˆşÜ… úS9t  s.(†¤ğ  €Ü…ºøÜÅ)7’ 5  º ¿I:  ¹—CRø  €{BM|îÂÏ•H ¤  @ı† …“¨©üÜ ÀÑ!¡s  Ÿ»pÁ6$Õ€   ğ.9tğsÀô†¤Î  îÂq‡T~  øè©ÃQ *€€]¸' ’jÀÏ  =5< · Rø¹  «CFí  á† dJš>w   ï˜)u£pşÜ… øT9Ø  s*Såø   è šÑ7Ï]¸! °”¦¡n  Ÿ»pAw%    $…š øÜ… Ğ+‘I5   €œ÷êğ¹ ¬W"¨#  € ÔÀç.(OÉ‘   ÀpU¡sÕ€Ÿ» ~:$t  N@{ğs T‡¤š  îÂQë•4}    iü¹ p«rè  ç.\RI5à  €¸KüÜ…ğÕ!©f   »pV{%MŸ  @É HÚ îÂ úªœj  ¹—¼WÒô   .ÜS¨ÊÈç  ÀöX…“ 2 I €Ÿ»pì:$Õ   	@kpğs.d‡¤   Â=…ÎT~î ˜ìĞ9  Ï]¸ä’jÀ   ~W:ø¹ ²CRç   wá’Hª?  t=sà àç.\ÜI5   Y;€ÀšH	‚´n,×>>	‚   × “x`0@h5‘^ÜX££^   `&Q `CÀÀ…wQI` ¤ú0  “*œ ˆüÜ…ñ ©   ÀpEÁsÕ€Ÿ» b$x  .€iğs€Íƒ¤Ï  îÂ=…T~  Àyàğ9 ÀÏ]¸7’j   ÷<Rø¹ `çAƒç  ?wá‚<Hª   x\rğ5àç. ™I  Ü…k ©ü  PóC¡s €Ÿ»p>$Õ   à¨t.@¤ğs ÀÌƒ…Î ~îÂ!yT    8¦P7àÏ] €	•Bç  ?wáš<Hª   äTè5àç. I  Ğ˜*Ü…3 ©ü  àóT¡s €Ÿ»p~$ÕG   (€À`À€  À  €€ @ € €à@ @À€ À ` ˆ Û  Áİg  b ˆd ¦wá¬ Hª?  T=öğ  .œ€I5àç  ¬9õ ¸ÀÀ J!  ş@F @èFÀ @€@@ `@€À    À   à€€    K€*)ô  €(Jt`˜…K˜9şÜ  ĞP(q  à	@ ğsÜƒ¤   @ ~îÂ9{T   €¢âI8& jÀÏ] v’<  Ç<ø¹`îARG  b ’’ ¤ ?wáü=Hª   .ÜRøI5àç €¼ …c°©üÜ ù ás  Ÿ»pS$Õ€   6 htsN
+ƒ¤ğ   Ş$îÂiT~   |§ÑA ]8)€’jÀÏ  —<: 7Rø¹  òA¬7 ´ d wáb Hª?  H>õè  .œ€I5àç  Í …3H©üÜ @û ‰³   1 K 2 AŸ»pK$Õ€   r ¨xî@ğs ïƒ¤O  È L•îÂiT~  ~äãQ )€€]¸$ ’jÀÏ  ×> ø¹ÇúAR  À ¤ÎG¨ b?wá’?Hª   d À ç.œUI5à   í€ Ü…Ó
+ ©ü  °ı5£w »pS *'ÀŸ  à ‚F?wá´>Hª   ì@Qê,  œ@5àç. ßI  Ü…ƒ
+ ©ü   ıÉ©³ 1 R E T €Ÿ»p°$Õ   €ép
+à	 ğsnU†¤  €~îÂT   ¸©P7	€Ï]  «K'  ‚ ª?wáˆeHª   h€õè ç.I5à  €¬hJœˆcüÜ…°Ÿ!©“   2 ÁÅ»pL $Õ€Ÿ  ú39y 
+@ 	 @ğs®Ä†¤  €H~îÂ5ØT   ¨€ ÑAÏ]8"’jÀ   ù§<ø¹€?CR  ´ ŠF?wáDlHª$   @Ré.\€I5àç  ‹ …›¨©üÜ  ±!‡   1 Np2 V'ÀŸ» @r* ÂÉ LT~î ĞÙSO  €"€™8( àÏ] @-•J  ‚ h?wá†®TN€   üÜ…c±!©   àpG¡n'ÀŸ» @[* Â1<T~î ÀÙP7  Ï]¸©/•à  € G ˜ b?wámHª   @Qè5àç. I  Ü…3
+!©ü  à³J¡s €Ÿ»p~6$Õ   ®)t¤ğs @Ô†…Î ~îÂQÚT    ¨ÂI¸" jÀÏ] S’ê  W@3ò¹ ¸¹²¨  ç.\UàWIÓÃ   1 R‹2 A A L €Ÿ»pè6$Õ   ) `ğsÎİ†¤  @ÂI…ÏT~î °Ûåa   €¢€"€%¸$€jÀÏ] º’0	  05 ¹WCRø   z’Š'š d ?wáxoHª    T Ààç.øI5   
+€ üÜ…›¿!©   pLásÕ€Ÿ» º7$|  sÎ)†¤ğ  À÷<È LîÂiT~   ß©`7 €Ï]8 »	'  d ‚‹wá Hª?  ÜmÀ  .œT I5àç €¼ …cH©üÜ  ½!Å“   2 ÜŸ»pG:$Õ€   <€i|s‡¤ğ   LÌœzĞ <îÂIªœ    X05ì¹'»²ò   `\U°	ğç. ğ¦Ê£ƒ  pD AÕ€Ÿ» â6$t  N
+ hğs ô†¤  $~îÂØŞTA   *€ªÑÀÏ]8’j   <:ø¹7oCR   @áªCçª?w ØoH   .$ÀTÒ	ğç °ò–›  Ú 1 »pR $Õ€Ÿ  ¢:¦Ô 	€
+`äs.Øze;   '€šQ¦Ï]¸ à»’F á  ’ª?w àtH¨  ç.\U^‰À   ğ2 ´‹»pR $Õ€Ÿ  |:«t @@ğsnU‡¤    P$Ä~îÂ-êT   ğ¸¤P7Ï] àë•l7 – b wá‚ Hª?  ÀuÀ  .\p I5àç  ¹
+5 úÜ…{ Ø+iÑ  `À*€ 	s	p¯¤éI    ¬Â]¸'€’jÀÏ  y: ø¹®CR    ’F?wáœuHª   Ü\sè5àç. ¼I  Ü…³!©ü   ×Z‡£ O 1 »pR $Õ€Ÿ  $;ht n	 ¤ğs  _‡ Â1$      T~î øëà9  Ï]8§’jÀ   ‘<:¹'CRø   ¯fÖb ` Œ d r à­&‹æÛ‚‚àƒ €æÛœn  È ĞàZM$UÕÁCğÁ  T5€S £€!€ "€€ €€ € €€"  !  "€ €#€"€€"  " »N¥B” ÀÓbôô¥B””À3¤ ô¥B‰ë   4 3 E B	6RğVpc]v–|X     &p’  tÓqx¦ÇÄBV/  €rı 	UO“óNâ÷PWƒnX*/((Ç©    İ"U9Æ@V¿01Á(\Ë¢)ì÷O8Á  ¸ %Ş ÀÈZM$ŸÁÁ7–@Ÿ¼   :£(şÜ…  R9”ˆ @0@×‰#M‰`O‹¡R´)Q%Jà  €6€4ê¹S"ğ   üÜQ Èç. àİÊš»  É 2 E P »pL $Õ€Ÿ  ø©Ğ à	 äsN@oe?   "€¥AàÏ]¸à•U  d ˜j ’ wá¤ M6@>   h€ Q?Ï]8*½•   @á’BÕ6@>w  `M¦BG )€'€Ï]8à¿•  b œ
+wá M6@>   ¨€ RG8*€àÏ] à+•B3 îÂªz•4}å   øKO_ MŸ»p   ) $í >wáˆ.W6@  €p*u…« Ù ùÜ  Ğ\êĞ 	€ n
+àeäs  hs P3 ¦Ï]¸ €¯’
+ÿ   b ¤>wá‚ @Rš }îÂ%  ¥49õ …“HÙ ùÜ  ô\¦Ô 
+ 
+€øsÀSå5   ]¸ P“Ï   n€ÖN åøs  xN¥`7 àÏ]¸@;•İ   wáš‚TN€?  €ís
+vşÜ… ¸S9Ø  s*Nåø   è¸©`7àÏ] À;•Bİ  ?wá’&UN€   …{
+=9şÜ   \0Ux§ğ¹  x"fÔ €
+@øs`J}éO   $ šS" €Ï]8 ß•=  ¨ jN– ‚ €?wá fUNu  Ü…
+]Ù ù   ÖÀÖÀ
+ øsNĞSå?   !€¢QÏ]¸àİ•ı   Š  F€?wá ?UNu  Ü…‹
+^Ù ù   €êĞ @sn
+zeä   è8šP7àÏ] @[•
+  h ª?wá¦oUN€  €°ÔùÜ…+€<Ù   d ’Jwá¨ W6@>   µ›
+v ùÜ… Ò^Ùm  @€f€@à€Ğj"!Ü
+>‚n¬  ·£6 ­Ğ   Ş(F q„ı	     ó `"! >Ğj±nÜ77>¸  lÜMâ= €@@€ÕDBÀi| pcıi|   ü ›ÀI ß’€T§'€@ @7   ‘ p `@p N0` ï®
+   ëŞ›£‡èì¡‰†KÜ"±‚1à‹@™   wÒy?ƒÄÃƒnÄ„ĞÀ€ĞĞĞĞ   åÀ£
+ x8«“pxJ4  2§Û B D 	B ğVcm|T|p   F S `æÀ€ €@ `à À €`  €€ @àÀ €€ @À®GCí%¢3¤¨µS”À   `è´€@n% €   ğG1ª ÈÍ$ş`xpHK  3 7‰F 5   3 X   àİ•T  ´–IÜC¥^gC(@P€ D Ì†™¡ B´@ :e6„  .ÊlÑÙ
+ €Ös

@@ -1,0 +1,93 @@
+36
+guardsound = S6,0
+pausetime = 0,12
+ground.hittime = 19
+ground.type = high
+ground.slidetime = 19
+ground.velocity = -4,-6
+air.velocity = -4,-6
+fall = 1
+fall.recover.time = 100
+yaccel = .5
+palfx.time = 40
+palfx.mul = 230,240,255
+palfx.sinadd = 58,58,58,36
+palfx.add = 84,104,205
+palfx.color = 0
+palfx.invertall = 1
+;palfx.add = 30,30,60
+;palfx.sinadd = 40,30,0,10
+;palfx.color = 0
+;palfx.invertall = 1
+
+[State 1100, state]
+type = Changestate
+trigger1 = animtime = 0
+value = 0
+ctrl = 1
+
+[Statedef 1315]
+type = C
+movetype = A
+physics = C
+anim = 1315
+velset = 0,0
+ctrl = 0
+
+[State 3005, width]
+type = width
+trigger1 = 1
+edge = 10
+
+[State 1110, pos]
+type = posset
+trigger1 = time = 0
+y = 0
+
+[State 200, 1]
+type = PlaySnd
+trigger1 = time = 0
+value = 0,2
+
+[State 440, pos]
+type = PosAdd
+trigger1 = animelem = 3
+x = 10
+
+[State 440, pos]
+type = PosAdd
+trigger1 = animelem = 4
+x = 5
+
+[State 220, 3]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 1316
+
+[Statedef 1316]
+type = C
+movetype = A
+physics = C
+anim = 1316
+velset = 0
+ctrl = 0
+juggle = 0
+
+[State 220, 1]
+type = PlaySnd
+trigger1 = AnimElem = 1
+value = 3000,10
+
+[State 200, 1]
+type = PlaySnd
+trigger1 = AnimElem = 1
+value = 440,0
+
+[State 440, pos]
+type = Width
+trigger1 = 1
+value = 10,0
+
+[State 440, pos]
+type = PosAdd
+trigger1 = time = 0

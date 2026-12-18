@@ -1,0 +1,298 @@
+y > 1
+trigger1 = p2movetype = A
+trigger1 = p2bodydist x = [0,50]
+trigger1 = p2bodydist y = [-75,-45]
+trigger1 = ctrl || stateno = 100 || stateno = [120,151]
+trigger2 = p2bodydist x = [0,50]
+trigger2 = enemy, vel x > 0
+trigger2 = p2statetype = A
+trigger2 = p2BodyDist y =[-75,-45]
+trigger2 = p2MoveType != A
+trigger2 = ctrl || stateno = 100 || stateno = [120,151]
+trigger3 = ctrl && P2MoveType = H && P2StateType = A && P2BodyDist X < 70 && (p2bodydist y = [-75,-45]) && enemy,Vel Y < 0 && random < 75
+trigger4 = stateno = 330 && animelem = 18,=7 && (P2BodyDist Y = [-75,-45])
+
+;強Ｇ・クレイス
+[State -1, AI 1350]
+type = ChangeState
+value = 1350
+triggerall = var(58) > 0 && random < 800
+triggerall = StateType != A
+triggerall = P2StateType != L
+triggerall = p2bodydist y > -75
+triggerall = var(25) != 1300 && var(25) != 1350
+triggerall = (P2StateNo != [800,820])&&(P2StateNo != [700,720])
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = enemynear, vel y >= 0
+trigger1 = p2movetype = A
+trigger1 = p2bodydist x = [-60,60]
+trigger1 = ctrl || stateno = 100 || stateno = [120,151]
+trigger2 = p2bodydist x = [-60,60]
+trigger2 = p2BodyDist y =[-90,-45]
+trigger2 = enemynear, vel x >= 0
+trigger2 = ctrl || stateno = 100 || stateno = [120,151]
+trigger2 = random < 333
+trigger3 = ctrl && P2MoveType = H && P2StateType = A && P2BodyDist X < 70 && (p2bodydist y = [-55,-45]) && random < 200
+
+;------------------------------------------------------------------------------
+;弱Ｇ・ワンド
+[State -1, AI 1100]
+type = ChangeState
+value = 1100
+triggerall = var(0)
+triggerall = ctrl
+triggerall = statetype != A
+triggerall = P2StateType != A
+triggerall = P2BodyDist X <= 70
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = enemy,numproj > 0 && random < 200
+
+;強Ｇ・ワンド
+[State -1, AI 1150]
+type = ChangeState
+value = 1150
+triggerall = var(0)
+triggerall = ctrl
+triggerall = statetype != A
+triggerall = P2StateType != A
+triggerall = P2BodyDist X > 70
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = enemy,numproj > 0 && random < 200
+
+;------------------------------------------------------------------------------
+;Ｇ・キッケン
+[State -1, AI 3035]
+type = ChangeState
+value = 3035
+triggerall = var(0)
+triggerall = statetype != A
+triggerall = P2StateType != L
+triggerall = P2Dist X >= 0
+triggerall = P2BodyDist Y > -20
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = (enemy,vel X = 0 && (P2BodyDist X = [30,110])) || (enemy,vel X > 0 && (P2BodyDist X = [0,125]))
+trigger1 = ctrl
+trigger1 = random < 327
+trigger1 = life > const(data.life)*0.2
+trigger2 = stateno = 330 && animelem = 18,=7
+
+;------------------------------------------------------------------------------
+[State -1, AI 3200]
+type = ChangeState
+value = 3200
+triggerall = var(58) > 0 && ctrl
+triggerall = StateType != A
+triggerall = P2MoveType != H
+triggerall = P2StateType != L
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+triggerall = enemynear,numproj = 0
+triggerall = (P2BodyDist X >= 0 && enemy,Vel X >= 0) || (P2BodyDist X < 0 && enemy,Vel X <= 0)
+triggerall = enemy,HitShakeOver
+trigger1 = (P2BodyDist X = [-50,-1]) && (P2BodyDist X = [31,60]) && (P2BodyDist Y = [-78,0]) && random < 350
+trigger2 = P2StateNo = 5120 && (P2BodyDist X = [0,30]) && random < 250
+trigger3 = enemynear,Vel X > 4 && p2BodyDist X < 90 && P2BodyDist Y > -75
+trigger4 = P2StateNo = [3000, 4999]
+trigger4 = P2StateNo = [6000, 7999]
+trigger4 = random < 999
+
+;------------------------------------------------------------------------------
+;禁技
+;[State -1, AI 3100]
+;type = null;ChangeState
+;value = 3100
+;triggerall = var(0)
+;triggerall = statetype != A
+;trigger1 = ctrl
+
+;---------------------------------------------------------------------------
+;後緊急回避
+[State -1, AI Roll Back]
+type = ChangeState
+value = 710
+triggerall = var(58) > 0
+triggerall = ctrl
+triggerall = p2statetype != L
+triggerall = P2MoveType != H
+triggerall = statetype = S
+triggerall = p2bodydist X > 0 && p2bodydist X <= 250
+triggerall = p2bodydist Y >= -80
+triggerall = backedgebodydist > 60
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = p2movetype = A && (p2bodydist X = [0,30]) && random < 85
+trigger2 = P2StateNo = [3000, 4999]
+trigger2 = P2StateNo = [6000, 7999]
+trigger2 = random < 800
+
+;---------------------------------------------------------------------------
+;前緊急回避
+[State -1, AI Roll]
+type = ChangeState
+value = 700
+triggerall = var(58) > 0
+triggerall = ctrl
+triggerall = StateType = S
+triggerall = P2MoveType != H
+triggerall = P2BodyDist X > 0 && P2BodyDist X <= 255
+triggerall = P2BodyDist Y >= -80
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = p2movetype = A
+trigger1 = p2bodydist X <= 40
+trigger1 = (p2statetype != A && random <= 100) || (p2statetype = A && random <= 30)
+trigger2 = p2movetype = A
+trigger2 = p2bodydist X > 30
+trigger2 = (p2statetype != A && random <= 75) || (p2statetype = A && random <= 15)
+trigger3 = p2bodydist X > 200
+trigger3 = (p2statetype != A && random <= 33) || (p2statetype = A && random <= 15)
+trigger4 = power >= 1000
+trigger4 = P2StateType = A
+trigger4 = stateno = [130,150]
+trigger4 = p2bodydist X <= 60 && p2bodydist X >= -50 && p2bodydist Y >= -65
+trigger4 = gethitvar(hittime) >= 20
+trigger4 = random < 500
+trigger5 = enemynear,numproj > 0 && random < 375
+trigger6 = enemy,numhelper > 0 && enemy,numhelper(12342)=0  && enemy,numhelper(9999)=0 && enemy,numhelper(9741)=0 && enemy,numhelper(74140108)=0
+trigger6 = random < 375
+
+;---------------------------------------------------------------------------
+;受身
+;[State -1, AI UKEMI]
+;type = ChangeState
+;value = 52000
+;triggerall = var(0)
+;triggerall = alive = 1
+;trigger1 = stateno = 5050
+;trigger1 = pos y > -30
+
+;------------------------------------------------------------------------------
+;ふっとばし
+[State -1, AI Throw]
+type = ChangeState
+value = 300
+triggerall = var(58) > 0
+triggerall = p2statetype != L
+triggerall = statetype != A
+triggerall = power >= 1000
+triggerall = p2bodydist X <= 60 && p2bodydist X >= -50 && p2bodydist Y >= -65
+trigger1 = stateno = 150 || stateno = 152
+trigger1 = p2movetype = A
+trigger1 = random <= 50
+trigger2 = stateno = 150 || stateno = 152
+trigger2 = gethitvar(hittime) >= 20
+trigger2 = random <= 100
+trigger3 = stateno = 150 || stateno = 152
+trigger3 = life <= 100
+trigger3 = random <= 500
+
+;------------------------------------------------------------------------------
+;P投げ
+[State -1, AI Throw]
+type = ChangeState
+value = 800
+triggerall = var(0) && ctrl
+triggerall = statetype = S
+triggerall = stateno != 100
+triggerall = roundstate = 2
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1   = P2BodyDist X = [-3,3)
+trigger1   = p2statetype != A
+trigger1   = p2statetype != L
+trigger1   = p2movetype != H
+trigger2 = ((P2StateNo = [800,820])||(P2StateNo = [700,720]))  && random < 999
+
+;------------------------------------------------------------------------------
+;Ａ・クンスト・アイン
+;[State -1, AI 310]
+;type = ChangeState
+;value = 310
+;triggerall = var(0)
+;triggerall = statetype != A
+;trigger1 = ctrl
+
+;Ａ・クンスト・ツヴァイ
+;[State -1, AI 320]
+;type = ChangeState
+;value = 320
+;triggerall = var(0)
+;triggerall = statetype = S
+;trigger1 = ctrl
+
+;Ａ・クンスト・ヴァイア
+[State -1, AI 330]
+type = ChangeState
+value = 330
+triggerall = var(0)
+triggerall = statetype != A
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = ctrl && P2StateType = C && P2BodyDist X < 60 && random < 50
+trigger1 = P2StateNo != [3000, 4999]
+trigger1 = P2StateNo != [6000, 7999]
+trigger2 = stateno = 200 && movecontact
+trigger3 = stateno = 215 && AnimElem = 5,=3 && movecontact
+trigger4 = stateno = 235 && movecontact
+trigger5 = stateno = 245 && movecontact
+trigger6 = stateno = 400 && movecontact
+trigger7 = stateno = 410 && movecontact
+trigger8 = stateno = 430 && movecontact && P2BodyDist X > 25
+trigger9 = stateno = 440 && movecontact
+
+;ストライカー
+[State -1, AI 3400]
+type = ChangeState
+value = 3400
+triggerall = numhelper(3401) < 1
+triggerall = var(58) > 0 && ctrl
+triggerall = P2StateType != L
+triggerall = P2MoveType != H
+triggerall = MoveType != A
+triggerall = StateType != A
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = P2MoveType != A
+trigger1 = random <= 35
+trigger2 = P2MoveType = A
+trigger2 = random <= 50
+
+;-------------------------------------------------------------------------------
+;立ち弱パンチ
+[State -1, AI Stand Light Punch]
+type = ChangeState
+value = 200
+triggerall = var(58) > 0 && ctrl
+triggerall = statetype = S
+triggerall = p2bodydist X = [25,40]
+triggerall = P2bodydist Y >= -40
+triggerall = p2statetype != L
+triggerall = P2MoveType != A
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1
+trigger1 = (P2StateNo != [800,820])&&(P2StateNo != [700,720])
+trigger1 = p2movetype = I
+trigger1 = random < 500
+trigger2 = p2movetype = H ;&& enemy,gethitvar(hittime) < 6
+trigger2 = random < 999
+
+;近距離立ち強パンチ
+[State -1, AI Stand Strong Punch]
+type = ChangeState
+value = 215
+triggerall = var(58) > 0 && ctrl
+triggerall = statetype = S
+triggerall = p2bodydist X = [-22,22]
+triggerall = p2statetype != L
+triggerall = P2StateType != A
+triggerall = P2MoveType != A
+triggerall = prevstateno != 5120
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = P2StateType != A || (P2BodyDist X >= 0 && enemy,Vel X >= 0) || (P2BodyDist X < 0 && enemy,Vel X <= 0)
+trigger1 = p2movetype = H && var(25) != 3027 ;&& (enemy,gethitvar(hittime) = [6,16]

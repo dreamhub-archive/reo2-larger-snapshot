@@ -1,0 +1,164 @@
+"aa" = (/turf,/area)
+"ab" = (/turf/Walls/W_Density_Opacity/Wall,/area)
+"ac" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"ad" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Tags/SouthSide,/area)
+"ae" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Tags/SouthSide2,/area)
+"af" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Blood/BloodC,/area)
+"ag" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Blood/BloodA,/area)
+"ah" = (/turf/Ground/New_Turf69,/turf/Blood/BloodB,/area)
+"ai" = (/turf/Ground/New_Turf69,/area)
+"aj" = (/turf/Ground/New_Turf69,/turf/Objects/Junk/Paper,/area)
+"ak" = (/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"al" = (/turf/Ground/New_Turf69,/turf/Blood/BloodA,/area)
+"am" = (/turf/Ground/New_Turf69,/turf/Objects/Junk/Paper2,/area)
+"an" = (/turf/Ground/New_Turf69,/turf/Blood/Gore2,/area)
+"ao" = (/obj/NPC/Merchant,/turf/Ground/New_Turf69,/area)
+"ap" = (/turf/Ground/New_Turf69,/turf/Blood/BloodC,/area)
+"aq" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ar" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_1,/area)
+"as" = (/turf/Ground/Cement_Black,/turf/Blood/BloodA,/area)
+"at" = (/turf/Ground/Cement_Black,/area)
+"au" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Blood/BloodB,/area)
+"av" = (/turf/Ground/Cement_L_Black,/turf/Objects/Junk/Paper2,/area)
+"aw" = (/turf/Ground/Cement_L_Black,/turf/Blood/Gore3,/area)
+"ax" = (/turf/Ground/Cement_Black,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ay" = (/turf/Ground/Cement_Black,/obj/Other/Chest,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"az" = (/obj/Other/Chest,/turf/Ground/Cement_Black,/area)
+"aA" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper2,/area)
+"aB" = (/turf/Ground/Cement_Black,/turf/Blood/Gore2,/area)
+"aC" = (/turf/Ground/Cement_L_Black,/area)
+"aD" = (/turf/Ground/Cement_L_Black,/turf/Objects/Junk/Paper,/area)
+"aE" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/area)
+"aF" = (/turf/Ground/Cement_Black,/turf/Objects/Street_Poles/Street_Pole_10,/turf/Objects/Junk/Paper,/area)
+"aG" = (/turf/Walls/Wall_Over_Layer/Wall,/area)
+"aH" = (/obj/Door/Door1/Vertical,/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darker)
+"aI" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darker)
+"aJ" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/darker)
+"aK" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker,/area/Lights_Darkness/darker)
+"aL" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_2,/area)
+"aM" = (/turf/Objects/House_Props/Fan,/area)
+"aN" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker,/area)
+"aO" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"aP" = (/obj/Door/Door1/Vertical,/turf/Ground/Cement_L_Black,/area)
+"aQ" = (/turf/Ground/Floor_1,/turf/Objects/Junk/Paper,/area/Lights_Darkness/darker)
+"aR" = (/turf/Ground/Floor_1,/area/Lights_Darkness/darker)
+"aS" = (/obj/Other/Chest,/turf/Ground/Floor_1,/area/Lights_Darkness/darker)
+"aT" = (/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area/Lights_Darkness/darker)
+"aU" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/obj/obj_spawners/item,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/darker)
+"aV" = (/turf/Ground/Floor_1,/obj/Other/Chest,/turf/Objects/Junk/Paper2,/area/Lights_Darkness/darker)
+"aW" = (/turf/Ground/Floor_1,/area)
+"aX" = (/turf/Ground/New_Turf62,/turf/Objects/Junk/Paper,/area)
+"aY" = (/turf/Ground/New_Turf62,/turf/Objects/Pipes_1,/area)
+"aZ" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/obj/obj_spawners/item,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ba" = (/turf/Ground/Floor_1,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/darker)
+"bb" = (/turf/Ground/New_Turf62,/area)
+"bc" = (/turf/Ground/New_Turf62,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"bd" = (/turf/Ground/New_Turf62,/turf/Objects/Junk/Paper2,/area)
+"be" = (/turf/Ground/New_Turf62,/turf/Locations/StartRoom,/area)
+"bf" = (/turf/Objects/KTables/KTable,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/darker)
+"bg" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable3,/area/Lights_Darkness/darker)
+"bh" = (/turf/Objects/KTables/KTable2,/area/Lights_Darkness/darker)
+"bi" = (/turf/Ground/New_Turf60,/area)
+"bj" = (/turf/Ground/New_Turf60,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"bk" = (/turf/Ground/Floor_1,/turf/Objects/Junk/Paper2,/area/Lights_Darkness/darker)
+"bl" = (/obj/Door/Door1/Vertical,/turf/Ground/Floor_1,/area)
+"bm" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Blood/BloodC,/area)
+"bn" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darkest)
+"bo" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Blood/BloodC,/area/Lights_Darkness/darkest)
+"bp" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_1,/area/Lights_Darkness/darkest)
+"bq" = (/turf/Objects/House_Props/Fan,/area/Lights_Darkness/darkest)
+"br" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_2,/area/Lights_Darkness/darkest)
+"bs" = (/obj/Door/Door1/Vertical,/turf/Ground/Cement_Black,/area)
+"bt" = (/turf/Ground/Floordot1,/area)
+"bu" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area/Lights_Darkness/darker)
+"bv" = (/turf/Ground/Stairs,/area/Lights_Darkness/darker)
+"bw" = (/turf/Ground/Floordot1,/turf/Objects/Junk/Paper,/area)
+"bx" = (/turf/Ground/New_Turf69,/area/Lights_Darkness/dark)
+"by" = (/turf/Ground/New_Turf69,/turf/Objects/Junk/Paper,/area/Lights_Darkness/dark)
+"bz" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Objects/KTables/KTable5,/area)
+"bA" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Computers/Computer_5,/area)
+"bB" = (/obj/Destructable_Obj/Chainlink_Fence,/turf/Ground/Floordot1,/area)
+"bC" = (/turf/Ground/New_Turf69,/turf/Blood/Blood3,/area)
+"bD" = (/turf/Ground/New_Turf69,/turf/Blood/Blood3,/turf/Blood/Blood2,/turf/Blood/Blood1,/area)
+"bE" = (/turf/Ground/New_Turf69,/turf/Blood/Blood3,/turf/Blood/Blood2,/area)
+"bF" = (/turf/Ground/New_Turf69,/turf/Blood/Blood3,/turf/Blood/Gore12,/area)
+"bG" = (/turf/Objects/KTables/KTable4,/obj/obj_spawners/item,/obj/Other/DenseLoc,/turf/Objects/Junk/Paper,/area)
+"bH" = (/turf/Ground/Floordot1,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Blood/BloodA,/area)
+"bI" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Floordot1,/area)
+"bJ" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/KTables/KTable4,/area)
+"bK" = (/turf/Ground/Floordot1,/turf/Blood/BloodA,/area)
+"bL" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"bM" = (/turf/Objects/KTables/KTable4,/obj/Other/DenseLoc,/turf/Objects/KTables/KTable8,/area)
+"bN" = (/turf/Ground/Floordot1,/turf/Objects/Junk/Paper2,/area)
+"bO" = (/obj/NPC/Merchant,/turf/Ground/Floordot1,/area)
+"bP" = (/obj/Door/Door1/Horizontal,/turf/Ground/Floordot1,/area)
+"bQ" = (/turf/Ground/Floordot1,/turf/Blood/BloodC,/area)
+"bR" = (/turf/Ground/Floordot1,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/Table/Table,/area)
+"bS" = (/turf/Ground/Floordot1,/turf/Objects/Table/Table_2,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Other/DenseLoc,/turf/Objects/Junk/Paper,/area)
+"bT" = (/turf/Ground/Floordot1,/turf/Objects/Table/Table_3,/area)
+"bU" = (/turf/Ground/Floordot1,/turf/Objects/Table/Table_4,/area)
+"bV" = (/obj/Pickup/Items/Ammo_Shotgun,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"bW" = (/turf/Ground/New_Turf69,/turf/Blood/Gore,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabacacadaeacacacafacacagabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabahaiaiajaiakakakakakakabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaiajaiaiaiaialaiaiaiamabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaiaiaiaiaiaiaiaiaiaiaiabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabakaianaiaiaoaiaiajaiakabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabakaiamaiaiaiamaiaiaiakabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababaiaiaiaiapababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaiajaiaiaiabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabababababababababababababaiaiaiabababababababababababababaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabacacacaqacaqacaqaraqafacasatatacaqauaqacaqacaqacacacarabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabavawataxataxatayataxazaAatatatatayataxazaxaBaxatataCaDabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaCaCataxaAaxataxataxatatatatatataxaEaxataxataFatataCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaCaCabababababababababababababababababababababababaCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaCavabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaCaCabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaDaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaGaGabababababababababababababababababababababababaGaGabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaHaHabaIaIaJaIaKaIaJaIacacaLaMaLaNaqaNaqaraNaOacaqaPaPabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaQaRabaSaTaUaVaRaSaUaTaWaXaYakaYakaZakaZakakaZakaZaCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaRaRabaRaRbaaRaRaRbaaRaWbbbbbbbbbbbcbbbcbdbbbcbbbcaCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaRaRaJaRaRbaaRaRaRbaaRaWbebbbbaXbbbcbbbcbbbbbcbbbcaCaDabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaRaRbaaRaQbfbgbgbhbaaTaWbibibibibibjbibjbibibjbibjaCaCabaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabaRaQbaaRaRbaaRaRaRbabkabababababababababataAababababababaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaababababababaGababababababaaabababababababaGaGababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabacblbmabaaaaaaaaaaabbnbobpbnbqbrbsbsbnbpababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbtbtbtabaaaaaaaaaaabbububububububvbvbubuababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabababababbtbwbtabababababababbxbxbxbybxbxbybxbxbxababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabacbzbAbAbtbBbBbAbAaNaMacabacbCbDbCbCbCbCbCbDbEbFacabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbGbtbtbtbtbtbtbtbtbHbIabajaiaiaiaiaiaiaiaiaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbJbtbtbKbtbtbtbtbtbtbtabaiaibLbLaiaiajbLbLaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbMbtbtbtbwbtbtbNbtbtbtabaiaibLbLaiaiaibLbLaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbNbtbtbtbObtbtbtbtbNbtbPaiaibLbLaiapaibLbLaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbQbtbtbtbtbtbtbtbtbtbtbtabaiaibLbLaiaiaibLbLaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbtbRbSbtbtbtbtbtbQbtbtabajaibLbLaiamaibLbLajaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbtbTbUbtbtbtbIbtbwbIbIabaiaiaiaiaiaiaiaiaiaiaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabbtbVbtbtbQbtbtbIbIbIbtbIabaianaiaiamaiaiaiaibWaiakabaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaabababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}

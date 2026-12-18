@@ -1,0 +1,357 @@
+!var(0)
+triggerall = command = "ふっとばし"
+triggerall = statetype = S
+triggerall = stateno != 100
+trigger1 = ctrl
+trigger2 = power >= 1000
+trigger2 = stateno = [150,151]
+
+;------------------------------------------------------------------------------
+;空中ふっとばし
+[State -1, CD]
+type = ChangeState
+value = 650
+triggerall = !var(0)
+triggerall = command = "ふっとばし"
+triggerall = statetype = A
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;P投げ
+[State -1, Throw]
+type = ChangeState
+value = 800
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = command = "holdfwd" || command = "holdback"
+triggerall = statetype = S
+triggerall = stateno != 100
+trigger1 = p2bodydist X < 15
+trigger1 = p2statetype != A && p2movetype != H
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;K投げ
+[State -1, Throw]
+type = ChangeState
+value = 800
+triggerall = !var(0)
+triggerall = command = "b"
+triggerall = command = "holdfwd" || command = "holdback"
+triggerall = statetype = S
+triggerall = stateno != 100
+trigger1 = p2bodydist X < 15
+trigger1 = p2statetype != A && p2movetype != H
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;Ａ・クンスト・アイン
+[State -1, AKE]
+type = ChangeState
+value = 310
+triggerall = !var(0)
+triggerall = command = "Ａ・クンスト・アイン"
+triggerall = statetype != A
+trigger1 = ctrl
+trigger2 = stateno = 200 && movecontact
+trigger3 = stateno = 215 && movecontact
+trigger4 = stateno = 235 && movecontact
+trigger5 = stateno = 245 && movecontact
+trigger6 = stateno = 400 && movecontact
+trigger7 = stateno = 410 && movecontact
+trigger8 = stateno = 430 && movecontact
+trigger9 = stateno = 440 && movecontact
+
+;Ａ・クンスト・ツヴァイ
+[State -1, AKZ]
+type = ChangeState
+value = 320
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = command = "holdfwd"
+triggerall = statetype = S
+trigger1 = ctrl
+trigger2 = stateno = 200 && movecontact
+trigger3 = stateno = 215 && movecontact
+trigger4 = stateno = 235 && movecontact
+trigger5 = stateno = 245 && movecontact
+trigger6 = stateno = 400 && movecontact
+trigger7 = stateno = 410 && movecontact
+trigger8 = stateno = 430 && movecontact
+trigger9 = stateno = 440 && movecontact
+
+;Ａ・クンスト・ヴァイア
+[State -1, AKW]
+type = ChangeState
+value = 330
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = command = "holdback"
+triggerall = statetype = S
+trigger1 = ctrl
+trigger2 = stateno = 200 && movecontact
+trigger3 = stateno = 215 && movecontact
+trigger4 = stateno = 235 && movecontact
+trigger5 = stateno = 245 && movecontact
+trigger6 = stateno = 400 && movecontact
+trigger7 = stateno = 410 && movecontact
+trigger8 = stateno = 430 && movecontact
+trigger9 = stateno = 440 && movecontact
+
+;------------------------------------------------------------------------------
+;ダッシュ
+[State -1, Dash]
+type = ChangeState
+value = 100
+triggerall = !var(0)
+trigger1 = command = "FF"
+trigger1 = statetype = S
+trigger1 = ctrl
+
+;バックステップ
+[State -1, Back Step]
+type = ChangeState
+value = 105
+triggerall = !var(0)
+trigger1 = command = "BB"
+trigger1 = statetype = S
+trigger1 = ctrl
+
+;==============================================================================
+;立ち弱パンチ
+[State -1, Stand Light Punch]
+type = ChangeState
+value = 200
+triggerall = !var(0)
+triggerall = command = "x"
+triggerall = command != "holddown"
+triggerall = statetype = S
+trigger1 = ctrl
+
+;近距離立ち強パンチ
+[State -1, Stand Strong Punch]
+type = ChangeState
+value = 215
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = command != "holddown"
+triggerall = statetype = S
+triggerall = p2bodydist X < 22
+trigger1 = ctrl
+
+;遠距離立ち強パンチ
+[State -1, Stand Strong Punch]
+type = ChangeState
+value = 210
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = command != "holddown"
+triggerall = statetype = S
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;近距離立ち弱キック
+[State -1, Stand Light Kick]
+type = ChangeState
+value = 235
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = command != "holddown"
+triggerall = statetype = S
+triggerall = p2bodydist X < 12
+trigger1 = ctrl
+
+;遠距離立ち弱キック
+[State -1, Stand Light Kick]
+type = ChangeState
+value = 230
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = command != "holddown"
+triggerall = statetype = S
+trigger1 = ctrl
+
+;近距離立ち強キック
+[State -1, Standing Strong Kick]
+type = ChangeState
+value = 245
+triggerall = !var(0)
+triggerall = command = "b"
+triggerall = command != "holddown"
+triggerall = statetype = S
+triggerall = p2bodydist X < 25
+trigger1 = ctrl
+
+;遠距離立ち強キック
+[State -1, Standing Strong Kick]
+type = ChangeState
+value = 240
+triggerall = !var(0)
+triggerall = command = "b"
+triggerall = command != "holddown"
+triggerall = statetype = S
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;挑発
+[State -1, Taunt]
+type = ChangeState
+value = 195
+triggerall = !var(0)
+triggerall = command = "start"
+trigger1 = statetype != A
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;しゃがみ弱パンチ
+[State -1, Crouching Light Punch]
+type = ChangeState
+value = 400
+triggerall = !var(0)
+triggerall = command = "x"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+trigger2 = stateno = 430 && time >= 4 && movecontact
+
+;しゃがみ強パンチ
+[State -1, Crouching Strong Punch]
+type = ChangeState
+value = 410
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;しゃがみ弱キック
+[State -1, Crouching Light Kick]
+type = ChangeState
+value = 430
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+
+;しゃがみ強キック
+[State -1, Crouching Strong Kick]
+type = ChangeState
+value = 440
+triggerall = !var(0)
+triggerall = command = "b"
+triggerall = command = "holddown"
+trigger1 = statetype = C
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;ジャンプ弱パンチ
+[State -1, Jump Light Punch]
+type = ChangeState
+value = 600
+triggerall = !var(0)
+triggerall = command = "x"
+triggerall = stateno != 105  ;バックステップ中は禁止
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;垂直ジャンプ強パンチ
+[State -1, Jump Strong Punch]
+type = ChangeState
+value = 610
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = stateno != 105
+triggerall = vel X = 0
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;斜めジャンプ強パンチ
+[State -1, Jump Strong Punch]
+type = ChangeState
+value = 615
+triggerall = !var(0)
+triggerall = command = "y"
+triggerall = stateno != 105
+triggerall = vel X != 0
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;------------------------------------------------------------------------------
+;ジャンプ弱キック
+[State -1, Jump Light Kick]
+type = ChangeState
+value = 630
+triggerall = !var(0)
+triggerall = command = "a"
+triggerall = stateno != 105
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;ジャンプ強キック
+[State -1, Jump Strong Kick]
+type = ChangeState
+value = 640
+triggerall = !var(0)
+triggerall = command = "b"
+triggerall = stateno != 105
+trigger1 = statetype = A
+trigger1 = ctrl
+
+;-------------------------------------------------------------------------------
+;-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-AI-
+;-------------------------------------------------------------------------------
+
+; Winane's PrevStateNo detection -----------------------------------------------
+[State -1, PrevPrevPrevStateNo]
+type = Varset
+trigger1 = PrevStateNo != var(23)
+trigger1 = PrevStateNo != StateNo
+var(25) = var(24)
+
+[State -1, PrevPrevStateNo]
+type = Varset
+trigger1 = PrevStateNo != var(21)
+trigger1 = PrevStateNo != StateNo
+var(24) = var(23)
+persistent = 0
+
+[State -1, PrevStateNo]
+type = Varset
+trigger1 = PrevStateNo != var(21)
+trigger1 = PrevStateNo != StateNo
+var(23) = PrevStateNo
+
+;-------------------------------------------------------------------------------
+;Ｇ・フリューゲル
+[State -1, AI 3000]
+type = ChangeState
+value = 3000
+triggerall = var(0)
+triggerall = power >= 3000
+triggerall = statetype != A
+triggerall = P2StateType != L
+triggerall = P2MoveType != A || life > const(data.life)*0.3
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1||enemy,life <= 519/(enemy,const(data.defence)*0.01)
+trigger1 = (ctrl || stateno = 100) && enemy,Vel Y > 0 && ((enemy,Vel X <=0 && P2BodyDist X > 22) || (enemy,Vel X <=0 && P2BodyDist X < -22)) && enemy,hitshakeover && random < 250
+trigger1 = ((P2BodyDist X = [190,255])&&(P2BodyDist Y = [-69,-59]))||((P2BodyDist X = [100,189])&&(P2BodyDist Y = [-58,-47]))||((P2BodyDist X = [40,99])&&(P2BodyDist Y = [-46,-36]))||((P2BodyDist X = [20,39])&&(P2BodyDist Y = [-35,-25]))
+trigger2 = stateno = 1400 && movecontact && animelem = 11,=1 && P2BodyDist X > 22 && P2MoveType = H && random < 200
+
+;-------------------------------------------------------------------------------
+;MAX2Ｇ・スクラーゲン
+[State -1, AI 3300]
+type = ChangeState
+value = 3300
+triggerall = var(0)
+triggerall = power >= 3000
+triggerall = statetype != A
+triggerall = P2StateType != L
+triggerall = P2MoveType != A || life > const(data.life)*0.3
+triggerall = P2BodyDist X < 150
+triggerall = P2StateNo != [3000, 4999]
+triggerall = P2StateNo != [6000, 7999]
+triggerall = (P2StateNo != 15101 && P2StateNo != 15110 && P2StateNo != 15120 && P2StateNo != 19000 && P2StateNo != 19030 && P2StateNo != 19050 && P2StateNo != 29000 && P2StateNo != 29020)||NumEnemy > 1||enemy,life <= 700/(enemy,const(data.defence)*0.01)
+trigger1 = (ctrl || stateno = 100) && enemy,Vel Y > 0 && ((enemy,Vel X <=0 && P2BodyDist X > 2

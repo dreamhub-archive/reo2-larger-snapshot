@@ -1,0 +1,1467 @@
+ = ~B,DB,D,DF,F, a+b
+[Command]
+name = "slash_ex"
+command = ~B,DB,D,DF,F, b+c
+[Command]
+name = "slash_ex"
+command = ~B,DB,D,DF,F, a+c
+
+[Command]
+name = "heel_ex"
+command = ~D, DB, B, a+b
+
+[Command]
+name = "heel_ex"
+command = ~D, DB, B, b+c
+
+[Command]
+name = "heel_ex"
+command = ~D, DB, B, a+c
+
+;-| Special Motions |------------------------------------------------------
+[Command]
+name = "slash_a"
+command = ~B,DB,D,DF,F, a
+
+[Command]
+name = "slash_b"
+command = ~B,DB,D,DF,F, b
+
+[Command]
+name = "slash_c"
+command = ~B,DB,D,DF,F, c
+
+[Command]
+name = "HCF_x"
+command = ~B,DB,D, DF, F, x
+
+[Command]
+name = "HCF_y"
+command = ~B,DB,D, DF, F, y
+
+[Command]
+name = "HCF_z"
+command = ~B,DB,D, DF, F, z
+
+[Command]
+name = "heel_a"
+command = ~D, DB, B, a
+
+[Command]
+name = "heel_b"
+command = ~D, DB, B, b
+
+[Command]
+name = "heel_c"
+command = ~D, DB, B, c
+
+
+[Command]
+name = "tiger_a"
+command = F, D, DF, a
+
+[Command]
+name = "tiger_b"
+command = F, D, DF, b
+
+[Command]
+name = "tiger_c"
+command = F, D, DF, c
+
+[Command]
+name = "rk"
+command = F, D, DF, z
+[Command]
+name = "rk"
+command = F, D, F, z
+
+[Command]
+name = "machpunch"
+command = x,x,x,x,x
+time = 35
+[Command]
+name = "machpunch"
+command = y,y,y,y,y
+time = 40
+[Command]
+name = "machpunch"
+command = z,z,z,z,z
+time = 45
+[Command]
+name = "SJ"
+command = D,U
+time = 15
+
+[Command]
+name = "SJ"
+command = D,UF
+time = 15
+
+[Command]
+name = "SJ"
+command = D,UB
+time = 15
+
+
+;-| Double Tap |-----------------------------------------------------------
+[Command]
+name = "FF"     ;Required (do not remove)
+command = F, F
+time = 10
+
+[Command]
+name = "BB"     ;Required (do not remove)
+command = B, B
+time = 10
+
+[Command]
+name = "Roll"     ;Required (do not remove)
+command = D, D
+time = 10
+
+;-| 2/3 Button Combination |-----------------------------------------------
+[Command]
+name = "recovery";Required (do not remove)
+command = x+y
+time = 1
+
+;-| Dir + Button |---------------------------------------------------------
+[Command]
+name = "down_a"
+command = /$D,a
+time = 1
+
+[Command]
+name = "down_b"
+command = /$D,b
+time = 1
+
+;-| Single Button |---------------------------------------------------------
+[Command]
+name = "charge2"
+command = /y
+
+[Command]
+name = "charge1"
+command = /b
+
+[Command]
+name = "a"
+command = a
+time = 1
+
+[Command]
+name = "b"
+command = b
+time = 1
+
+[Command]
+name = "c"
+command = c
+time = 1
+
+[Command]
+name = "x"
+command = x
+time = 1
+
+[Command]
+name = "y"
+command = y
+time = 1
+
+[Command]
+name = "z"
+command = z
+time = 1
+
+[Command]
+name = "start"
+command = s
+time = 1
+
+[Command]
+name="2p"
+command=x+y
+time=5
+[Command]
+name="2p"
+command=x+z
+time=5
+[Command]
+name="2p"
+command=y+z
+time=5
+
+[Command]
+name="2k"
+command=a+b
+time=5
+[Command]
+name="2k"
+command=a+c
+time=5
+[Command]
+name="2k"
+command=b+c
+time=5
+
+;--------------------------------------------------------------------------
+[command]
+name="fwd"
+command=F
+time=1
+[command]
+name="back"
+command=B
+time=1
+[command]
+name="up"
+command=U
+time=1
+[command]
+name="down"
+command=D
+time=1
+;-| Hold Dir |--------------------------------------------------------------
+[Command]
+name = "holdfwd";Required (do not remove)
+command = /$F
+time = 1
+
+[Command]
+name = "holdback";Required (do not remove)
+command = /$B
+time = 1
+
+[Command]
+name = "holdup" ;Required (do not remove)
+command = /$U
+time = 1
+
+[Command]
+name = "holddown";Required (do not remove)
+command = /$D
+time = 1
+
+;--------------------------------------------------------------------------
+; Don't remove the following line. It's required by the CMD standard.
+[Statedef -1]
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU1"
+trigger2 = command = "CPU2"
+trigger3 = command = "CPU3"
+trigger4 = command = "CPU4"
+trigger5 = command = "CPU5"
+trigger6 = command = "CPU6"
+trigger7 = command = "CPU7"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU8"
+trigger2 = command = "CPU9"
+trigger3 = command = "CPU10"
+trigger4 = command = "CPU11"
+trigger5 = command = "CPU12"
+trigger6 = command = "CPU13"
+trigger7 = command = "CPU14"
+trigger8 = command = "CPU15"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU16"
+trigger2 = command = "CPU17"
+trigger3 = command = "CPU18"
+trigger4 = command = "CPU19"
+trigger5 = command = "CPU20"
+trigger6 = command = "CPU21"
+trigger7 = command = "CPU22"
+trigger8 = command = "CPU23"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU24"
+trigger2 = command = "CPU25"
+trigger3 = command = "CPU26"
+trigger4 = command = "CPU27"
+trigger5 = command = "CPU28"
+trigger6 = command = "CPU29"
+trigger7 = command = "CPU30"
+trigger8 = command = "CPU31"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU1"
+trigger2 = command = "CPU2"
+trigger3 = command = "CPU3"
+trigger4 = command = "CPU4"
+trigger5 = command = "CPU5"
+trigger6 = command = "CPU6"
+trigger7 = command = "CPU7"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU8"
+trigger2 = command = "CPU9"
+trigger3 = command = "CPU10"
+trigger4 = command = "CPU11"
+trigger5 = command = "CPU12"
+trigger6 = command = "CPU13"
+trigger7 = command = "CPU14"
+trigger8 = command = "CPU15"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU16"
+trigger2 = command = "CPU17"
+trigger3 = command = "CPU18"
+trigger4 = command = "CPU19"
+trigger5 = command = "CPU20"
+trigger6 = command = "CPU21"
+trigger7 = command = "CPU22"
+trigger8 = command = "CPU23"
+v = 59
+value = 1
+
+[State -1]
+type = VarSet
+triggerall = roundstate = 2
+trigger1 = command = "CPU24"
+trigger2 = command = "CPU25"
+trigger3 = command = "CPU26"
+trigger4 = command = "CPU27"
+trigger5 = command = "CPU28"
+trigger6 = command = "CPU29"
+trigger7 = command = "CPU30"
+trigger8 = command = "CPU31"
+v = 59
+value = 1
+
+;==|A.I.|=================================================================
+;---------------------------------------------------------------
+[State -1, AIDC]
+type = ChangeState
+value = 4200
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 3000
+triggerall = (p2stateType != A)
+triggerall = var(58)=0
+trigger1 = ctrl
+trigger2 = var(17) = 1
+triggerall = random < 667
+triggerall = NumEnemy = 1
+triggerall = p2bodydist x > 250
+;---------------------------------------------------------------
+[State -1, AI99]
+type = ChangeState
+value = 3009
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 3000
+triggerall = (p2stateType != A)
+triggerall = roundstate = 2
+triggerall = var(58)=0
+triggerall = ctrl
+triggerall = random < 667
+triggerall = p2bodydist x < 30
+trigger1 = var(1)
+trigger2  =(stateno = 1251 && movecontact && time >= 15)
+trigger3 = var(17) = 1
+;---------------------------------------------------------------
+[State -1, AIDC]
+type = ChangeState
+value = 3061
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 3000
+triggerall = (p2stateType != A)
+triggerall = var(58)=1
+triggerall = ctrl
+triggerall = random < 667
+triggerall = p2bodydist x <75
+triggerall = NumEnemy = 1
+trigger1 = var(1)
+trigger2  =(stateno = 1251 && movecontact && time >= 15)
+trigger3 = var(17) = 1
+;---------------------------------------------------------------
+[State -1, AIDC]
+type = ChangeState
+value = 4400
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 3000
+triggerall = (p2stateType != A)
+triggerall = var(58)=1
+triggerall = ctrl
+triggerall = random < 667
+trigger1 = var(1)
+trigger2  =(stateno = 1251 && movecontact && time >= 15)
+trigger3 = var(17) = 1
+;---------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+value = ifelse(random < 199,3058,3053)
+triggerall = var(59) >= 1 && StateType != A && Power >= 2000
+triggerall = (p2stateType != A)
+triggerall = var(58)=0
+triggerall = ctrl
+triggerall = random < 333
+triggerall = p2bodydist x < 40
+trigger1 = var(1)
+trigger2  =(stateno = 1251 && movecontact && time >= 15)
+trigger3 = var(17) = 1
+;---------------------------------------------------------------
+[State -1, AI45]
+type = ChangeState
+value = 3015
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 2000
+triggerall = (P2stateType != A)
+triggerall = var(58)=1
+triggerall= ctrl
+triggerall = random < 333
+triggerall = p2bodydist x < 45
+trigger1 = var(1)
+trigger2  =(stateno = 1251 && movecontact && time >= 15)
+trigger3 = stateno = 3053 && time >= 13
+trigger4 = var(17) = 1
+;---------------------------------------------------------------
+[State -1, AI78]
+type = ChangeState
+value = 4321
+triggerall = roundstate = 2
+triggerall = var(59) >= 1 && (StateType = A) && Power >= 2000 && pos y <= -60
+triggerall = var(58)=0
+triggerall = random < 333
+triggerall = p2bodydist x = [0,60]
+triggerall = p2bodydist y = [-60,0]
+trigger2 = (ifelse(stateno=1064,time >= 9,(stateno = [1050,1064]) && time >= 6))
+trigger3 =(stateno = 1201&&time > 10 ) || (stateno = 1203&&time > 10 ) || (stateno = 1205 &&time > 10)
+trigger4 = (stateno = 1301 &&time > 15)
+trigger1 =ctrl
+;---------------------------------------------------------------
+[State -1, AI54]
+type = ChangeState
+value = 3000
+triggerall = roundstate = 2
+triggerall = p2statetype !=L
+triggerall = var(59) >= 1 && StateType != A && Power >= 1000
+triggerall = (P2stateType != A)
+triggerall = var(58)=0
+triggerall = p2bodydist x = [0,60]
+trigger1= ctrl
+triggerall = random < 249
+triggerall = p2bodydist x < 12
+trigger2 =(stateno = [205,435])&& movecontact
+trigger3 = (stateno = 1251 && movecontact && time >= 15)
+trigger4 = var(17) = 1
+
+;------------------------------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (Ctrl) && (StateType = S)
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = p2statetype = S || p2statetype = A
+Triggerall = Random <= 500
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+value = 200
+;------------------------------------------------------
+[State -1, AI2]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType = S
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,40])
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+trigger1 = ctrl
+Triggerall = Random <= 500
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=205
+value = ifelse(p2bodydist x <20,210,205)
+;------------------------------------------------------
+[State -1, AI2]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (Ctrl) && (StateType = S)
+Triggerall = (P2BodyDist X = [0,50])
+triggerall = stateno != [800,3999]
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+trigger1 = ctrl
+Triggerall = Random <= 500
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=215
+value = ifelse(p2bodydist x <20,220,215)
+;------------------------------------------------------
+[State -1, AI9]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType = S
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+Triggerall = Random <= 500
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=230
+value = 230
+;------------------------------------------------------
+[State -1, AI 9]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType = S
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,35])
+triggerall = p2bodydist x > 25
+triggerall = p2statetype != L
+Triggerall = Random <= 500
+triggerall = p2stateno !=[120,150]
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=235
+value = ifelse(p2bodydist x <20,235,250)
+;------------------------------------------------------
+[State -1, AI8]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType = S
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,35])
+triggerall = p2bodydist x >25
+triggerall = p2statetype != L
+Triggerall = Random <= 500
+triggerall = p2stateno !=[120,150]
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=240
+value = ifelse(p2bodydist x <20,240,245)
+
+;------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall =StateType != A
+triggerall = stateno != [800,3999]
+Triggerall = Random <= 500
+Triggerall = (P2BodyDist X = [0,30])
+triggerall = enemy,statetype != L
+triggerall = enemy,stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+Triggerall = stateno !=400
+trigger3 = p2statetype = C && ctrl
+value = 400
+;------------------------------------------------------
+[State -1, AI2]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall =StateType != A
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+Triggerall = Random <= 500
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+trigger3 = p2statetype = C && ctrl
+Triggerall = stateno !=405
+value = 405
+;------------------------------------------------------
+[State -1, AI2]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (Ctrl) && StateType != A
+triggerall = p2bodydist x > 30
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+Triggerall = Random <= 500
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+trigger3 = p2statetype = C && ctrl
+Triggerall = stateno !=410
+value = 410
+;------------------------------------------------------
+[State -1, AI9]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType != A
+triggerall = ctrl
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+Triggerall = Random <= 500
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+trigger3 = p2statetype = C && ctrl
+Triggerall = stateno !=430
+value = 430
+;------------------------------------------------------
+[State -1, AI 9]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType != A
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+Triggerall = Random <= 500
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+trigger3 = p2statetype = C && ctrl
+value = 435
+;------------------------------------------------------
+[State -1, AI8]
+Type = ChangeState
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = StateType = C
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,30])
+Triggerall = Random <= 500
+triggerall = p2statetype != L
+triggerall = p2stateno !=[120,150]
+triggerall = enemy,statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [205,435])&& movecontact
+trigger3 = p2statetype = C && ctrl
+value = 440
+
+
+;---------------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 3079
+triggerall = var(59) >= 1 && StateType != A && Power >= 1000
+triggerall = statetype = S
+triggerall = var(3) = 0
+triggerall = roundstate = 2
+trigger1 = stateno = 150 || stateno = 152 || stateno = 153
+triggerall = random < 499
+triggerall = p2bodydist x < 17
+;---------------------------------------------------------------
+[State -1, A2I]
+type = ChangeState
+value = 3081
+triggerall = var(59) >= 1 && StateType != A && Power >= 1000
+triggerall = statetype = C
+triggerall = roundstate = 2
+triggerall = var(3) = 0
+trigger1 = stateno = 151 || stateno = 152 || stateno = 153
+triggerall = random < 499
+triggerall = p2bodydist x < 17
+;------------------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1063
+triggerall = var(59) >= 1 && StateType != A
+triggerall = roundstate = 2
+trigger3 = (p2bodydist y < -1)&&  (random = [47,84])
+triggerall = p2bodydist x<=50
+triggerall = stateno !=[800,4999]
+triggerall = !(EnemyNear,IsHelper)
+triggerall = stateno !=415
+triggerall = var(58) = 0
+triggerall = movetype != H
+triggerall = p2statetype != L
+triggerall = var(7) < 8
+trigger2 = (stateno=[200,435])&&movehit   &&  (random = [27,64])
+trigger1= ctrl &&  (random = [47,84])
+triggerall = p2stateno !=[120,150]
+;------------------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1060
+triggerall = var(59) >= 1 && StateType != A
+triggerall = roundstate = 2
+trigger3 = (p2bodydist y < -1)&&  (random = [65,100])
+triggerall = p2bodydist x<=40
+triggerall = stateno !=[800,4999]
+triggerall = p2statetype != L
+triggerall = !(EnemyNear,IsHelper)
+triggerall = stateno !=415
+triggerall = movetype != H
+triggerall = var(58) = 0
+triggerall = var(7) < 8
+trigger1= ctrl &&  (random = [64,100])
+trigger2 = (stateno=[200,435])&&movehit  &&  (random = [65,100])
+triggerall = p2stateno !=[120,150]
+;---------------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1050
+triggerall = var(59) >= 1 && StateType != A
+triggerall = roundstate = 2
+trigger3 = (p2bodydist y < -1)&&  (random = [0,26])
+triggerall = p2bodydist x<=30
+triggerall = stateno !=[800,4999]
+triggerall = !(EnemyNear,IsHelper)
+triggerall = stateno !=415
+triggerall = var(7) < 8
+triggerall = p2statetype != L
+triggerall = movetype != H
+trigger1= ctrl &&  (random = [0,26])
+trigger2 = (stateno=[200,435])&&movehit &&  (random = [0,26])
+triggerall = p2stateno !=[120,150]
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=88
+Triggerall = (P2BodyDist X = [0,60])
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+trigger3 = (p2stateno = [3026,3030]) && p2bodydist x = [0,90]
+value = 1100
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=88
+Triggerall = (P2BodyDist X = [0,60])
+triggerall = var(58) = 0
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+trigger3 = (p2stateno = [3026,3030]) && p2bodydist x = [0,90]
+value = 1102
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=88
+Triggerall = (P2BodyDist X = [0,60])
+triggerall = var(58) = 0
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+trigger3 = (p2stateno = [3026,3030]) && p2bodydist x = [0,90]
+value = 1104
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=44
+Triggerall = (P2BodyDist X = [0,60])
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+value = 1200
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=66
+Triggerall = (P2BodyDist X = [0,60])
+triggerall = var(58) = 0
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+value = 1202
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = roundstate = 2
+triggerall = var(59) = 1
+triggerall = (statetype != A)
+triggerall = p2bodydist y = [-40,0]
+triggerall = p2statetype !=L
+Triggerall = Random <=88
+Triggerall = (P2BodyDist X = [0,60])
+triggerall = var(58) = 0
+trigger1= ctrl
+trigger2 = (stateno=[200,435]) && movecontact
+trigger3= var(3) =1 && movecontact
+value = 1204
+;---------------------------------------------------------------------------
+[State -1]
+type = ChangeState
+value = 1201
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (StateType = A)
+Triggerall = (P2BodyDist X = [0,55])
+Triggerall = Random <44
+triggerall = movecontact
+trigger1 =ifelse(stateno = 1064,time>=9,stateno = [1050,1064])&& time > 6
+;---------------------------------------------------------------------------
+[State -1]
+type = ChangeState
+value = 1203
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (StateType = A)
+Triggerall = (P2BodyDist X = [0,55])
+Triggerall = Random <88
+triggerall = var(58) = 0
+triggerall = movecontact
+trigger1= ifelse(stateno = 1064,time>=9,stateno = [1050,1064])&& time > 6
+;---------------------------------------------------------------------------
+[State -1]
+type = ChangeState
+value = 1205
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (StateType = S) &&(Ctrl)
+Triggerall = (P2BodyDist X = [0,55])
+Triggerall = Random <99
+triggerall = var(58) = 0
+triggerall = movecontact
+trigger1=ifelse(stateno = 1064,time>=9,stateno = [1050,1064])&& time > 6
+;---------------------------------------------------------------------------
+[State -1, AIThrow]
+type = ChangeState
+value = 800
+triggerall = Var(59) = 1
+triggerall = random <= 400
+triggerall = statetype != A
+triggerall = p2statetype != A
+trigger1 = ctrl
+triggerall = stateno != [200,9999]
+Triggerall = (RoundState = 2)
+triggerall = (p2MoveType != H)
+triggerall = p2bodydist X < 15 && p2dist y <= 0
+trigger2 =p2statetype = C
+;---------------------------------------------------------------------------
+[State -1, AIThrow2]
+type = ChangeState
+value = 802
+triggerall = Var(59) = 1
+triggerall = random <= 400
+triggerall = statetype != A
+triggerall = p2statetype != A
+trigger1 = ctrl
+triggerall = stateno != [200,9999]
+Triggerall = (RoundState = 2)
+triggerall = (p2MoveType != H)
+triggerall = p2bodydist X < 15 && p2dist y <= 0
+trigger2 =p2statetype = C
+;-------------------------------------------------------------------
+[State -1, AI]
+type=changestate
+value=900
+Triggerall = (var(59) =1) &&  p2bodydist x >=160
+triggerall = power != 3000
+triggerall = statetype != A
+triggerall = var(3) = 0
+Triggerall = (var(58) =0)
+triggerall = roundstate = 2
+triggerall= random < 100
+triggerall = p2bodydist x > 140
+trigger1=ctrl
+;---------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 4000
+triggerall = var(59) >= 1 && StateType != A && StateType !=C
+triggerall = statetype = S
+triggerall = power >=3000
+triggerall = var(58) = 0
+triggerall = life <=500
+triggerall = roundno >= 2
+trigger1 = ctrl
+triggerall = random < 100
+;---------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1000
+triggerall = var(59)=1 && roundstate = 2 && statetype !=A
+triggerall = (p2stateno!=[120,155]) && (p2statetype!=L)
+triggerall = (enemy,vel y>-1)
+triggerall = numhelper(1001) <= 0 || var(3)
+triggerall = ctrl || var(3)
+triggerall = p2statetype !=L
+triggerall = time%25 = 0
+Triggerall = Random <=21
+trigger1 = ctrl
+trigger2 = (stateno= [200,445]) && movehit
+
+;---------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1005
+triggerall = var(59) = 1 && roundstate = 2 && statetype!=A
+triggerall = (p2stateno !=[120,155]) && (p2statetype!=L)
+triggerall = (enemy,vel y>-1)
+triggerall = numhelper(1001) <= 0 || var(3)
+triggerall = ctrl || var(3)
+triggerall = time%30 = 0
+triggerall = var(58) = 0
+Triggerall = Random <=21
+trigger1 = ctrl
+trigger2 = (stateno= [200,445]) && movehit
+
+;---------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1010
+triggerall = var(59)=1 && roundstate =2 &&statetype!=A
+triggerall = (p2stateno!=[120,155])
+triggerall = (enemy,vel y>-1)
+triggerall = numhelper(1001) <= 0 || var(3)
+triggerall = ctrl || var(3)
+triggerall = time%40 = 0
+Triggerall = Random <=21
+triggerall = var(58) = 0
+trigger1 = ctrl
+trigger2 = (stateno= [200,445]) && movehit
+;---------------------------------------------------------------------
+[State -1, AI]
+type = ChangeState
+value = 1020
+triggerall = var(59) = 1 && roundstate = 2 && statetype!=A
+triggerall = (p2stateno !=[120,155]) && (p2statetype!=L)
+triggerall = (enemy,vel y>-1)
+triggerall =  ctrl
+triggerall = var(58) = 0
+triggerall = numhelper(1021) <= 0
+triggerall =numhelper(1001) <= 0 || numhelper(1002)<=2
+triggerall = power >= 330
+trigger1 = p2dist x > 180 && random < 50
+trigger2 = (stateno=[200,445]) && movehit
+;---------------------------------------------------------------------------
+[State -1]
+type = ChangeState
+value = 1251
+Triggerall = (RoundState = 2) && (var(59) =1)
+Triggerall = (StateType = S)
+triggerall = stateno != [800,3999]
+Triggerall = (P2BodyDist X = [0,45])
+Triggerall = Random <99
+trigger2 = (stateno = [200,435])&& movecontact
+trigger1 =ctrl
+;------------------------------------------------------------
+[State -1, AI5]
+Type = ChangeState
+triggerall = var(59) >= 1 && StateType != A
+triggerall = roundstate = 2
+triggerall = random<66
+triggerall = (stateno=[200,435])&&movehit&&p2bodydist x<=40
+triggerall = (P2BodyDist X = [0,50])&&(P2BodyDist Y <= 0 )
+trigger2 = (stateno=[200,435]) && movecontact
+trigger1= ctrl
+trigger3=  p2dist y > -80
+value = 1300
+
+;------------------------------------------------------------------
+[State -1, AI]
+type=changestate
+value=702
+triggerall = statetype != A
+triggerall = var(59) = 1
+triggerall = var(58)=1
+triggerall = random < 100
+trigger1 = enemy,numproj >= 1
+trigger2 = p2statetype =A
+triggerall=ctrl
+;------------------------------------------------------------------
+[State -1, AI]
+type=changestate
+value=703
+triggerall = statetype != A
+triggerall = var(59) = 1
+triggerall = var(58)=1
+triggerall = random < 100
+trigger1 = enemy,numproj >= 1
+trigger2 = p2statetype =A
+triggerall=ctrl
+[State -1, AI Jump]
+type = changestate
+value = 40
+triggerall = roundstate = 2
+triggerall = Var(59) = 1
+triggerall = statetype != A
+triggerall = p2statetype = A || p2statetype = C
+triggerall = random < 22
+triggerall = var(30) = 1
+triggerall = stateno !=[3000,4999]
+trigger1 = ctrl
+[State -1, AI dodge]
+type = changestate
+value = 735
+triggerall = roundstate = 2
+triggerall = var(59) >= 1 && StateType != A
+triggerall = statetype = S
+trigger1 = (p2bodydist x = [0,50]) && random < 159
+triggerall = p2movetype = A
+triggerall=ctrl
+
+[State -1, AI run]
+type=changestate
+value=100
+triggerall = roundstate = 2
+triggerall=var(59) >= 1 && statetype=S && ctrl && random < 199
+trigger1= (stateno!=[100,105]) && p2movetype!=A && (p2bodydist x=[70,788])
+trigger2 = var(16)
+[State -1, AI run]
+type=changestate
+value=20
+triggerall = roundstate = 2
+triggerall=var(59) >= 1 && statetype=S && ctrl && random < 299
+trigger1= (stateno!=[100,105]) && p2movetype!=A && (p2bodydist x=[0,69])
+
+[State -1, AIRun Back]
+type = ChangeState
+value = 105
+triggerall = var(59) = 1
+triggerall = stateno !=105
+triggerall = statetype = S
+triggerall = random < 99
+triggerall = ctrl
+trigger1 = p2statetype =L && (p2bodydist x=[-99,10])
+[State -1, Guard]
+type = ChangeState
+value = 120
+triggerall = roundstate = 2
+triggerall = stateno!=[120,155]
+triggerall = movetype !=A
+trigger1 = var(59) >= 1&&StateType != A&&Ctrl&&(StateNo !=[997,998])&&(StateNo != 105)
+trigger1 = !(EnemyNear, HitDefAttr = SCA,AA)&&InguardDist&&Random < 900
+persistent = 0
+;===========================================================================
+[State -1, FC]
+type = ChangeState
+value = 4400
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = command = "FC"
+triggerall = power >= 3000
+triggerall = statetype != A
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;-----------------------------------------------------------------------------
+[State -1, AK]
+type = ChangeState
+value = 4321
+triggerall = var(58) = 0
+triggerall = command = "AK"
+triggerall = power >= 2000
+triggerall = statetype = A
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [1050,1072]) || stateno = 1201 && movecontact || stateno = 1203 && movecontact || stateno = 1205 && movecontact  || stateno = 1301 && movecontact
+trigger3 = var(6)
+;-----------------------------------------------------------------------------
+[State -1, TNT]
+type = ChangeState
+value = ifelse(random < 199,3058,3053)
+triggerall = var(58) = 0
+triggerall = command = "TNT"
+triggerall = power >= 2000
+triggerall = statetype != A
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, ScrewUpper]
+type = ChangeState
+value = 3000
+triggerall = var(58) = 0
+triggerall = command = "ScrewUpper"
+triggerall = power >= 1000
+triggerall = statetype = S || statetype =c
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+trigger4 = stateno = 3053 || stateno = 3058
+;---------------------------------------------------------------------------
+[State -1, DeathUpper]
+type = ChangeState
+value = 3015
+triggerall = command = "DeathUpper"
+triggerall = power >= 2000
+triggerall = statetype = S || statetype =c
+triggerall = var(59) = 0
+triggerall = var(58) = 1
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, D.Cyclone]
+type = ChangeState
+value = 3009
+triggerall = command = "D.Cyclone"
+triggerall = power >= 3000
+triggerall = statetype = S || statetype =c
+triggerall = var(59) = 0
+triggerall = var(58) != 1
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, SGU]
+type = ChangeState
+value = 3061
+triggerall = command = "Shun Goku Upper"
+triggerall = power >= 3000
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+triggerall = statetype = S|| statetype = c
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, TE]
+type = ChangeState
+value = 4000
+triggerall = command = "True Evil"
+triggerall = power >= 3000
+triggerall = statetype = S || statetype =c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+;---------------------------------------------------------------------------
+[State -1, DC]
+type = ChangeState
+value = 4200
+triggerall = command = "Death Cyclone"
+triggerall = power >= 3000
+triggerall = statetype = S || statetype =c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger2 = (stateno = [200,435]) && movecontact
+trigger1 = ctrl
+ ;-------------------------------------------------------------------------
+[State -1, Counter]
+type = ChangeState
+value = 3079
+triggerall = command = "2p"
+triggerall= statetype = S
+triggerall = power >= 1000
+triggerall = var(59) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = stateno = 140 || stateno = 150
+;-------------------------------------------------------------------------
+[State -1, Counterlow]
+type = ChangeState
+value = 3081
+triggerall = command = "2k"
+triggerall= statetype = C
+triggerall = power >= 1000
+triggerall = var(59) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = stateno = 151 || stateno =  152 || stateno = 153
+;---------------------------------------------------------------------------
+;Ex H. upper
+[State -1, H.upper ex]
+type = ChangeState
+value = 1020
+triggerall = command = "HCF_ex"
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+triggerall = power >= 330
+trigger1 = var(1) ;Use combo condition (above)
+
+;---------------------------------------------------------------------
+;Use combo condition (above)
+;for a combo into a special move (used below).
+;Since a lot of special moves rely on the same conditions, this reduces
+;redundant logic.
+[State -1, Combo condition Reset]
+type = VarSet
+trigger1 = 1
+var(1) = 0
+
+[State -1, Combo condition Check]
+type = VarSet
+trigger1 = statetype != A
+trigger1 = ctrl
+trigger2 = (stateno = [200,299]) || (stateno = [400,499])
+trigger2 = stateno != 440 ;Except for sweep kick
+trigger2 = movecontact
+var(1) = 1
+
+[State -1, Air Combo Reset]
+type = VarSet
+trigger1 = 1
+var(5) = 0
+
+[State -1, Air Combo Check]
+type = VarSet
+triggerall = movecontact
+triggerall = statetype = A
+trigger1 = hitdefattr = A, NA
+trigger1 = (stateno = [600,699])
+var(5) = 1
+;---------------------------------------------------------------------------
+[State -1, Tiger KickTE]
+type = ChangeState
+value = 1050
+triggerall = command = "tiger_a" || command = "tiger_b" || command = "tiger_c"
+triggerall = statetype = S || statetype = C
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, Tiger Kicka]
+type = ChangeState
+value = 1050
+triggerall = command = "tiger_a"
+triggerall = statetype = S || statetype = C
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+
+;---------------------------------------------------------------------------
+[State -1, Tigerkickb]
+type = ChangeState
+value = 1060
+triggerall = command = "tiger_b"
+triggerall = statetype = S || statetype = C
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, Tigerkickc]
+type = ChangeState
+value = 1063
+triggerall = command = "tiger_c"
+triggerall = statetype = S || statetype = C
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, Rising Kick]
+type = ChangeState
+value = 1300
+triggerall = command = "rk"
+triggerall = statetype = S || statetype = C
+triggerall = var(58) = 0
+triggerall = power >= 330
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, Golden heelTE]
+type = ChangeState
+value = 1200
+triggerall =  command = "heel_a" || command = "heel_b" || command = "heel_c"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+
+;---------------------------------------------------------------------------
+[State -1, Golden heela]
+type = ChangeState
+value = 1200
+triggerall = command = "heel_a"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+
+
+;---------------------------------------------------------------------------
+[State -1, Golden heelb]
+type = ChangeState
+value = 1202
+triggerall = command = "heel_b"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, Golden heelc]
+type = ChangeState
+value = 1204
+triggerall = command = "heel_c"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, followupa]
+type = ChangeState
+value = 1201
+triggerall = command = "heel_a"
+triggerall = statetype = A
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1= (stateno = [1050,1064]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, followupb]
+type = ChangeState
+value = 1203
+triggerall = command = "heel_b"
+triggerall = statetype = A
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1= (stateno = [1050,1064]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, followupc]
+type = ChangeState
+value = 1205
+triggerall = command = "heel_c"
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+triggerall = statetype = A
+trigger1= (stateno = [1050,1064]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, Follow upTE]
+type = ChangeState
+value = 1201
+triggerall =  command = "heel_a" || command = "heel_b" || command = "heel_c"
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+triggerall = statetype = A
+trigger1= (stateno = [1050,1064]) && movecontact
+;---------------------------------------------------------------------------
+[State -1, Slash kickc]
+type = ChangeState
+value = 1104
+triggerall = command = "slash_c"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, Slash kickb]
+type = ChangeState
+value = 1102
+triggerall = command = "slash_b"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, Slash kicka]
+type = ChangeState
+value = 1100
+triggerall = command = "slash_a"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 0
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+;---------------------------------------------------------------------------
+[State -1, Slash kickTE]
+type = ChangeState
+value = 1100
+triggerall = command = "slash_a" || command = "slash_b" || command = "slash_c"
+triggerall = statetype = S || statetype  = c
+triggerall = var(58) = 1
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 =ctrl
+trigger2 = (stateno = [200,435]) && movecontact
+trigger3= stateno = 1251 && movecontact
+
+;---------------------------------------------------------------------------
+; Mach punch
+[State -1, Machpunch]
+type = ChangeState
+value = 1251
+triggerall = command = "machpunch"
+triggerall = statetype != A
+triggerall = var(59) = 0
+triggerall = var(50) = 1
+trigger1 = ctrl
+trigger2 = StateNo = [200,299]
+;---------------------------------------------------------------------------
+;H.upper x
+[State -1, H.upperTE]
+type = ChangeState
+value = 1000
+triggerall = command = "HCF_x" || command = "HCF_y" || command = "HCF_z"
+triggerall = va

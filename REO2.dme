@@ -1,0 +1,45 @@
+// DM Environment file for Guns.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Admin.dm"
+#include "Audio.dm"
+#include "AutoHost.dm"
+#include "Client.dm"
+#include "Explosive.dm"
+#include "Hud.dm"
+#include "Items.dm"
+#include "Kill_System.dm"
+#include "Main.dm"
+#include "Map Loader(1).dm"
+#include "Mob.dm"
+#include "NPC.dm"
+#include "Obj.dm"
+#include "player.dm"
+#include "Procs.dm"
+#include "Save N Load.dm"
+#include "Shop.dm"
+#include "TopicMenu.dm"
+#include "Topics.dm"
+#include "Turfs.dm"
+#include "Variables.dm"
+#include "vehicle.dm"
+#include "Verbs.dm"
+#include "Weapon System(2).dm"
+#include "Z-AI.dm"
+#include "Zombie.dm"
+#include "Title.dmp"
+#include "Z_Start_Room.dmp"
+#include "macro.dms"
+// END_INCLUDE
+

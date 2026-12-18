@@ -1,0 +1,24 @@
+|| var(47)&&(var(22)=[3,5]) || var(22)=3&&var(43)&&floor(var(50)%100000)=1
+trigger1   = Command = "Jaguarkick_b"
+trigger2   = (stateno=5001 || stateno=5011) && HitOver || stateno=5120 && AnimTime = 0
+trigger2   = var(0)=22
+
+;---------------------------------------------------------------------
+[State -1,ジャガーキック・強]
+type       = ChangeState
+value      = 1020
+triggerall = !var(59)
+triggerall = StateType != A
+trigger1   = Ctrl || StateNo=40 || StateNo=100 && animelemtime(2) >1 || StateNo=101 || StateNo=52 && Time>=2 || (var(22)=[1,2]) || Var(30)=1&&var(22)=-1 || var(47)&&(var(22)=[3,5]) || var(22)=3&&var(43)&&floor(var(50)%100000)=1
+trigger1   = Command = "Jaguarkick_c"
+trigger2   = (stateno=5001 || stateno=5011) && HitOver || stateno=5120 && AnimTime = 0
+trigger2   = var(0)=23
+
+;---------------------------------------------------------------------
+[State -1,ジャガーキック・空中]
+type       = ChangeState
+value      = 1050
+triggerall = !var(59)
+triggerall = Command = "Jaguarkick_a" || Command = "Jaguarkick_b" || Command = "Jaguarkick_c"
+triggerall = StateType = A && Pos Y < -35
+trigger1   = Ctrl || (var(22)=[1,2]) || Var(30)=1&&var(22)=-1 || var(47)&&(var(22)=[3,5]) |

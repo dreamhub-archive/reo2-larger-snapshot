@@ -1,0 +1,288 @@
+"aa" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Snow,/area)
+"ab" = (/turf/Ground/Snow,/area)
+"ac" = (/obj/Vehicle/tl,/turf/Ground/Snow,/area)
+"ad" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree5,/area)
+"ae" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree6,/area)
+"af" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree3,/area)
+"ag" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree4,/area)
+"ah" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree3,/turf/Trees/Tree/Tree5,/area)
+"ai" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree4,/turf/Trees/Tree/Tree6,/area)
+"aj" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree,/area)
+"ak" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree2,/area)
+"al" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Snow,/area)
+"am" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Snow,/area)
+"an" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Snow,/area)
+"ao" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Snow,/area)
+"ap" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Snow,/area)
+"aq" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Snow,/area)
+"ar" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Snow,/area)
+"as" = (/turf/Ground/Snow,/turf/Objects/Grave_Stuff/Grave_2,/area)
+"at" = (/turf/Ground/Snow,/turf/Blood/BloodA,/area)
+"au" = (/turf,/area)
+"av" = (/turf/Ground/Dirt,/area)
+"aw" = (/turf/Ground/Snow,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Blood/BloodA,/area)
+"ax" = (/turf/Ground/Snow,/turf/Objects/Grave_Stuff/Grave_1,/area)
+"ay" = (/turf/Ground/Snow,/turf/Objects/Grave_Stuff/New_Turf80,/area)
+"az" = (/turf/Ground/Snow,/turf/Objects/Grave_Stuff/New_Turf79,/turf/Blood/BloodA,/area)
+"aA" = (/turf/Ground/Snow,/turf/Objects/Grave_Stuff/Grave_1,/turf/Blood/BloodA,/area)
+"aB" = (/turf/Walls/W_Density_Opacity/Wall_3,/area)
+"aC" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"aD" = (/turf/Ground/New_Turf32,/turf/Objects/Junk/Paper,/area)
+"aE" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/New_Turf32,/area)
+"aF" = (/turf/Ground/New_Turf32,/area)
+"aG" = (/turf/Ground/Cement_Floor2,/area)
+"aH" = (/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Ground/New_Turf32,/area)
+"aI" = (/obj/Pushable_Obj/Destroyable/DeskChair,/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Ground/New_Turf32,/area)
+"aJ" = (/obj/Pushable_Obj/Destroyable/DeskChair,/turf/Ground/New_Turf32,/area)
+"aK" = (/turf/Ground/New_Turf32,/turf/Blood/Blood2,/area)
+"aL" = (/turf/Ground/New_Turf32,/turf/Blood/BloodC,/area)
+"aM" = (/turf/Ground/New_Turf32,/area/Block_Blockades)
+"aN" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (WEST)"; dir = 8; switch_number = 1},/turf/Ground/New_Turf32,/area)
+"aO" = (/turf/Ground/Road,/area)
+"aP" = (/turf/Walls/Wall_Over_Layer/Wall_3,/area)
+"aQ" = (/turf/Ground/New_Turf32,/turf/Blood/Blood4,/area)
+"aR" = (/turf/Ground/New_Turf32,/turf/Blood/Blood4,/turf/Blood/Blood2,/area)
+"aS" = (/turf/Ground/New_Turf32,/turf/Blood/Blood2,/turf/Blood/Blood1,/turf/Blood/BloodC,/area)
+"aT" = (/turf/Ground/New_Turf32,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"aU" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/turf/Blood/BloodB,/area)
+"aV" = (/obj/Secured_Stuff/Big_Doors/Secured_Door,/turf/Ground/Snow,/area)
+"aW" = (/turf/Ground/New_Turf32,/turf/Blood/Blood4,/turf/Blood/Blood2,/turf/Blood/BloodB,/area)
+"aX" = (/turf/Ground/New_Turf32,/turf/Objects/Junk/Paper,/turf/Blood/Blood4,/area)
+"aY" = (/turf/Ground/New_Turf32,/turf/Blood/Blood2,/turf/Blood/Blood1,/area)
+"aZ" = (/turf/Ground/Floor_7,/area)
+"ba" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk,/turf/Objects/Junk/Paper,/area)
+"bb" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk2,/area)
+"bc" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk,/obj/Pickup/Items/Spray,/turf/Objects/Junk/Paper2,/area)
+"bd" = (/obj/Pickup/Items/Ammo_Shotgun,/turf/Ground/New_Turf32,/area)
+"be" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (EAST)"; dir = 4},/turf/Ground/New_Turf32,/area)
+"bf" = (/turf/Ground/New_Turf32,/turf/Blood/Blood2,/turf/Blood/BloodC,/area)
+"bg" = (/turf/Ground/Floor_7,/turf/Blood/BloodC,/area)
+"bh" = (/turf/Ground/Floor_7,/turf/Objects/Junk/Paper,/area)
+"bi" = (/turf/Ground/Floor_7,/turf/Objects/Junk/Paper2,/area)
+"bj" = (/obj/Door/Door1/Horizontal,/turf/Ground/Floor_1,/area)
+"bk" = (/turf/Ground/New_Turf32,/turf/Locations/Mayham_Start,/area)
+"bl" = (/turf/Ground/Floor_7,/turf/Blood/Blood4,/turf/Blood/Blood3,/area)
+"bm" = (/turf/Ground/Floor_7,/turf/Blood/Blood4,/turf/Blood/Blood3,/turf/Blood/Blood2,/area)
+"bn" = (/turf/Ground/Floor_7,/turf/Blood/Blood4,/turf/Blood/Blood3,/turf/Blood/Blood2,/turf/Blood/Blood1,/area)
+"bo" = (/turf/Ground/Floor_7,/turf/Blood/Blood4,/area)
+"bp" = (/turf/Ground/Floor_7,/turf/Blood/Blood4,/turf/Blood/Blood3,/turf/Blood/Blood1,/area)
+"bq" = (/turf/Ground/Floor_7,/turf/Objects/Junk/Paper,/turf/Blood/Blood4,/turf/Blood/Blood3,/area)
+"br" = (/turf/Ground/New_Turf32,/turf/Blood/Blood1,/turf/Blood/Blood4,/area)
+"bs" = (/turf/Ground/Floor_7,/turf/Blood/Gore,/area)
+"bt" = (/turf/Walls/W_Density_Opacity/Wall_3{density = 0; layer = 5},/area)
+"bu" = (/turf/Ground/CheckeredFloor,/area)
+"bv" = (/turf/Ground/Floor_7,/turf/Blood/Gore11,/area)
+"bw" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Floor_7,/area)
+"bx" = (/obj/Pickup/Guns/Spaz_12,/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"by" = (/obj/Pickup/Guns/MP5,/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"bz" = (/obj/Pickup/Guns/UMP45,/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"bA" = (/obj/Windows/Window3,/turf/Ground/Floor_7,/area)
+"bB" = (/obj/Door/Door2,/turf/Ground/Floor_1,/area)
+"bC" = (/turf/Ground/CheckeredFloor,/turf/Blood/Gore,/area)
+"bD" = (/turf/Ground/Floor_7,/turf/Objects/Lab/Barrel_1,/area/Block_Blockades)
+"bE" = (/turf/Ground/Cement_Floor2,/turf/Blood/BloodB,/area)
+"bF" = (/turf/Ground/Cement_Floor2,/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/Table/Table,/area)
+"bG" = (/turf/Ground/Cement_Floor2,/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Objects/Table/Table_2,/area)
+"bH" = (/turf/Ground/Cement_Floor2,/turf/Objects/Junk/Paper,/turf/Objects/Junk/Paper2,/area)
+"bI" = (/turf/Ground/Floor_7,/turf/Objects/Junk/Garbage_Can,/area)
+"bJ" = (/turf/Ground/Floor_7,/turf/Blood/Blood3,/area)
+"bK" = (/turf/Ground/CheckeredFloor,/turf/Blood/BloodC,/area)
+"bL" = (/turf/Ground/CheckeredFloor,/turf/Blood/Gore2,/area)
+"bM" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (NORTH)"; dir = 1},/turf/Ground/Floor_7,/area)
+"bN" = (/turf/Ground/Cement_Floor2,/turf/Locations/Mayham_Start,/area)
+"bO" = (/turf/Ground/Cement_Floor2,/turf/Objects/Table/Table_3,/area)
+"bP" = (/turf/Ground/Cement_Floor2,/obj/Pickup/Items/Ammo_Sniper,/turf/Objects/Table/Table_4,/area)
+"bQ" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/Junk/Paper2,/area)
+"bR" = (/turf/Ground/Floor_7,/obj/Pickup/Guns/Pump_Shotgun,/obj/Pickup/Guns/Pump_Shotgun,/turf/Objects/Table/Table_2,/area)
+"bS" = (/turf/Ground/Floor_7,/obj/Pickup/Items/Ammo_Heavy_Machinegun,/turf/Objects/Desks/Desk3,/area)
+"bT" = (/turf/Ground/CheckeredFloor,/mob/player/NPC/Mob/UCM,/turf/Objects/Junk/Paper,/area)
+"bU" = (/turf/Ground/CheckeredFloor,/turf/Objects/Lab/Barrel_1,/area)
+"bV" = (/turf/Ground/Floor_7,/turf/Blood/Blood1,/area/Block_Blockades)
+"bW" = (/turf/Ground/Floor_7,/area/Block_Blockades)
+"bX" = (/turf/Ground/Cement_Floor2,/turf/Objects/Junk/Paper2,/area)
+"bY" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table_3,/area)
+"bZ" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table_4,/area)
+"ca" = (/turf/Ground/Floor_7,/obj/Pickup/Items/Ammo_Heavy_Machinegun,/turf/Objects/Desks/Desk4,/area)
+"cb" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Cement_Floor2,/area/Block_Blockades)
+"cc" = (/turf/Ground/Cement_Floor2,/area/Block_Blockades)
+"cd" = (/turf/Ground/Floor_7,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/Table/Table,/area)
+"ce" = (/turf/Ground/Floor_7,/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/Table/Table_2,/area)
+"cf" = (/turf/Ground/CheckeredFloor,/turf/Blood/Blood1,/turf/Blood/Gore10,/area)
+"cg" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Floor_7,/area)
+"ch" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Floor2,/area)
+"ci" = (/turf/Ground/Floor_7,/obj/Pickup/Guns/M16,/obj/Pickup/Guns/M16,/turf/Objects/Table/Table,/area)
+"cj" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table,/turf/Objects/Table/Table_2,/obj/Pickup/Items/Ammo_Sniper2,/turf/Objects/Junk/Paper,/area)
+"ck" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table_3,/turf/Objects/Junk/Paper,/area)
+"cl" = (/turf/Ground/CheckeredFloor,/turf/Blood/Blood3,/turf/Blood/Blood4,/turf/Blood/Blood1,/area)
+"cm" = (/turf/Ground/CheckeredFloor,/turf/Blood/Blood3,/area)
+"cn" = (/turf/Ground/CheckeredFloor,/turf/Objects/Junk/Paper,/turf/Blood/Blood3,/turf/Blood/Blood2,/area)
+"co" = (/turf/Ground/CheckeredFloor,/turf/Blood/Blood3,/turf/Blood/Blood4,/area)
+"cp" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Floor2,/area)
+"cq" = (/turf/Ground/Cement_Floor2,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"cr" = (/turf/Ground/Floor_7,/mob/player/NPC/Mob/UCM,/turf/Objects/Table/Table_4,/area)
+"cs" = (/turf/Ground/Floor_7,/turf/Blood/Blood1,/area)
+"ct" = (/turf/Ground/Floor_7,/turf/Blood/BloodB,/area)
+"cu" = (/turf/Ground/Floor_7,/turf/Blood/Gore12,/area)
+"cv" = (/obj/Pickup/Items/Ammo_Shotgun,/turf/Ground/Cement_Floor2,/area)
+"cw" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"cx" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table,/turf/Objects/Junk/Paper2,/area)
+"cy" = (/turf/Ground/Floor_7,/turf/Objects/Table/Table_2,/turf/Objects/Junk/Paper2,/obj/Pickup/Guns/AK_47,/obj/Pickup/Guns/AK_47,/turf/Objects/Junk/Paper,/area)
+"cz" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (NORTH)"; dir = 1; switch_number = 1},/turf/Ground/CheckeredFloor,/area/Block_Blockades)
+"cA" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/turf/Blood/BloodC,/area)
+"cB" = (/turf/Ground/Floor_7,/turf/Objects/Junk/Paper,/turf/Blood/BloodC,/area)
+"cC" = (/turf/Ground/Floor_7,/turf/Blood/Gore2,/area)
+"cD" = (/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Ground/Floor_7,/area)
+"cE" = (/turf/Ground/Floor_7,/turf/Blood/BloodC,/turf/Blood/BloodA,/area)
+"cF" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_2,/area)
+"cG" = (/turf/Ground/Floor_7,/turf/Locations/Mayham_Start,/area)
+"cH" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch,/area)
+"cI" = (/obj/Secured_Stuff/Big_Doors/Secured_Door,/turf/Ground/Floor_7,/area)
+"cJ" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_3,/area)
+"cK" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Snow,/area)
+"cL" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/turf/Blood/BloodA,/area)
+"cM" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 1},/turf/Ground/Floor_7,/area)
+"cN" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (WEST)"; dir = 8},/turf/Ground/Snow,/area/Block_Blockades)
+"cO" = (/turf/Ground/Stairs,/area)
+"cP" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (EAST)"; dir = 4},/turf/Ground/Snow,/area/Block_Blockades)
+"cQ" = (/turf/Ground/Snow,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Blood/BloodA,/area)
+"cR" = (/turf/Ground/Snow,/area/Block_Blockades)
+"cS" = (/turf/Ground/Snow,/turf/Blood/BloodC,/area)
+"cT" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Snow,/area/Block_Blockades)
+"cU" = (/turf/Ground/Snow,/turf/Locations/Mayham_Start,/area)
+"cV" = (/turf/Ground/Road,/turf/Objects/Junk/Paper,/area)
+"cW" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Cement_Floor,/area)
+"cX" = (/turf/Ground/Cement_Floor,/area)
+"cY" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Floor,/area)
+"cZ" = (/turf/Ground/Cement_Floor,/turf/Blood/BloodC,/area)
+"da" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"db" = (/turf/Ground/Cement_Floor,/turf/Objects/Junk/Paper2,/turf/Objects/Junk/Paper,/area)
+"dc" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"dd" = (/turf/Ground/Road,/turf/Blood/Gore7,/turf/Blood/Gore,/turf/Blood/Gore7,/area)
+"de" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Road,/area)
+"df" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Road,/area)
+"dg" = (/turf/Ground/Road,/turf/Objects/Junk/Paper2,/area)
+"dh" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Road,/area/Block_Blockades)
+"di" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Road,/area)
+"dj" = (/turf/Ground/Road,/turf/Locations/Mayham_Start,/area)
+"dk" = (/turf/Ground/Road,/turf/Blood/Gore,/area)
+"dl" = (/turf/Ground/Road,/turf/Blood/BloodA,/area)
+"dm" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Road,/area/Block_Blockades)
+"dn" = (/turf/Ground/Road,/turf/Blood/Gore2,/area)
+"do" = (/turf/Ground/Road,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Withe_Line,/area)
+"dp" = (/turf/Ground/Road,/turf/Locations/Blue,/area)
+"dq" = (/turf/Ground/Road,/turf/Ground/Withe_Line,/area)
+"dr" = (/turf/Ground/Road,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line,/area)
+"ds" = (/turf/Ground/Road,/turf/Ground/Withe_Line,/area/Block_Blockades)
+"dt" = (/turf/Ground/Road,/area/Block_Blockades)
+"du" = (/turf/Ground/Road,/turf/Ground/Withe_Line,/turf/Blood/BloodA,/area)
+"dv" = (/turf/Ground/Road,/obj/Zombie_Spawn{icon_state = ""},/turf/Locations/Red,/area)
+"dw" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Road,/area)
+"dx" = (/turf/Ground/Road,/turf/Blood/Blood3,/area)
+"dy" = (/turf/Ground/Road,/turf/Blood/Blood4,/turf/Blood/Gore12,/area)
+"dz" = (/turf/Ground/Road,/turf/Blood/BloodI,/area)
+"dA" = (/turf/Ground/Road,/mob/player/NPC/Mob/UCM,/turf/Blood/BloodE,/area/Block_Blockades)
+"dB" = (/turf/Ground/Road,/turf/Blood/BloodG,/area/Block_Blockades)
+"dC" = (/turf/Ground/Road,/turf/Locations/Mayham_Start,/area/Block_Blockades)
+"dD" = (/turf/Ground/Road,/turf/Blood/BloodF,/area)
+"dE" = (/turf/Ground/Road,/turf/Blood/Gore9,/area)
+"dF" = (/turf/Ground/Road,/turf/Objects/Junk/Paper,/turf/Objects/Junk/Paper2,/area)
+"dG" = (/turf/Ground/Road,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Blood/BloodF,/area)
+"dH" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Road,/area)
+"dI" = (/turf/Ground/Road,/turf/Blood/BloodD,/area)
+"dJ" = (/turf/Ground/Road,/turf/Blood/Gore8,/area)
+"dK" = (/turf/Ground/Cement_Floor,/turf/Blood/BloodD,/area)
+"dL" = (/turf/Ground/Cement_Floor,/turf/Blood/BloodH,/area)
+"dM" = (/turf/Ground/Snow,/turf/Blood/BloodH,/area)
+"dN" = (/turf/Ground/Snow,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Tree/Tree6,/area)
+"dO" = (/turf/Ground/Snow,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Tree/Tree4,/area)
+"dP" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Road,/area)
+"dQ" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree,/turf/Blood/BloodA,/area)
+"dR" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Snow,/area)
+"dS" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Snow,/area)
+"dT" = (/obj/Pushable_Obj/Pushable/GarbageBox,/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Snow,/area)
+"dU" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Snow,/area)
+"dV" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree2,/turf/Blood/Gore,/area)
+"dW" = (/turf/Ground/Snow,/turf/Trees/Tree/Tree,/turf/Blood/Gore12,/area)
+
+(1,1,1) = {"
+aaababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaa
+aaabacabababababababababababababababababadaeabababababababababababababababababababababababababababababababababababababababababababababababadaeababababababababaa
+aaababababadaeabababababababababadaeababafagabababababababababababababababababababababababababababababababababababababababadaeababababababafagababababababababaa
+aaababababahaiabababababababababahaiababajakabababababababababababababababababababababababababababababababababababababababahaiababababababajakababababababababaa
+aaababababafagabababababababababafagabababababababababababababababababababababababababababababababababababababababababababafagababababababababababababababababaa
+aaababababajakabababababababababajakababababadaeababababababababababababababababababababababababababababababadaeabababababajakabababababababababababadaeabababaa
+aaabababababababababababababababababababababafagababababababababababababababababababababababababababababababahaiababababababababababababababababababahaiabababaa
+aaabababababababababadaeababababababababababajakababababababababababababababababababababababababababababababafagababababababababababababababadaeababafagabababaa
+aaabababababadaeababafagababadaeababababababababababababababababababababababababababababababababababababababajakababababababadaeababadaeababafagababajakabababaa
+aaabababababahaiababajakababahaiababababababababababalamamamamamamamamamanabababababababababaoabababababababababababababababahaiababahaiababajakabababababababaa
+aaabababababafagababababababafagababababababababababapabababababababababaqababababababababababababababababababadaeabababababafagababafagabababababababadaeababaa
+aaabababababajakababababababajakabababadaeabababababapababarabasababababaqabababababababatabababababauababababahaiabababababajakababajakababababadaeabahaiababaa
+aaababababababababababababababababababafagabababababapababatabavabababatawatatababababababababababababababababafagabababababababababababababababafagabafagababaa
+aaababababababababababababababababababajakabadaeababapabasababaxabayababaqababababababarabababababababababababajakabababababababababababababababajakabajakababaa
+aaabababababababababababababababababababababahaiababapabavababababazababaqabababababababababababababababababababababababadaeabababababababababababababababababaa
+aaabababababababababababababababababababababafagababapabaxababaAababababaBaBaBaBaBaBaBaBaBaBababababababababababababababahaiabababababababababababababababababaa
+aaabababababababababababababababababababababajakababapababababavababababaBaCaCaCaCaCaCaCaCaBaBaBaBaBaBaBabatababababababafagabababababababababababababababababaa
+aaababababababababadaeababababababababaoaoabababababapabababababababababaBaDaEaFavaFaFaEaFaCaCaCaCaCaCaBaGaGaGaGaGaGaGabajakabababababababadaeababababababababaa
+aaababababadaeababafagabababababadaeababababababababapabababababababababaBaFaFaHaIaFavaFaJaFaKaFaLaMaEaNaOaOaOaOaOaOaGababababababadaeababafagabababababadaeabaa
+aaababababahaiababajakabadaeababafagababababababababaBaBaBaBaPaPaPaBaBaBaBaQaRavaFaFaFaDaFaFaSaFaFaTaEaNaOaOaOaOaOaOaGababababababahaiababajakabadaeababafagabaa
+aaababababafagabababababahaiabaBaBaPaPaPaBaBaPaPaPaBaBaUaCaCaCaVaCaCaCaCaBaFaFaFaFaJaFaFaWaXaYaQaRaMaEaBaGaGaGaOaOaOaGababababababafagabababababahaiababajakabaa
+aaadaeababajakabababababafagabaBaCaCaVaCaCaCaCaVaCaCaBaZaZbabbaZbcbbaZaZaBaFaJbdaJavbeaEaEaFbfaFaFaMaEaBaGaGaGaOaOaOaGababababababajakabababababafagabababababaa
+aaahaiabababababababababajakabaBbgbhaZaZaZaZbiaZaZaZaBaZaZaZaZaZaZaZaZaZbjaFaFaDaJbkaFaEaFaFaDaFaFaMaEaNaOaOaOaOaOaOaGabadaeababababababababababajakabababababaa
+aaafagabababababababababababadaBblblbmblbnbobobobpbqaBaZbhaZaZaZaZaZaZaZaBaQaXbraFaFbeaEaFaLaFaFaDaMaEaNaOaOaOaOaOaOaGabafagabababababababababababababababababaa
+aaajakabababababababababababafaBaZbsaZbhaZaZaZaZaZaZaBaZaZaBaBaBaBbtaPbtaBaBaBaPaPaBaBaBaBaBbubuaBaBaBaBaGaGaGaGaOaOaGabajakabababababababadaeababababababababaa
+aaabababababababababababababajaBbvaZaZaZaZaZaZbgaZaZaBbwaZaBbxaCbybzbAbxaBaCaCbBbBaUaCaCaCaCbubCaCaBaCaCabababaGaOaOaGababadaeababababababafagabababababadaeabaa
+aaababababababababababababababaBaZaZbDbDbDbDbDbDaZaZaBaZaZaBbEaGbFbGaGbHaBbIaZaZaZbhbJbubKbubububLaBabababababaGaOaOaGababahaiababababababajakabababababafagabaa
+aaabadaeabababababababababababaBbhaZbDbMaZaZbMbDaZbiaZbhaZaBaGbNbObPaGaGaBbQbRaZaZaZbSbububTbUbubUaBabababababaGaOaOaGababafagabababababababababababababajakabaa
+aaabahaiabababababababababaoabaBaZaZbVaZbhbgaZbWaZaZaZaZaZaBaGbXaGaGaGaGaBbYbZbhaZaZcaaBbUbUbUbubuaBabababababaGaOaOaGababajakababababababababababababababababaa
+aaabafagabababababababababababaBaZaZbVaZaZaZbibWaZboaZaZaZaBcbcccccccccbaBaZaZaZaZcdceaBbubucfbubuaBabababababaGaOaOaGababababababababababababababababababababaa
+aaabajakababababadaeabababababaBaZaZbDcgaZaZcgbDaZbhaZaZaZaBchchchchchchaBcicjaZaZckbZaBbUclcmcncoaBabababababaGaOaOaGababababababababababababababababababababaa
+aaabababababababafagabababababaBaZaZbDbDbDbDbDbDaZaZaBbhaZaBcpcccccqcccpaBbYcraZaZaZaZaBbububububuaBabababababaGaOaOaGababababababababababadaeababababababababaa
+ababababababababajakabababababaBaZaZaZaZaZaZbicsaZaZaBaZbwaBccccccccccccaBaZaZaZaZaZaZaBbubCbububKaBabababababaGaOaOaGababadaeababababababafagababababababababaa
+abababababababababababababababaBbictbhaZaZbsaZaZaZcuaBaZcgaCaGbEaGaGcvaGcwaZaZaZaZcxcyaBaBaBaBaPaBaBabababababaGaOaOaGababahaiababababababajakababababababababaa
+abababababababababababababababaBaZaZaZaZaZaZaZaZaZctaBaZaZaZaZaZaZaZaZaZaZbhaZbgaZbYbZaBaUaCaCczaCcAabababaoabaGaOaOaGababafagababababababababababababababababaa
+abababababababababababababababaBcBaZaZaZbhbocCaZaZbhaBaZcDaZbhaZcEaZbhaZaZaZaZaZaZaZcFaBabababababababababababaGaOaOaGababajakabababababababababababadaeabababaa
+abababababadaeababababababababaBaBaBaPaBaBaBaBaPaBaBaBaZcGaZaZaZaZaZaZaZaZaZaZcGbhaZcHaBabababababababababababaGaOaOaGabababababababababababababababahaiabababaa
+abadaeababafagabababababadaeabaCaCaCcIaCaCaCaCcIaCaCaBaZaZaZaZaZaZaZbhaZaZbJaZaZaZaZcJaBabababababababababababaGaOaOaGatababababababababababadaeababafagabababaa
+aaahaiababajakabadaeababafagabababababajakabababababaBaBaBaBaPaBaPaPaBaPaBaBaBaBaBaBaBaBabababababababababababaGaOaOaGabababadaeababababababafagababajakabababaa
+aaafagabababababahaiababajakcKabababababababadaeababaCcLaCcAcMaCcMcMaUcMaCaCaCaCaCaCaCaUabababcKabababababababaGaOaOaGabababahaiababababababajakabababababababaa
+abajakabababababafagababababcKabababababababafagabababatabcKcNabcOcOabcPcKababababababababababcQabababababababaGaOaOaGabababafagabababababababcKabababababababab
+aaabababababababajakarabababcKabababababababajakabababababcKcRabaOaOabcRcKababababababcSabababcKabababababababaGaOaOaGabababajakabababababababababababababababaa
+aaabababababababababababababcKcKabababababababababababababcKcTcUaOcVabcTcKabababababababababcKcKabababababababaGaOaOaGababababababababababababababababababababaa
+cWcXcXcXcXcXcXcXcXcXcXcXcXcXcYcYcXcXcXcXcXcXcXcZcXcXcXcXcXcYdacXaOaOcXdacYcXcXcXcXcXcXcXcXcXcYcYcXcXcXcXcXcXcXcXaOaOcXcXcXcXcXcXcXcXdbcXcXcXcXcXcXcXcXcXcXcXcXcW
+dcaOaOcVaOaOaOaOaOaOaOddaOaOdedeaOdfaOaOdgaOaOaOaOaOaOaOaOdedhaOaOaOaOdhdiaOaOdjaOdkaOaOdfaOdedeaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOdlaOaOaOaOaOaOaOdlaOaOaOdc
+dcaOaOaOaOaOaOaOaOaOaOaOaOaOdedeaOaOaOaOaOaOaOdjaOaOdlaOaOdedmaOaOaOaOdmdeaOaOaOaOaOaOdlaOaOdedeaOaOaOaOaOdnaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOdkaOdkaOaOaOaOaOaOdc
+dodpdqaOdqaOdqaOdqaOdqaOdqaOdrdedqaOdqaOdqaOdqaOdqaOdqaOdqdedsaOdqaOdqdtdraOdqaOdqaOdqaOdqaOdrdedqaOdqaOdqaOdqaOdqaOdqaOdqaOdqaOdqaOduaOdqaOdqaOdqaOdqaOdqaOdqdv
+dcaOaOaOaOaOaOaOaOaOaOaOaOaOdedeaOaOaOaOaOaOdwdxdyaOaOaOdzdedAdBdCdtdtdhdeaOaOaOaOaOaOdlaOaOdedeaOaOaOaOaOdlaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOaOdDaOaOaOaOaOaOaOaOdc
+dcaOaOaOdEaOaOaOaOdFaOaOaOaOdedeaOdfaOaOaOaOaOaOaOaOaOaOaOdGdededededededeaOaOaOaOdHaOaOdfaOdedeaOdkaOaOaOaOaOaOdgaOaOaOaOaOaOaOaOaOaOaOcVaOdIaOaOdJaOdgaOaOaOdc
+cWcXcXcXcXcXcXcXcXcXcXcXcXcXcYcYcXcXcXcXcXcXcXcXcXcXcXcXcXdKcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcYcYcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXcXdLcXcXcXcXcXcXcXcXcW
+aaabababababababababababababcKcKabababababababababababababdMababababababababababababababababcKcKabababababababababababababababababababababababababababababababaa
+aaababababadaeabababababababcKababababadaeabababababababababababababadaeabababababababababababcKabadaeababababababababababababababababababababababadaeabababaddN
+aaadaeababafagabababababababcKadaeababafagabababababababababadaeababafagabababababababababadaecKabafagabababababababababababababadaeabababababababafagabababafdO
+aaahaiababajakabababababababcKahaiababajakabababdPabababababahaiababajakabababababababababahaicKabajakabababababababababababababafagabababababababajakabababajak
+aaafagababababababababababababafagabababababababababababababafagababdPababababababababababafagabababababababababababababababababajakabababadaeababababababababab
+aaajakabababababababadaeabababajakabababababababadaeababababajakabababababababababababababajakabababababatabababadaeabababadaeababababababafagabababababadaeabaa
+aaabababababababababahaiababababababababababababahaiababababababababababababababababababababababababababababababafagabababahaiababababababajakabababababafagabaa
+aaabababababadaeababafagababababababababadaeababafagabababababababababadaeabababababababababababababadaeababababajakabababafagabababababababababababababajakabaa
+aaabadaeababafagababajakababababadaeababafagababajakabababababababababafagabababababababababadaeababafagabababababababababajakabababababababababadaeabababababaa
+aaabahaiababajakababababababababahaiababajakabababababababababababababajakabababababababababahaiababajakababababababababababababababadaeababababafagabababababaa
+aaabafagababababababababababababafagababababababababababababababababababababababadaeababababafagabababababababadaeabadaeababababababafagababababajakabababababaa
+aaabajakababababababababababababajakababababadaeabababababababababababababadaeabahaiababababdQakabababababababahaiabafagababababababajakabababababababababadaeaa
+aaabababababababababababababababababababababafagabababababababababababababafagabafagabababababababababababababafagabajakabababababababababababababababababafagaa
+ababababababababababababababababdRabadaeababajakabababababababababababababajakabajakababababababadaeabababababajakabababababababababababadaeabababababababajakaa
+adaeababababababcKcKcKdSababababababafagabababababababababadaeabababababababababababababababababafagababababababababababababababababababafagabababababababababaa
+ahaiababababababcKababcKababababababajakabababababababababahaiabababababababababababababababababajakababababababababababababababababababajakabababababababababaa
+afagabarababababcKababcKabababababababababababababarabababafagababababababababababababababababababababaoabababababababababababababababababababababababababababaa
+ajakabababadaeabdScKcKdSabababababababadaeababababababababajakabababadaeabababababababababababababadaeababababababababababababababababababadaeababababababababaa
+abababababafagababababababababababababafagabababababadaeababadaeababafagabababababadaeababadaeababafagabababababadaeabababababababadaeababafagabababababadaeabaa
+abababababajakababababababababababababajakabadaeababafagababahaiababajakabababababafagababahaiababajakabadaeababafagabababababababahaiababajakabababababafagabaa
+ababababababababababababababababababababababahaiababajakababafagabababababababababajakababafagabababababahaiababajakabababababababafagabababababababababajakabaa
+abababababdTababababababababababababababababafagababababababajakabababababababababababababajakarababababafagabababababababababababajakababababababababababababaa
+ababababababababababababababadaeababababababajakababababababababababababababababababababababababababababajakababababababadaeabababababababababababababacabababaa
+abababababababababababdUababafagababababababababababababababababababababababababababababababababababababababababababababafagabababababababababababababababababaa
+abababababadaeabababababababajakabababadaeabababababababababababababadaeabababababababababababababadaeabababababababababajakabababababababadaeababababababababaa
+abadaeababafagabababababadaeabababababafagabababababababababadaeababafagabababababadaeababababababafagabababababadaeabababadaeababababababafagabababababadaeabaa
+abahaiababajakabababababafagabababababajakabadaeababababababahaiababajakabadaeababafagababababababajdVabadaeababafagabababahaiababababababajakabadaeababafagabaa
+abafagabababababababababajakababababababababahaiababababababafagabababababahaiababajakabababababababababahaiababajakabababafagabababababababababahaiababajakabaa
+abajakabababababababababababababababababababafagababababababajakabababababafagababababababababababababaoafagabababababababajakabababababababababafagabababababaa
+ababababababababababababababababababababababajakabababababababababababababajakabababababababababababababajakababababababababababababababababababdWakabababababaa
+"}

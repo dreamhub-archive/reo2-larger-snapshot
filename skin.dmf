@@ -1,0 +1,691 @@
+macro "macro"
+	elem 
+		name = "CENTER+REP"
+		command = "fire"
+		is-disabled = false
+	elem 
+		name = "ALT+SPACE"
+		command = "Say"
+		is-disabled = false
+	elem 
+		name = "NORTHEAST"
+		command = "Get"
+		is-disabled = false
+	elem 
+		name = "SOUTHEAST+REP"
+		command = ".southeast"
+		is-disabled = false
+	elem 
+		name = "SOUTHWEST"
+		command = "Switch"
+		is-disabled = false
+	elem 
+		name = "NORTHWEST"
+		command = "ReloadGun"
+		is-disabled = false
+	elem 
+		name = "WEST+REP"
+		command = ".west"
+		is-disabled = false
+	elem 
+		name = "NORTH+REP"
+		command = ".north"
+		is-disabled = false
+	elem 
+		name = "EAST+REP"
+		command = ".east"
+		is-disabled = false
+	elem 
+		name = "SOUTH+REP"
+		command = ".south"
+		is-disabled = false
+	elem 
+		name = "ALT+INSERT"
+		command = "Door"
+		is-disabled = false
+	elem 
+		name = "ALT+C"
+		command = "Switch"
+		is-disabled = false
+	elem 
+		name = "ALT+D"
+		command = "Door"
+		is-disabled = false
+	elem 
+		name = "ALT+F+REP"
+		command = "fire"
+		is-disabled = false
+	elem 
+		name = "ALT+G"
+		command = "Get"
+		is-disabled = false
+	elem 
+		name = "ALT+R"
+		command = "ReloadGun"
+		is-disabled = false
+	elem 
+		name = "S"
+		command = "Say"
+		is-disabled = false
+	elem 
+		name = "ALT+S+REP"
+		command = "Knife"
+		is-disabled = false
+	elem 
+		name = "ALT+T"
+		command = "Special"
+		is-disabled = false
+	elem 
+		name = "F1"
+		command = "speechmacro1"
+		is-disabled = false
+	elem 
+		name = "F2"
+		command = "speechmacro2"
+		is-disabled = false
+	elem 
+		name = "F3"
+		command = "speechmacro3"
+		is-disabled = false
+	elem 
+		name = "F4"
+		command = "speechmacro4"
+		is-disabled = false
+	elem 
+		name = "F5"
+		command = "speechmacro5"
+		is-disabled = false
+	elem 
+		name = "F6"
+		command = "speechmacro6"
+		is-disabled = false
+	elem 
+		name = "F7"
+		command = "speechmacro7"
+		is-disabled = false
+	elem 
+		name = "F8"
+		command = "speechmacro8"
+		is-disabled = false
+	elem 
+		name = "ALT++"
+		command = "Special"
+		is-disabled = false
+
+
+menu "menu"
+	elem 
+		name = "Menu"
+		command = ""
+		category = ""
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "&Options and Messages..."
+		command = ".options"
+		category = "Menu"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "&Quit"
+		command = ".quit"
+		category = "Menu"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+
+
+window "anounce_output"
+	elem "anounce_output"
+		type = MAIN
+		pos = 281,0
+		size = 446x200
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		title = "Announce Output"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		is-maximized = false
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+	elem "ann_output"
+		type = OUTPUT
+		pos = 0,0
+		size = 446x200
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = "Arial"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		link-color = #008000
+		visited-color = #000080
+		style = ""
+		enable-http-images = false
+		max-lines = 1000
+
+window "browser_window"
+	elem "browser_window"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-maximized"
+		title = "Browser"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		is-maximized = false
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+	elem "browser1"
+		type = BROWSER
+		pos = 0,0
+		size = 640x480
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		show-history = false
+		show-url = false
+		auto-format = true
+		use-title = false
+		on-show = ""
+		on-hide = ""
+
+window "chaty_output"
+	elem "chaty_output"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-maximized"
+		title = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		is-maximized = false
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+	elem "chat_output"
+		type = OUTPUT
+		pos = 0,0
+		size = 640x480
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = "Arial"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "max-lines"
+		link-color = #008000
+		visited-color = #000080
+		style = ""
+		enable-http-images = false
+		max-lines = 1000
+
+window "main"
+	elem "main"
+		type = MAIN
+		pos = 0,0
+		size = 1016x662
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-maximized"
+		title = "REO2 Skin"
+		titlebar = true
+		statusbar = true
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-maximized = false
+		image = 'skin images\\background.png'
+		image-mode = tile
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = "menu"
+	elem "a_output"
+		type = CHILD
+		pos = 12,551
+		size = 540x104
+		anchor1 = 1,83
+		anchor2 = 54,99
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "splitter"
+		left = ""
+		right = "anounce_output"
+		is-vert = false
+		splitter = 50
+	elem "child_for_map"
+		type = CHILD
+		pos = 12,6
+		size = 540x538
+		anchor1 = 1,2
+		anchor2 = 54,80
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "splitter"
+		left = "map_window"
+		right = ""
+		is-vert = false
+		splitter = 50
+	elem "rpanewindow"
+		type = CHILD
+		pos = 560,31
+		size = 444x600
+		anchor1 = 55,6
+		anchor2 = 99,95
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = #282828
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "splitter"
+		left = ""
+		right = "chaty_output"
+		is-vert = false
+		splitter = 50
+	elem "button_alt"
+		type = BUTTON
+		pos = 902,635
+		size = 50x20
+		anchor1 = 89,96
+		anchor2 = 94,99
+		font-family = "Arial Black"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "Alt."
+		image = 'skin images\\Copy of background.png'
+		command = ".winset \"button_alt.is-checked=true?input.command=\"!.alt \" saybutton.is-checked=false:input.command=\""
+		is-flat = false
+		stretch = false
+		is-checked = false
+		group = ""
+		button-type = pushbutton
+	elem "input"
+		type = INPUT
+		pos = 560,635
+		size = 340x20
+		anchor1 = 55,96
+		anchor2 = 89,99
+		font-family = "Arial"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		command = ""
+		multi-line = false
+		is-password = false
+	elem "button1"
+		type = BUTTON
+		pos = 684,6
+		size = 60x20
+		anchor1 = 67,2
+		anchor2 = 73,5
+		font-family = "Arial Black"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "is-checked"
+		text = "Info"
+		image = 'skin images\\Copy of background.png'
+		command = ".winset \"rpanewindow.left=main_rpanel\""
+		is-flat = false
+		stretch = false
+		is-checked = false
+		group = "panel"
+		button-type = pushbox
+	elem "button2"
+		type = BUTTON
+		pos = 622,6
+		size = 60x20
+		anchor1 = 61,2
+		anchor2 = 67,5
+		font-family = "Arial Black"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "is-checked"
+		text = "Browser"
+		image = 'skin images\\Copy of background.png'
+		command = ".winset \"rpanewindow.left=browser_window\""
+		is-flat = false
+		stretch = false
+		is-checked = false
+		group = "panel"
+		button-type = pushbox
+	elem "button4"
+		type = BUTTON
+		pos = 954,635
+		size = 50x20
+		anchor1 = 94,96
+		anchor2 = 99,99
+		font-family = "Arial Black"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "is-checked"
+		text = "Host"
+		image = 'skin images\\Copy of background.png'
+		command = ".host"
+		is-flat = false
+		stretch = false
+		is-checked = false
+		group = ""
+		button-type = pushbutton
+	elem "button3"
+		type = BUTTON
+		pos = 560,6
+		size = 60x20
+		anchor1 = 55,2
+		anchor2 = 61,5
+		font-family = "Arial Black"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "is-checked"
+		text = "Text"
+		image = 'skin images\\Copy of background.png'
+		command = ".winset \"rpanewindow.left=;\""
+		is-flat = false
+		stretch = false
+		is-checked = false
+		group = "panel"
+		button-type = pushbox
+
+window "main_rpanel"
+	elem "main_rpanel"
+		type = MAIN
+		pos = 281,0
+		size = 640x448
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-maximized"
+		title = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		is-maximized = false
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+	elem "rpane"
+		type = INFO
+		pos = 0,0
+		size = 640x448
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = "Arial"
+		font-size = 0
+		text-color = #a0a0a0
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = true
+		right-click = false
+		saved-params = ""
+		highlight-color = #37cd05
+		tab-text-color = #a0a0a0
+		tab-background-color = #000000
+		tab-font-family = "Arial Black"
+		tab-font-size = 0
+		allow-html = true
+		multi-line = true
+		on-show = ""
+		on-hide = ""
+
+window "map_window"
+	elem "map_window"
+		type = MAIN
+		pos = 281,0
+		size = 480x478
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-maximized"
+		title = "mappy_window"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		is-maximized = false
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+	elem "map_window"
+		type = MAP
+		pos = 0,0
+		size = 480x478
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = true
+		right-click = false
+		saved-params = "icon-size"
+		icon-size = 0
+		text-mode = false
+		on-show = ""
+		on-hide = ""
+

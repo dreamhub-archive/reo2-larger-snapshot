@@ -1,0 +1,54 @@
+;================================================================================
+;                    IRON KUSANAGI 'S CODINGS FILE - part3
+;================================================================================
+[Statedef 1000]
+type = S
+movetype = A
+poweradd= 110
+physics = S
+anim = 1000
+velset = 0,0
+ctrl = 0
+juggle = 10
+
+[State 1000, 1]
+type = Playsnd
+trigger1 = AnimElem = 1
+value = 1000,0
+
+[State 1000, 1]
+type = Playsnd
+trigger1 = AnimElem = 7
+value = 3000,40
+
+[State 1100, sparking!]
+type = Explod
+trigger1 = projhit1050 = 1
+anim = F2
+ID = 1000
+postype = p2
+pos = 0,-60
+bindtime = 1
+sprpriority = 2
+ownpal = 1
+
+[State 1100, sparking!]
+type = Explod
+trigger1 = projhit1050 = 1
+anim = 3056
+ID = 1000
+postype = p2
+pos = -30,-50
+bindtime = 1
+sprpriority = 2
+ownpal = 1
+
+[State 1100, sparking!]
+type = Explod
+trigger1 = projhit1050 = 1
+anim = 3057
+ID = 1000
+postype = p2
+pos = 20,-80
+bindtime = 1
+spr

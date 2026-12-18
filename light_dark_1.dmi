@@ -1,0 +1,168 @@
+ifelse(anim = 5050, 1, -2)
+trigger1 = SelfAnimExist(anim+10)
+value = anim+10
+persistent = 0
+
+[State 3274, 3] ;Gravity
+type = VelAdd
+trigger1 = 1
+y = GetHitVar(yaccel)
+
+[State 3274, 6]
+type = ChangeState
+trigger1 = Pos Y >= -4 && Vel Y > 0
+value = 3275 ;HIT_BOUNCE
+
+;---------------------------------------------------------------------------
+[Statedef 3275]
+type    = S
+movetype= H
+physics = N
+
+[State 3275, EnvShake]
+type = velset
+trigger1 = time = 0
+;trigger1 =  vel x > 0
+x = -2.4
+y = 0
+
+[State 3275, EnvShake]
+type = velset
+trigger1 = time = 0
+trigger1 =  vel x < 0
+x = -2.4
+y = 0
+
+[State 3275, EnvShake]
+type = nothitby
+trigger1 = Time >= 0
+value = SCA
+time = 1
+
+[State 3275, EnvShake]
+type = FallEnvShake
+trigger1 = Time = 0
+
+[State 3275, Var]
+type = VarSet
+trigger1 = Time = 0
+;trigger1 = GetHitVar(fall.yvel) = 0
+sysvar(1) = floor(vel y)
+
+[State 1125, 2]
+type = ChangeAnim
+trigger1 = time = 0 && SelfAnimexist(11252)
+value = 11252
+
+[State 1125, 2]
+type = ChangeAnim2
+trigger1 = time = 0 && !SelfAnimexist(11252)
+value = 11252
+
+[State 812, ANIM1]
+type = changeanim
+Trigger1 = time = 0 && SelfAnimexist(5061)
+value = 5161
+
+[State 812, ANIM1]
+type = changeanim
+Trigger1 = time = 0 && authorname = "zzzasd"
+value = 11262
+
+[State 3275, 4]
+type = PosSet
+trigger1 = Time = 0
+y = 0
+
+[State 3275, 6] ;Reduce speed
+type = VelMul
+trigger1 = Time = 0
+x = 0.75
+
+[State 3275, 8]
+type = GameMakeAnim
+trigger1 = Time = 1
+value = 61
+pos = 0, 0
+under = sysvar(1) <= 10
+
+[State 3275, 9]
+type = HitFallDamage
+trigger1 = Time = 3
+
+[State 3275, 10]
+type = PlaySnd
+trigger1 = Time = 1
+value = F7, 0 ;Hit ground
+;value = F7, (sysvar(1) > 5) + (sysvar(1) > 14)
+;channel = 3
+
+[State 3275, 12]
+type = ChangeState
+trigger1 = Time = 20
+value = 3276
+
+[State 3275, 13]
+type = ForceFeedback
+trigger1 = Time = 0
+waveform = sinesquare
+ampl = 128,-3,-.2,.005
+time = 20
+
+;---------------------------------------------------------------------------
+[Statedef 3276]
+type    = L
+movetype= H
+physics = N
+ctrl = 0
+
+[State 3276, EnvShake]
+type = screenbound
+trigger1 = Time >= 0
+value = 1
+movecamera = 1,0
+
+[State 3276, EnvShake]
+type = FallEnvShake
+trigger1 = Time = 0
+
+9[State 3276, 4]
+type = HitFallDamage
+trigger1 = Time = 0
+
+[State 3276, 5]
+type = PosSet
+trigger1 = Time = 0
+y = 0
+
+[State 812, ANIM2]
+type = changeanim
+Trigger1 = Time = 0
+value = 5110
+
+[State 812, ANIM1]
+type = changeanim
+Trigger1 = time = 0 && SelfAnimexist(5061);authorname = "zzzasd"
+value = 5111
+
+[State 3276, Var] ;Get fall velocity
+type = VarSet
+trigger1 = Time = 0
+trigger1 = GetHitVar(fall.yvel) != 0
+sysvar(1) = floor(vel y)
+
+[State 3276, 8]
+type = VelSet
+trigger1 = Time = 0
+y = 0
+
+[State 3276, 11] ;If just died
+type = ChangeState
+triggerall = !alive
+trigger1 = AnimTime = 0
+trigger2 = SysVar(0) ;SysVar(0) = 1 avoids hit ground frame
+trigger3 = Anim = [5110,5119]
+value = 5150
+
+[State 3276, 11] ;If just died
+type = selfState

@@ -1,0 +1,20 @@
+Ý²$°
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "audio"
+#define FILE_DIR "audio/music"
+#define FILE_DIR "audio/sound"
+#define FILE_DIR "audio/sound/RADIO"
+#define FILE_DIR "audio/sound/Zombie"
+#define FILE_DIR "icons"
+#define FILE_DIR "icons/Zombies"
+#define FILE_DIR "icons/Zombies/Set 1"
+#define FILE_DIR "icons/Zombies/Set 2"
+#define FILE_DIR "Weapon"
+// END_FILE_DIR
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+// BEGIN_INCLUDE
+// END_INCLUDE
