@@ -20,7 +20,7 @@ The smaller snapshot is at [`reo2`](https://github.com/dreamhub-archive/reo2); b
 | **Contents** | 37 source files · 36 maps · 259 icon sheets · 423 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/reo2-larger-snapshot
+https://atomixentertainment.org/reo2-larger-snapshot
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
